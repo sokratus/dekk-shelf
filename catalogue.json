@@ -1,0 +1,250 @@
+{
+ "format": 1,
+ "decks": [
+  {
+   "id": "roots-a1",
+   "title": "German A1",
+   "subtitle": "The first 500 words, most frequent first",
+   "language": "de",
+   "level": "A1",
+   "cardCount": 503,
+   "bytes": 106904,
+   "sha256": "c1fbafcb846c34f8bd68287ed8810dc50629b027487ab14bf8e41b7fa86c1800",
+   "version": 1,
+   "source": {
+    "name": "Roots First",
+    "author": "Blake Caldwell",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://github.com/wblakecaldwell/anki-german-roots-first"
+   },
+   "peek": [
+    {
+     "front": "Zeit",
+     "back": "time",
+     "article": "die"
+    },
+    {
+     "front": "Jahr",
+     "back": "year",
+     "article": "das"
+    },
+    {
+     "front": "Mann",
+     "back": "man, husband",
+     "article": "der"
+    }
+   ],
+   "starter": true
+  },
+  {
+   "id": "roots-a2",
+   "title": "German A2",
+   "subtitle": "Everyday German, roots before compounds",
+   "language": "de",
+   "level": "A2",
+   "cardCount": 1013,
+   "bytes": 248072,
+   "sha256": "0d67e1d6d2584e042bbbf8762903e25bffd552d9e73111ace169e055f5fc6723",
+   "version": 1,
+   "source": {
+    "name": "Roots First",
+    "author": "Blake Caldwell",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://github.com/wblakecaldwell/anki-german-roots-first"
+   },
+   "peek": [
+    {
+     "front": "Stimme",
+     "back": "voice; vote",
+     "article": "die"
+    },
+    {
+     "front": "Moment",
+     "back": "momentum",
+     "article": "das"
+    },
+    {
+     "front": "Samstag",
+     "back": "Saturday",
+     "article": "der"
+    }
+   ],
+   "starter": false
+  },
+  {
+   "id": "roots-b1",
+   "title": "German B1",
+   "subtitle": "Work, news and opinions",
+   "language": "de",
+   "level": "B1",
+   "cardCount": 1538,
+   "bytes": 403303,
+   "sha256": "bbc7773dc73e9f6f96cea1b4b7fb620f4a6d9712568ba4f69530eed1cbda424e",
+   "version": 1,
+   "source": {
+    "name": "Roots First",
+    "author": "Blake Caldwell",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://github.com/wblakecaldwell/anki-german-roots-first"
+   },
+   "peek": [
+    {
+     "front": "Pflicht",
+     "back": "duty, obligation",
+     "article": "die"
+    },
+    {
+     "front": "Frühjahr",
+     "back": "spring",
+     "article": "das"
+    },
+    {
+     "front": "Sieger",
+     "back": "winner, champion",
+     "article": "der"
+    }
+   ],
+   "starter": false
+  },
+  {
+   "id": "roots-b2",
+   "title": "German B2",
+   "subtitle": "Abstract and formal words",
+   "language": "de",
+   "level": "B2",
+   "cardCount": 2087,
+   "bytes": 568113,
+   "sha256": "84c7c01d5a373db76a57a4be751683157d15fdf4a1d473e18c76ed5aa3e1be5c",
+   "version": 1,
+   "source": {
+    "name": "Roots First",
+    "author": "Blake Caldwell",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://github.com/wblakecaldwell/anki-german-roots-first"
+   },
+   "peek": [
+    {
+     "front": "Treppe",
+     "back": "stairs",
+     "article": "die"
+    },
+    {
+     "front": "Braun",
+     "back": "the color brown",
+     "article": "das"
+    },
+    {
+     "front": "Italiener",
+     "back": "Italian person",
+     "article": "der"
+    }
+   ],
+   "starter": false
+  },
+  {
+   "id": "salem-b2-1",
+   "title": "German B2 · Part 1",
+   "subtitle": "With verb tables and examples",
+   "language": "de",
+   "level": "B2",
+   "cardCount": 776,
+   "bytes": 200458,
+   "sha256": "7c1f775f12777b20bf713a18e25dcdb5a9a1dbca06abeec2045720beeb7a9ed9",
+   "version": 1,
+   "source": {
+    "name": "German Vocabulary Anki Decks",
+    "author": "Sajjad Salem",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://github.com/salemsajjad/german-anki-decks"
+   },
+   "peek": [
+    {
+     "front": "Regierung",
+     "back": "government",
+     "article": "die"
+    },
+    {
+     "front": "Volk",
+     "back": "people, nation",
+     "article": "das"
+    },
+    {
+     "front": "Ernst",
+     "back": "seriousness",
+     "article": "der"
+    }
+   ],
+   "starter": false
+  },
+  {
+   "id": "salem-b2-2",
+   "title": "German B2 · Part 2",
+   "subtitle": "With verb tables and examples",
+   "language": "de",
+   "level": "B2",
+   "cardCount": 776,
+   "bytes": 196253,
+   "sha256": "c9d5362df17e209adf71e0fa72ce3e4ae3949c96280be25749697b7fcec152e6",
+   "version": 1,
+   "source": {
+    "name": "German Vocabulary Anki Decks",
+    "author": "Sajjad Salem",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://github.com/salemsajjad/german-anki-decks"
+   },
+   "peek": [
+    {
+     "front": "Dimension",
+     "back": "dimension",
+     "article": "die"
+    },
+    {
+     "front": "Bündnis",
+     "back": "alliance",
+     "article": "das"
+    },
+    {
+     "front": "Scheck",
+     "back": "cheque",
+     "article": "der"
+    }
+   ],
+   "starter": false
+  },
+  {
+   "id": "salem-driving",
+   "title": "German for the driving test",
+   "subtitle": "Road signs, rules and the car",
+   "language": "de",
+   "level": null,
+   "cardCount": 350,
+   "bytes": 101129,
+   "sha256": "45c8423f9513ac2e47ec51cddf8dd7088fb76aca44582b4f50d3041d24fa7872",
+   "version": 1,
+   "source": {
+    "name": "German Vocabulary Anki Decks",
+    "author": "Sajjad Salem",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://github.com/salemsajjad/german-anki-decks"
+   },
+   "peek": [
+    {
+     "front": "Probezeit",
+     "back": "probationary period (2 years for new drivers)",
+     "article": "die"
+    },
+    {
+     "front": "Fahrzeug",
+     "back": "vehicle",
+     "article": "das"
+    },
+    {
+     "front": "Sehtest",
+     "back": "eye test",
+     "article": "der"
+    }
+   ],
+   "starter": false
+  }
+ ]
+}
