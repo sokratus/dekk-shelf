@@ -245,6 +245,78 @@
     }
    ],
    "starter": false
+  },
+  {
+   "id": "sentences-a1",
+   "title": "German in sentences · A1",
+   "subtitle": "Short everyday sentences, easiest first",
+   "language": "de",
+   "level": "A1",
+   "cardCount": 500,
+   "bytes": 57737,
+   "sha256": "05a853dc24226237dae13cbd1de3ca5758c2a822db6856b12bf92defc4d848b9",
+   "version": 1,
+   "source": {
+    "name": "Tatoeba",
+    "author": "Tatoeba contributors",
+    "licence": "CC BY 2.0 FR",
+    "url": "https://tatoeba.org"
+   },
+   "peek": [
+    {
+     "front": "Wir wissen nicht, wo er ist.",
+     "back": "We don't know where he is."
+    }
+   ],
+   "starter": false
+  },
+  {
+   "id": "sentences-a2",
+   "title": "German in sentences · A2",
+   "subtitle": "Plans, places and the past",
+   "language": "de",
+   "level": "A2",
+   "cardCount": 500,
+   "bytes": 63235,
+   "sha256": "cd3507c4a9749308f0f409d506b47a7004106511c743a626af7ace58bb9d7d3d",
+   "version": 1,
+   "source": {
+    "name": "Tatoeba",
+    "author": "Tatoeba contributors",
+    "licence": "CC BY 2.0 FR",
+    "url": "https://tatoeba.org"
+   },
+   "peek": [
+    {
+     "front": "Das ist ganz offensichtlich.",
+     "back": "That's quite obvious."
+    }
+   ],
+   "starter": false
+  },
+  {
+   "id": "sentences-b1",
+   "title": "German in sentences · B1",
+   "subtitle": "Opinions, reasons and longer thoughts",
+   "language": "de",
+   "level": "B1",
+   "cardCount": 500,
+   "bytes": 71750,
+   "sha256": "7e5f593e8f52e9cb646f97121b915298598ac182d9ba3b0a2f5c3d7e369b2a06",
+   "version": 1,
+   "source": {
+    "name": "Tatoeba",
+    "author": "Tatoeba contributors",
+    "licence": "CC BY 2.0 FR",
+    "url": "https://tatoeba.org"
+   },
+   "peek": [
+    {
+     "front": "Es ist Frost auf der Straße.",
+     "back": "There is frost on the road."
+    }
+   ],
+   "starter": false
   }
  ]
 }

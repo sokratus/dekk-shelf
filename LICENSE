@@ -1,4 +1,4 @@
-Deck content (catalogue.json and decks/) is licensed under the Creative Commons
+Word decks (decks/roots-*, decks/salem-*) are licensed under the Creative Commons
 Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0):
 https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
@@ -6,3 +6,10 @@ Adapted from:
 - Roots First, by Blake Caldwell (CC BY-SA 4.0)
 - German Vocabulary Anki Decks, by Sajjad Salem (CC BY-SA 4.0)
 See README.md for the full credits and the list of changes.
+
+Sentence decks (decks/sentences-*) are licensed under Creative Commons
+Attribution 2.0 France (CC BY 2.0 FR), like their source:
+https://creativecommons.org/licenses/by/2.0/fr/legalcode
+
+Adapted from Tatoeba (https://tatoeba.org), by its contributors. credits/
+names the author of every German sentence and English translation.
