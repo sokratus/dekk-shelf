@@ -11,7 +11,7 @@ Each deck file is checked against the `sha256` in the catalogue before Dekk adds
 
 | Deck | Cards | Source |
 |---|---|---|
-| German A1, A2, B1, B2 | 498 / 990 / 1,538 / 2,087 | Roots First |
+| German A1, A2, B1, B2 | 498 / 990 / 1,474 / 2,087 | Roots First |
 | German B2 · Part 1 and Part 2 | 776 / 776 | German Vocabulary Anki Decks |
 | German for the driving test | 350 | German Vocabulary Anki Decks |
 | German in sentences · A1, A2, B1 | 500 / 477 / 500 | Tatoeba |

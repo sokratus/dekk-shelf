@@ -123,6 +123,7 @@ roots-0460	meaning	flat
 roots-0462	pos	ADV
 roots-0464	plural	–
 roots-0466	meaning	actual; actually
+roots-0467	meaning	moon
 roots-0472	drop	rare word; gift is das Geschenk
 roots-0475	meaning	to form; to educate
 roots-0476	de	Das kostet einen Dollar.
@@ -201,6 +202,9 @@ roots-0687	meaning	speech
 roots-0689	de	Wir bekommen heute Besuch.
 roots-0689	en	We are having visitors today.
 roots-0689	meaning	visit; visitors
+roots-0694	de	In der Not hilft man sich.
+roots-0694	en	In times of need, people help each other.
+roots-0694	meaning	need, distress
 roots-0695	meaning	status; stall
 roots-0697	meaning	work; factory
 roots-0698	meaning	out, out here
@@ -224,6 +228,7 @@ roots-0760	meaning	study, research
 roots-0764	plural	–
 roots-0767	meaning	violence; force
 roots-0774	meaning	underneath; among them
+roots-0778	meaning	to catch
 roots-0779	meaning	means; remedy
 roots-0782	meaning	campaign, action
 roots-0788	de	Wir leben im 21. Jahrhundert.
@@ -246,6 +251,7 @@ roots-0814	meaning	the Greens (party)
 roots-0814	pos	NOUN · PLURAL
 roots-0818	drop	participle of einsetzen, already in the deck
 roots-0820	meaning	process; trial
+roots-0825	ipa	fɛɐ̯ˈɡaŋən
 roots-0829	meaning	public office
 roots-0832	drop	participle, clumsy example
 roots-0840	en	My neighbour is Swiss.
@@ -257,6 +263,8 @@ roots-0852	ipa	ˈdiːsmaːl
 roots-0863	ipa	t͡suˈzamənˌhaŋ
 roots-0873	meaning	girlfriend; female friend
 roots-0874	meaning	concept, plan
+roots-0877	meaning	stuff, things
+roots-0877	plural	–
 roots-0878	de	Hinzu kommt, dass es regnet.
 roots-0878	en	On top of that, it is raining.
 roots-0878	meaning	in addition
@@ -272,10 +280,12 @@ roots-0901	meaning	leadership; guided tour
 roots-0902	ipa	ˈaʊ̯sˌʃliːslɪç
 roots-0902	meaning	exclusively, only
 roots-0902	pos	ADV
+roots-0904	meaning	flight
 roots-0906	meaning	education
 roots-0906	plural	–
 roots-0911	meaning	course; exchange rate
 roots-0912	meaning	to hire; to set
+roots-0915	meaning	to treat
 roots-0919	meaning	size; height
 roots-0921	meaning	fundamental, in principle
 roots-0925	meaning	colour; paint
@@ -287,6 +297,7 @@ roots-0930	drop	wrong sense (marrow)
 roots-0931	plural	–
 roots-0933	meaning	the first (one)
 roots-0936	drop	participle, example is a verb form
+roots-0938	meaning	to advertise; to recruit
 roots-0947	meaning	majority
 roots-0950	meaning	number; size
 roots-0959	drop	participle of anbieten, already in the deck
@@ -330,12 +341,18 @@ roots-1034	de	Meine Ausgaben sind diesen Monat sehr hoch.
 roots-1034	en	My expenses are very high this month.
 roots-1034	meaning	expense; edition
 roots-1038	meaning	source; spring
+roots-1039	meaning	to lead, to manage
 roots-1042	meaning	league
 roots-1046	drop	same front as der See
+roots-1047	de	Das war ein harter Schlag für ihn.
+roots-1047	en	That was a hard blow for him.
+roots-1047	meaning	blow, hit
 roots-1050	de	Ich stelle fest, dass mein Schlüssel weg ist.
 roots-1050	en	I notice that my key is gone.
 roots-1050	meaning	to notice, to establish
 roots-1052	drop	same front as umgehen (to deal with); merged
+roots-1053	ipa	fɛɐ̯ˈʃtɛntlɪç
+roots-1053	meaning	understandable
 roots-1060	meaning	affected; upset
 roots-1061	de	Das Wetter bessert sich langsam.
 roots-1061	en	The weather is slowly improving.
@@ -352,6 +369,8 @@ roots-1066	ipa	pʁodʊkˈt͡si̯oːn
 roots-1068	meaning	district, county
 roots-1072	meaning	bus
 roots-1076	meaning	tour, trip
+roots-1079	meaning	far, distant
+roots-1079	pos	ADJ
 roots-1080	meaning	east
 roots-1081	ipa	zaɪ̯tˈdeːm
 roots-1087	meaning	fire brigade
@@ -363,6 +382,9 @@ roots-1096	meaning	against, contrary to
 roots-1096	pos	PREP
 roots-1098	meaning	to go out
 roots-1100	meaning	to move, to shift
+roots-1101	de	Zu Mittag esse ich meistens Suppe.
+roots-1101	en	I usually have soup for lunch.
+roots-1107	meaning	to furnish; to set up
 roots-1114	plural	–
 roots-1115	meaning	paper
 roots-1119	de	Der Kunde möchte eine Rechnung.
@@ -423,15 +445,22 @@ roots-1215	meaning	letter
 roots-1217	drop	not a real headword
 roots-1221	meaning	to call, to shout
 roots-1223	meaning	idea; performance
+roots-1225	de	Kannst du mir helfen, diesen schweren Koffer zu heben?
+roots-1225	en	Can you help me lift this heavy suitcase?
 roots-1226	meaning	institute
 roots-1227	meaning	wall
 roots-1234	meaning	head, manager
 roots-1235	ipa	ˈalbʊm
+roots-1238	meaning	to guess; to advise
 roots-1243	meaning	training, practice
 roots-1246	ipa	aʊ̯toˈmaːtɪʃ
 roots-1248	ipa	daŋk
 roots-1251	meaning	English
+roots-1256	de	Das bereitet mir große Freude.
+roots-1256	en	That gives me great joy.
+roots-1256	meaning	to prepare; to cause
 roots-1257	meaning	with this, here
+roots-1263	meaning	to state; to show off
 roots-1264	ipa	yːbɐˈt͡sɔɪ̯kt
 roots-1264	meaning	convinced
 roots-1268	meaning	crisis
@@ -457,6 +486,9 @@ roots-1311	meaning	application, use
 roots-1315	plural	–
 roots-1316	meaning	management board
 roots-1319	meaning	arm
+roots-1320	meaning	main thing
+roots-1320	plural	–
+roots-1323	meaning	to raise; to collect
 roots-1324	meaning	park
 roots-1325	ipa	ɡəˈʔaɪ̯ɡnət
 roots-1328	en	I am taking the S-Bahn to the airport.
@@ -497,6 +529,7 @@ roots-1408	meaning	reference; connection
 roots-1413	meaning	idea, clue
 roots-1414	meaning	mainly, main
 roots-1416	ipa	ɛɐ̯ˈheːplɪç
+roots-1417	ipa	ʁaʃ
 roots-1418	ipa	ˈtaɪ̯lˌnaːmə
 roots-1422	en	The metre is a unit of length.
 roots-1422	meaning	unit; unity
@@ -520,10 +553,12 @@ roots-1449	meaning	PC, computer
 roots-1457	meaning	to enforce, to push through
 roots-1458	ipa	fiːlˈmeːɐ̯
 roots-1459	ipa	ˈt͡suːˌneːmənt
+roots-1462	meaning	America
 roots-1463	de	Die Dauer des Films beträgt zwei Stunden.
 roots-1463	en	The film lasts two hours.
 roots-1463	meaning	duration
 roots-1463	plural	–
+roots-1466	meaning	to cover; to lay (a table)
 roots-1468	ipa	ˈanˌfʁaːɡə
 roots-1470	ipa	aˈdʁɛsə
 roots-1473	meaning	to register, to sign up
@@ -581,6 +616,7 @@ roots-1569	de	Ich habe das extra für dich gekauft.
 roots-1569	en	I bought that specially for you.
 roots-1569	meaning	extra, specially
 roots-1571	meaning	rank
+roots-1572	meaning	to give (as a gift)
 roots-1577	meaning	brand; stamp
 roots-1579	meaning	course, progress
 roots-1580	meaning	trailer; fan; pendant
@@ -591,3 +627,797 @@ roots-1590	meaning	minister
 roots-1591	meaning	injury
 roots-1594	meaning	reputation; call
 roots-1601	meaning	punishment; fine
+roots-1603	meaning	everyday life
+roots-1617	plural	–
+roots-1618	meaning	escape
+roots-1618	plural	–
+roots-1619	ipa	ˈdʁɪtl̩
+roots-1621	meaning	weight
+roots-1622	meaning	manager
+roots-1624	plural	–
+roots-1626	meaning	challenge
+roots-1632	meaning	coalition
+roots-1637	meaning	forum
+roots-1644	drop	not a real headword
+roots-1646	ipa	ˈzɪt͡sʊŋ
+roots-1648	meaning	to run, to operate
+roots-1654	drop	participle, not a headword
+roots-1656	meaning	edition; condition
+roots-1657	pos	ADJ
+roots-1658	meaning	top (clothing)
+roots-1668	meaning	speaker; spokesperson
+roots-1671	de	Das ist ein guter Gedanke.
+roots-1671	en	That is a good thought.
+roots-1671	meaning	thought, idea
+roots-1672	drop	proper name, not vocabulary
+roots-1676	meaning	centre, focus
+roots-1678	de	Ich habe nix gesehen.
+roots-1678	en	I saw nothing.
+roots-1678	meaning	nothing (informal)
+roots-1678	pos	PRON
+roots-1679	plural	–
+roots-1682	ipa	taɪ̯ls
+roots-1685	meaning	wheel; bike
+roots-1688	ipa	ˈmɪtn̩
+roots-1693	ipa	ˈʁeːɡəlʊŋ
+roots-1696	meaning	clinic
+roots-1704	ipa	ɡəˈtʁɛnt
+roots-1706	meaning	channel, station
+roots-1708	de	Sprache ist wichtig für die Integration.
+roots-1708	en	Language is important for integration.
+roots-1708	ipa	ɪnteɡʁaˈt͡si̯oːn
+roots-1708	plural	–
+roots-1712	meaning	station; ward
+roots-1717	drop	participle, not a headword
+roots-1720	meaning	star
+roots-1721	meaning	admission, entry
+roots-1721	plural	–
+roots-1723	drop	participle, not a headword
+roots-1727	ipa	ˈɪnfʁaʃtʁʊkˌtuːɐ̯
+roots-1728	drop	slang twin of die Innenstadt
+roots-1729	meaning	to respect; to pay attention
+roots-1732	meaning	general
+roots-1734	meaning	posture; attitude
+roots-1735	ipa	bəˈʁaːtʊŋ
+roots-1742	drop	participle, not a headword
+roots-1744	de	Geduld ist ihre größte Stärke.
+roots-1744	en	Patience is her greatest strength.
+roots-1744	meaning	strength
+roots-1749	meaning	operation, surgery
+roots-1756	ipa	finanˈt͡siːʁʊŋ
+roots-1762	meaning	home
+roots-1763	de	Die Maße des Tisches sind perfekt für das Zimmer.
+roots-1763	en	The table's measurements are perfect for the room.
+roots-1763	meaning	measure, measurement
+roots-1770	meaning	opposition
+roots-1771	meaning	environment, surroundings
+roots-1773	meaning	to take off; to lose weight
+roots-1774	meaning	ring
+roots-1776	plural	–
+roots-1780	meaning	to call, to phone
+roots-1783	meaning	curious, excited
+roots-1784	de	Wir heizen mit Gas.
+roots-1784	en	We heat with gas.
+roots-1787	meaning	section, paragraph
+roots-1789	meaning	cat
+roots-1791	meaning	overview
+roots-1800	drop	same front as die Steuer
+roots-1802	de	Das Original hängt im Museum.
+roots-1802	en	The original hangs in the museum.
+roots-1802	meaning	original
+roots-1803	meaning	mission
+roots-1804	meaning	entrepreneur
+roots-1806	meaning	to answer
+roots-1808	meaning	measure, step
+roots-1810	meaning	to grasp; to catch
+roots-1811	meaning	household; budget
+roots-1813	meaning	majority, most
+roots-1813	plural	–
+roots-1815	meaning	city centre
+roots-1816	ipa	fɛɐ̯ˈboːt
+roots-1817	ipa	ˈaʊ̯sɡəˌʃtatət
+roots-1825	meaning	motorway
+roots-1826	meaning	to start, to take up
+roots-1827	drop	not a real headword
+roots-1828	drop	not a real headword
+roots-1831	plural	–
+roots-1836	de	Die Atmosphäre in diesem kleinen Café ist sehr gemütlich.
+roots-1839	meaning	second
+roots-1840	drop	not a real headword
+roots-1842	de	Die beiden Freunde sind leider auseinandergegangen.
+roots-1843	ipa	ˈnaːxˌvaɪ̯zn̩
+roots-1849	meaning	Russian person
+roots-1857	meaning	board, deck
+roots-1861	ipa	ˈfɛstivəl
+roots-1862	meaning	stock exchange
+roots-1866	ipa	ɡəˈpʁɛːkt
+roots-1869	de	Ich wohne in einem ruhigen Viertel.
+roots-1869	en	I live in a quiet district.
+roots-1869	meaning	quarter; district
+roots-1870	meaning	mum
+roots-1873	meaning	for this
+roots-1874	meaning	medicine
+roots-1874	plural	–
+roots-1880	meaning	behind it
+roots-1883	plural	–
+roots-1888	meaning	position
+roots-1889	meaning	date
+roots-1890	drop	rare word, mostly a surname
+roots-1891	meaning	core; stone, pip
+roots-1893	meaning	bird
+roots-1895	drop	participle, not a headword
+roots-1897	meaning	view; prospect
+roots-1902	meaning	to delete; to put out
+roots-1911	de	Meine Oma wohnt in einem Heim.
+roots-1911	en	My grandma lives in a care home.
+roots-1911	meaning	home (care home)
+roots-1913	ipa	ˈʊnklaːɐ̯
+roots-1915	meaning	medium
+roots-1919	meaning	town hall
+roots-1923	meaning	to continue
+roots-1925	plural	–
+roots-1929	meaning	fabric; substance
+roots-1931	ipa	ˈvɪʁtʃaftlɪç
+roots-1931	meaning	economic; economical
+roots-1936	drop	participle, not a headword
+roots-1938	de	Er droht mir mit der Polizei.
+roots-1938	en	He is threatening me with the police.
+roots-1941	meaning	to make a mistake
+roots-1944	meaning	clarification; solving
+roots-1944	plural	–
+roots-1946	meaning	CD
+roots-1947	meaning	to steer, to control
+roots-1948	meaning	general, generally
+roots-1950	ipa	ˈklaːɡə
+roots-1951	meaning	castle; lock
+roots-1952	meaning	to get lost
+roots-1953	meaning	tension; suspense
+roots-1954	ipa	ˈmɔto
+roots-1956	meaning	opposing side
+roots-1957	meaning	property, possession
+roots-1957	plural	–
+roots-1958	meaning	trade fair; mass
+roots-1959	meaning	formula
+roots-1961	meaning	parliamentary group
+roots-1964	meaning	dense, thick
+roots-1965	meaning	federal republic
+roots-1965	plural	–
+roots-1966	meaning	handwriting; font
+roots-1969	meaning	table, chart
+roots-1970	ipa	bəˈdʁoːt
+roots-1971	meaning	corporation, group
+roots-1978	drop	rare form; der Westen is in A2
+roots-1985	meaning	crime
+roots-1987	ipa	ɛɐ̯ˈhɛltlɪç
+roots-1990	ipa	ɪnkluˈziːvə
+roots-1992	ipa	ˈdaŋkbaːɐ̯
+roots-1993	drop	participle, not a headword
+roots-1995	meaning	constitution; condition
+roots-1999	plural	–
+roots-2000	meaning	chapter
+roots-2006	meaning	car park, parking space
+roots-2012	ipa	fɛɐ̯ˈʔœfn̩tlɪçʊŋ
+roots-2013	ipa	bəˈtaɪ̯lɪɡʊŋ
+roots-2014	meaning	server
+roots-2017	meaning	identity
+roots-2019	drop	rare; niedrig is in the deck
+roots-2021	meaning	supply; care
+roots-2021	plural	–
+roots-2022	meaning	reform
+roots-2024	plural	–
+roots-2025	drop	rare word
+roots-2028	de	Es gab eine heftige Auseinandersetzung im Büro.
+roots-2028	en	There was a fierce argument in the office.
+roots-2028	ipa	aʊ̯sʔaɪ̯ˈnandɐˌzɛt͡sʊŋ
+roots-2028	meaning	argument, dispute
+roots-2032	meaning	in time, on time
+roots-2033	meaning	to arrange; to convey
+roots-2034	meaning	cent
+roots-2035	meaning	possibly, perhaps
+roots-2035	pos	ADV
+roots-2036	meaning	strange; funny
+roots-2047	meaning	wall
+roots-2049	de	Ich merke, dass du müde bist.
+roots-2049	en	I notice that you are tired.
+roots-2049	meaning	to notice; to remember
+roots-2051	meaning	climb; promotion
+roots-2054	ipa	deːmˈnɛːçst
+roots-2060	de	Ich komme definitiv zu deiner Party.
+roots-2060	en	I am definitely coming to your party.
+roots-2060	meaning	definite, definitely
+roots-2061	de	Die Schraube ist locker.
+roots-2061	en	The screw is loose.
+roots-2061	ipa	ˈlɔkɐ
+roots-2062	ipa	ˈanɡəˌbʁaxt
+roots-2065	meaning	pain
+roots-2066	meaning	fair
+roots-2067	meaning	to express
+roots-2069	drop	same front as das Beste; not a real headword
+roots-2070	meaning	scope, extent
+roots-2077	meaning	broken; worn out
+roots-2085	meaning	channel; canal
+roots-2092	de	Vielen Dank für deine Mühe!
+roots-2092	en	Thank you very much for your effort!
+roots-2094	meaning	approach, course of action
+roots-2095	meaning	apprenticeship; lesson
+roots-2096	meaning	to chat; to entertain
+roots-2101	ipa	ɡəˈʃʏt͡st
+roots-2103	meaning	pope
+roots-2105	ipa	ˈaʊ̯sˌbaʊ̯ən
+roots-2110	meaning	pension
+roots-2111	meaning	nation
+roots-2112	ipa	ˈanˌʃtiːk
+roots-2112	meaning	rise, increase
+roots-2113	display	ereignen
+roots-2113	meaning	to happen, to occur
+roots-2114	de	Das ist eine wichtige Erkenntnis.
+roots-2114	en	That is an important insight.
+roots-2117	ipa	ˈanˌmɛldʊŋ
+roots-2117	meaning	registration; login
+roots-2120	plural	–
+roots-2122	meaning	wedding
+roots-2130	ipa	ˈanʔɛɐ̯ˌkɛnʊŋ
+roots-2130	plural	–
+roots-2133	de	Ich übergebe dir morgen die Schlüssel.
+roots-2133	en	I will hand the keys over to you tomorrow.
+roots-2133	meaning	to hand over
+roots-2134	drop	same front as the skirt; wrong sense for a learner
+roots-2136	ipa	ˈviːa
+roots-2137	meaning	grammar school
+roots-2138	meaning	stress
+roots-2140	drop	not a real headword
+roots-2141	plural	–
+roots-2142	plural	–
+roots-2147	meaning	plot; action
+roots-2156	meaning	till, checkout
+roots-2157	de	Die Herkunft des Wortes ist unklar.
+roots-2157	en	The origin of the word is unclear.
+roots-2157	plural	–
+roots-2158	meaning	front
+roots-2160	ipa	ˈaʊ̯sˌdʁʏklɪç
+roots-2163	drop	not a real headword
+roots-2164	plural	–
+roots-2166	meaning	bread
+roots-2168	meaning	to put on, to get dressed
+roots-2170	meaning	attack; notice
+roots-2174	de	Ich brauche nach der Arbeit viel Schlaf.
+roots-2174	en	I need a lot of sleep after work.
+roots-2174	plural	–
+roots-2177	meaning	present; presence
+roots-2178	ipa	ˈpasn̩t
+roots-2179	de	Mein Bruder ist seit zwei Jahren Single.
+roots-2180	meaning	in that respect
+roots-2182	drop	participle, not a headword
+roots-2184	meaning	insurance
+roots-2185	ipa	ˈlɛʁnən
+roots-2190	de	Wir hatten eine interessante Unterhaltung.
+roots-2190	en	We had an interesting conversation.
+roots-2190	ipa	ʊntɐˈhaltʊŋ
+roots-2193	ipa	ˈaʊ̯toˌfaːʁɐ
+roots-2193	meaning	driver, motorist
+roots-2195	meaning	cake
+roots-2200	de	Das war ein direkter Treffer.
+roots-2200	en	That was a direct hit.
+roots-2200	meaning	hit; goal
+roots-2207	meaning	recently
+roots-2207	pos	ADV
+roots-2209	meaning	food item, groceries
+roots-2212	meaning	story, plot
+roots-2213	meaning	to observe, to note
+roots-2216	de	Mein linkes Ohr tut weh.
+roots-2216	en	My left ear hurts.
+roots-2219	display	die Bedenken
+roots-2219	meaning	concerns, doubts
+roots-2219	pos	NOUN · PLURAL
+roots-2221	ipa	ɪnteˈɡʁiːɐ̯t
+roots-2223	meaning	recipe; prescription
+roots-2225	meaning	to concern
+roots-2226	ipa	ˈaʊ̯sɡəˌzɛt͡st
+roots-2229	meaning	defence
+roots-2229	plural	–
+roots-2230	meaning	whole, entire
+roots-2231	meaning	status
+roots-2233	de	Das ist nur ein scheinbarer Widerspruch.
+roots-2233	en	That is only an apparent contradiction.
+roots-2233	meaning	apparent, seeming
+roots-2239	meaning	saying, slogan
+roots-2240	meaning	to push; to bump
+roots-2241	ipa	ˈtʁɛnʊŋ
+roots-2243	ipa	voˈʁaʊ̯f
+roots-2244	de	Ein Mann namens Müller hat angerufen.
+roots-2244	en	A man by the name of Müller called.
+roots-2244	ipa	ˈnaːməns
+roots-2244	meaning	by the name of
+roots-2246	meaning	magazine
+roots-2247	meaning	chaos
+roots-2248	ipa	ɡəˈfɛːɐ̯dət
+roots-2251	ipa	bəˈʃtantˌtaɪ̯l
+roots-2253	drop	participle, not a headword
+roots-2259	meaning	paragraph; heel
+roots-2260	meaning	dependent, reliant
+roots-2263	meaning	trousers
+roots-2265	drop	not vocabulary
+roots-2266	meaning	limited
+roots-2267	meaning	to switch off
+roots-2275	meaning	update
+roots-2276	drop	not a German word in this form; die Medien is covered
+roots-2277	ipa	pʁəˈmi̯eːʁə
+roots-2277	meaning	premiere
+roots-2281	de	Der Austausch mit anderen Studenten ist wichtig.
+roots-2281	en	Exchange with other students is important.
+roots-2281	meaning	exchange
+roots-2281	plural	–
+roots-2282	meaning	nursery, kindergarten
+roots-2284	meaning	passion
+roots-2285	meaning	castle
+roots-2286	de	Der Unterricht fällt heute aus.
+roots-2286	en	Lessons are cancelled today.
+roots-2286	meaning	to be cancelled
+roots-2299	drop	not a real headword
+roots-2301	meaning	negotiation; hearing
+roots-2302	meaning	nature; being
+roots-2306	drop	colour noun; grün is in A2
+roots-2310	de	Ich habe große Achtung vor ihr.
+roots-2310	en	I have great respect for her.
+roots-2310	meaning	respect; attention
+roots-2313	meaning	template
+roots-2315	de	Mein Knie tut immer noch weh.
+roots-2315	en	My knee still hurts.
+roots-2315	meaning	sore (weh tun: to hurt)
+roots-2316	meaning	to take into account
+roots-2322	drop	slang
+roots-2323	ipa	ˈʃpiːlˌtaːk
+roots-2326	ipa	ɡəˈt͡siːlt
+roots-2327	ipa	ˈfʁaɪ̯ˌt͡saɪ̯t
+roots-2327	plural	–
+roots-2329	ipa	ɪndividuˈɛl
+roots-2330	ipa	ˈnʊt͡sn̩
+roots-2330	plural	–
+roots-2332	meaning	ministry
+roots-2335	ipa	ˈmaʁkətɪŋ
+roots-2336	de	Das ist ein klarer Widerspruch.
+roots-2336	en	That is a clear contradiction.
+roots-2340	ipa	ˈtɪkət
+roots-2341	ipa	ˈanɡəˌzeːən
+roots-2343	de	Die Banane ist gelb.
+roots-2343	en	The banana is yellow.
+roots-2345	de	Eines ist gewiss: Er kommt heute.
+roots-2345	en	One thing is certain: he is coming today.
+roots-2348	meaning	to appoint
+roots-2350	ipa	ʁedakˈt͡si̯oːn
+roots-2352	meaning	to take (medicine)
+roots-2357	meaning	argument, point
+roots-2359	drop	rare form; der Norden is in A2
+roots-2360	meaning	justice system
+roots-2362	meaning	exercise, practice
+roots-2366	meaning	gender, sex
+roots-2371	de	Die Miete für die Wohnung ist sehr hoch.
+roots-2371	en	The rent for the flat is very high.
+roots-2371	meaning	rent
+roots-2372	meaning	balance sheet; result
+roots-2373	plural	–
+roots-2374	ipa	atʁakˈtiːf
+roots-2379	de	Das alte Auto ist nicht mehr viel wert.
+roots-2379	en	The old car is not worth much any more.
+roots-2379	meaning	worth
+roots-2383	drop	participle, not a headword
+roots-2389	meaning	to study (at university)
+roots-2395	meaning	knowledge
+roots-2397	meaning	well …
+roots-2398	plural	–
+roots-2401	ipa	ˈɔftmaːls
+roots-2402	drop	political jargon
+roots-2404	plural	–
+roots-2406	meaning	misplaced
+roots-2407	meaning	half-time
+roots-2412	meaning	fit, in good shape
+roots-2413	drop	rare form; der Osten is in A2
+roots-2416	ipa	fɛɐ̯ˈpasn̩
+roots-2416	meaning	to miss
+roots-2418	drop	same front as das Gehalt
+roots-2419	ipa	ˈvaːɐ̯ˌneːmən
+roots-2420	meaning	rubbish
+roots-2423	meaning	aspect
+roots-2424	drop	rare word, wrong example
+roots-2426	meaning	to block
+roots-2427	meaning	to clear, to vacate
+roots-2428	meaning	talent
+roots-2431	meaning	gallery
+roots-2432	meaning	to reserve
+roots-2442	meaning	calling; appeal
+roots-2443	meaning	organiser
+roots-2445	meaning	action, actions
+roots-2447	ipa	bəˈtʁɔɪ̯ʊŋ
+roots-2447	plural	–
+roots-2448	ipa	ˈvɛltˌmaɪ̯stɐ
+roots-2450	meaning	existence
+roots-2451	meaning	speed, pace
+roots-2453	drop	rare sense
+roots-2455	plural	–
+roots-2460	de	Sag mir bitte Bescheid, wenn du kommst.
+roots-2460	en	Please let me know when you are coming.
+roots-2460	meaning	notification
+roots-2462	meaning	primary school
+roots-2463	meaning	game, video game
+roots-2466	meaning	information
+roots-2471	ipa	ˈjeːmaːls
+roots-2473	meaning	fashion
+roots-2474	meaning	wave
+roots-2477	meaning	to paint; to cancel
+roots-2478	meaning	director
+roots-2480	meaning	element
+roots-2481	meaning	permit, approval
+roots-2483	ipa	ˈmaɪ̯stɐʃaft
+roots-2483	meaning	championship
+roots-2488	ipa	ˈaɪ̯nˌbʁɪŋən
+roots-2489	meaning	Nazi
+roots-2493	meaning	carrier; beam
+roots-2495	meaning	equaliser; balance
+roots-2495	plural	–
+roots-2497	ipa	kɔmpliˈt͡siːɐ̯t
+roots-2498	meaning	television, TV
+roots-2499	meaning	turning point
+roots-2499	plural	–
+roots-2506	meaning	extension; extra time
+roots-2508	meaning	to build, to erect
+roots-2509	meaning	summit, peak
+roots-2511	ipa	tuˈʁɪsmʊs
+roots-2512	meaning	wage
+roots-2515	drop	not vocabulary
+roots-2522	ipa	ˈhɪnˌzɪçtlɪç
+roots-2525	de	Bitte treten Sie ein!
+roots-2525	en	Please come in!
+roots-2525	meaning	to enter; to occur
+roots-2526	meaning	suffering, sorrow
+roots-2527	meaning	virus
+roots-2529	de	Die Polizei untersucht das Geschehen.
+roots-2529	en	The police are investigating the events.
+roots-2529	meaning	events
+roots-2529	plural	–
+roots-2532	meaning	to lock; to complete
+roots-2534	meaning	deal
+roots-2535	meaning	large number
+roots-2540	meaning	semi-final
+roots-2541	meaning	to invest; to create
+roots-2543	meaning	local council
+roots-2545	meaning	to pass on (a message)
+roots-2546	de	Auf dem Tisch liegt ein seltsamer Gegenstand.
+roots-2546	en	There is a strange object on the table.
+roots-2546	meaning	object; subject
+roots-2548	meaning	student
+roots-2549	ipa	ˈjaːʁəˌlaŋ
+roots-2549	meaning	for years
+roots-2549	pos	ADV
+roots-2551	meaning	national team
+roots-2557	plural	–
+roots-2558	drop	not vocabulary
+roots-2559	meaning	floor; stick
+roots-2560	drop	rare word, wrong example
+roots-2561	meaning	academy
+roots-2566	meaning	hammer
+roots-2568	ipa	voˈdʊʁç
+roots-2569	ipa	ˈbʊndəsˌlant
+roots-2570	meaning	while
+roots-2570	plural	–
+roots-2571	ipa	zoˈfiːl
+roots-2572	ipa	ˈzaɪ̯tn̩s
+roots-2573	drop	rare formal preposition
+roots-2574	meaning	phone call
+roots-2575	meaning	mark; note
+roots-2578	meaning	cancer; crab
+roots-2578	plural	–
+roots-2579	ipa	ˈʃtɛlʊŋˌnaːmə
+roots-2580	meaning	wing
+roots-2583	meaning	customs; duty
+roots-2584	meaning	consistent
+roots-2587	ipa	ˈaʊ̯sɡəˌʁɛçnət
+roots-2587	meaning	of all things, of all people
+roots-2589	meaning	to leave (to someone)
+roots-2595	ipa	fɛɐ̯ˈʃtɛkt
+roots-2597	meaning	devil
+roots-2599	ipa	kvalifikaˈt͡si̯oːn
+roots-2603	de	Es tut mir wirklich leid.
+roots-2603	en	I am really sorry.
+roots-2603	meaning	sorry (es tut mir leid)
+roots-2605	drop	colour noun, not vocabulary
+roots-2606	ipa	ɛɐ̯ˈkɛnbaːɐ̯
+roots-2609	ipa	motivaˈt͡si̯oːn
+roots-2609	plural	–
+roots-2610	plural	–
+roots-2611	de	Er kommt aus der Provinz.
+roots-2611	en	He comes from the provinces.
+roots-2611	meaning	province
+roots-2612	meaning	condition
+roots-2613	plural	–
+roots-2614	de	Der Kanzler spricht heute im Bundestag.
+roots-2614	en	The chancellor is speaking in the Bundestag today.
+roots-2614	meaning	chancellor
+roots-2618	plural	–
+roots-2619	drop	participle, rare sense
+roots-2620	de	Als Ausländer braucht man manchmal ein Visum.
+roots-2620	en	As a foreigner, you sometimes need a visa.
+roots-2621	meaning	assumption; acceptance
+roots-2622	plural	–
+roots-2626	meaning	quarter (of a year)
+roots-2632	de	Das ist nur bedingt richtig.
+roots-2632	en	That is only partly right.
+roots-2632	ipa	bəˈdɪŋt
+roots-2632	meaning	conditional; partly
+roots-2635	meaning	trade union
+roots-2638	drop	not vocabulary
+roots-2640	drop	rare Swiss sense
+roots-2642	meaning	box
+roots-2646	drop	same front as das Schild
+roots-2647	meaning	expert report
+roots-2648	meaning	troop; team
+roots-2649	meaning	cable
+roots-2660	drop	participle, not a headword
+roots-2663	ipa	ˈvɪla
+roots-2663	meaning	villa
+roots-2665	meaning	documentary; documentation
+roots-2668	meaning	seminar
+roots-2672	meaning	vegetables
+roots-2673	meaning	driving licence
+roots-2674	de	Mein Arm ist gebrochen.
+roots-2674	en	My arm is broken.
+roots-2676	de	Wir ziehen nächste Woche in die neue Wohnung ein.
+roots-2676	en	We are moving into the new flat next week.
+roots-2676	meaning	to move in
+roots-2679	de	Ich verweise auf meine letzte E-Mail.
+roots-2679	en	I refer to my last email.
+roots-2679	meaning	to refer
+roots-2682	drop	rare word
+roots-2684	de	Sie können sich über das Portal anmelden.
+roots-2684	en	You can register via the portal.
+roots-2684	meaning	portal
+roots-2686	drop	participle, not a headword
+roots-2691	de	Der Trainer wählt den Kader für die Weltmeisterschaft aus.
+roots-2691	display	der Kader
+roots-2691	en	The coach is picking the squad for the World Cup.
+roots-2691	meaning	squad
+roots-2691	pos	NOUN · MASC
+roots-2701	meaning	colourful
+roots-2706	drop	not vocabulary
+roots-2708	ipa	zoˈfɛʁn
+roots-2709	meaning	tyre
+roots-2710	meaning	to practise; to exert
+roots-2717	de	Wir haben einen Chat für die Familie.
+roots-2717	en	We have a chat for the family.
+roots-2717	meaning	chat
+roots-2719	meaning	pilot
+roots-2721	plural	–
+roots-2722	meaning	reception; welcome
+roots-2727	meaning	classical music
+roots-2728	ipa	ˈanˌlɛslɪç
+roots-2729	plural	–
+roots-2730	meaning	accident; misfortune
+roots-2732	meaning	chair
+roots-2734	meaning	file
+roots-2736	ipa	ˈʃpɔʁtlɪç
+roots-2736	meaning	sporty, athletic
+roots-2737	meaning	civil servant, official
+roots-2739	ipa	zaˈniːʁʊŋ
+roots-2740	de	Sie möchte ein Haus erwerben.
+roots-2740	en	She would like to purchase a house.
+roots-2740	meaning	to acquire, to purchase
+roots-2745	de	Sie können Ihren Mantel hier ablegen.
+roots-2745	en	You can take your coat off here.
+roots-2745	meaning	to take off; to sit (exam)
+roots-2750	display	das Lob
+roots-2750	plural	–
+roots-2750	pos	NOUN · NEUT
+roots-2752	meaning	disruption; disorder
+roots-2759	meaning	exit; outcome
+roots-2760	de	Ich habe einen großen Schreck bekommen.
+roots-2760	en	I got a big fright.
+roots-2760	plural	–
+roots-2766	de	Ich lege das Fleisch auf eine Platte.
+roots-2766	en	I put the meat on a platter.
+roots-2766	meaning	plate, slab; record
+roots-2768	meaning	about (zustande kommen)
+roots-2769	drop	participle, not a headword
+roots-2771	ipa	fɛɐ̯ˈʃtɛʁkn̩
+roots-2772	meaning	rehearsal; sample; test
+roots-2776	de	Im Vorfeld der Wahl gab es viele Diskussionen.
+roots-2776	en	In the run-up to the election there was a lot of discussion.
+roots-2776	ipa	ˈfoːɐ̯ˌfɛlt
+roots-2776	meaning	run-up
+roots-2776	plural	–
+roots-2778	meaning	access
+roots-2779	meaning	capital
+roots-2780	meaning	rage, anger
+roots-2781	ipa	ɛntˈʃpant
+roots-2785	meaning	café
+roots-2786	meaning	block; pad
+roots-2787	meaning	to miss
+roots-2789	display	wehren
+roots-2790	meaning	to apply (for a job)
+roots-2791	meaning	to fear
+roots-2792	meaning	mouse
+roots-2793	ipa	ˈaltˌʃtat
+roots-2793	meaning	old town
+roots-2794	meaning	American (US)
+roots-2797	drop	rare word
+roots-2798	de	Dieser Stuhl ist aus Metall.
+roots-2798	en	This chair is made of metal.
+roots-2799	ipa	loˈkaːl
+roots-2802	ipa	ˈʃtaːtlɪç
+roots-2802	meaning	state, state-run
+roots-2809	ipa	ˈanˌklaːɡə
+roots-2811	ipa	ˈɡʁaːfɪk
+roots-2812	ipa	ʁeˈʒiː
+roots-2812	meaning	direction (film, theatre)
+roots-2812	plural	–
+roots-2816	ipa	ˈklasɪkɐ
+roots-2816	meaning	classic
+roots-2817	ipa	ˈdeːmʔɛntˌʃpʁɛçn̩t
+roots-2817	meaning	accordingly
+roots-2817	pos	ADV
+roots-2820	de	Alle Angaben sind ohne Gewähr.
+roots-2820	en	No guarantee is given for this information.
+roots-2820	meaning	guarantee
+roots-2821	meaning	to put up with, to accept
+roots-2827	meaning	grey
+roots-2832	meaning	to come towards
+roots-2833	meaning	competence, skill
+roots-2834	meaning	order
+roots-2835	meaning	offspring; new talent
+roots-2835	plural	–
+roots-2836	meaning	madness
+roots-2839	ipa	fɛɐ̯ˈp͡flɪçtʊŋ
+roots-2840	meaning	to keep watch
+roots-2847	ipa	ʊmˈʃtʁɪtn̩
+roots-2848	meaning	ball; bullet
+roots-2849	meaning	broadcast; transfer
+roots-2851	meaning	slice; pane
+roots-2862	de	Ich gehe nach Hause, ehe es regnet.
+roots-2862	en	I am going home before it rains.
+roots-2862	meaning	before
+roots-2866	drop	political jargon
+roots-2870	meaning	south, southern
+roots-2876	meaning	hobby
+roots-2878	meaning	Bundesrat (federal council)
+roots-2878	plural	–
+roots-2881	ipa	ɛɐ̯ˈʁaɪ̯çbaːɐ̯
+roots-2882	meaning	teenager, young person
+roots-2883	meaning	demonstration, protest
+roots-2884	ipa	ˈkɔntɛkst
+roots-2889	meaning	regulation; purpose
+roots-2890	meaning	jury
+roots-2891	plural	–
+roots-2895	meaning	isolated case
+roots-2897	drop	participle, broken example
+roots-2905	drop	not a headword; needs care a flashcard can't give
+roots-2912	ipa	hɛˈʁaʊ̯sˌfɪndn̩
+roots-2916	meaning	rescue
+roots-2916	plural	–
+roots-2917	meaning	main station
+roots-2920	ipa	ˈvaːɐ̯ˌneːmʊŋ
+roots-2923	display	der Blog
+roots-2923	pos	NOUN · MASC
+roots-2927	meaning	cast; occupation
+roots-2928	meaning	cheese
+roots-2928	plural	–
+roots-2929	de	Der Gefangene sitzt in seiner Zelle.
+roots-2929	en	The prisoner is sitting in his cell.
+roots-2929	meaning	cell
+roots-2931	de	In Kürze beginnt der Film.
+roots-2931	en	The film starts shortly.
+roots-2934	ipa	t͡suˈmaɪ̯st
+roots-2936	ipa	ˈaʁbaɪ̯t͡sˌmaʁkt
+roots-2936	meaning	job market
+roots-2938	meaning	origin, formation
+roots-2938	plural	–
+roots-2939	ipa	ˈlantɡəˌʁɪçt
+roots-2940	drop	political jargon
+roots-2942	ipa	ˈaʊ̯fɡəˌløːst
+roots-2942	meaning	distraught
+roots-2943	meaning	affair, scandal
+roots-2945	de	Das Stück hat drei Akte.
+roots-2945	en	The play has three acts.
+roots-2945	meaning	act
+roots-2948	ipa	fɛɐ̯ˈliːpt
+roots-2949	meaning	prey; loot
+roots-2949	plural	–
+roots-2950	ipa	bəˈdʁoːʊŋ
+roots-2954	meaning	opera
+roots-2955	meaning	presentation
+roots-2956	meaning	computer
+roots-2959	meaning	French
+roots-2961	meaning	notice, dismissal
+roots-2963	ipa	ˈdaʊ̯nloːt
+roots-2963	meaning	download
+roots-2964	drop	rare word, wrong example
+roots-2967	ipa	aʊ̯fʔaɪ̯ˈnandɐ
+roots-2968	meaning	congress, conference
+roots-2969	ipa	bəˈʔaɪ̯ndʁʊkn̩t
+roots-2972	ipa	yːbɐˈleːkt
+roots-2972	meaning	considered, careful
+roots-2974	ipa	ˈbaʊ̯ˌʔaʁbaɪ̯tn̩
+roots-2976	meaning	record
+roots-2977	ipa	foˈʁaʊ̯sˌzɪçt
+roots-2978	ipa	ʊmˈfasn̩t
+roots-2981	ipa	ˈɪnhaltlɪç
+roots-2981	meaning	in terms of content
+roots-2983	de	Das Hemd hat blaue Streifen.
+roots-2983	en	The shirt has blue stripes.
+roots-2983	meaning	stripe, strip
+roots-2984	ipa	ˈbɪznəs
+roots-2984	meaning	business
+roots-2990	ipa	pʁofɛsi̯oˈnɛl
+roots-2991	meaning	author (female)
+roots-2992	ipa	ˈsɛntɐ
+roots-2992	meaning	shopping centre
+roots-2996	drop	rare word
+roots-3001	meaning	start, way in
+roots-3002	drop	slang
+roots-3007	ipa	bəˈkɛmp͡fn̩
+roots-3008	drop	participle, not a headword
+roots-3009	ipa	pʁoˈbleːmloːs
+roots-3009	meaning	trouble-free
+roots-3010	de	Bitte ignoriere meine Nachricht nicht.
+roots-3010	en	Please do not ignore my message.
+roots-3024	plural	–
+roots-3025	ipa	ˈvoːnən
+roots-3025	meaning	living, housing
+roots-3026	meaning	version; socket; composure
+roots-3028	de	Der Fuchs läuft durch den Wald.
+roots-3028	en	The fox runs through the forest.
+roots-3028	meaning	fox
+roots-3030	meaning	account
+roots-3032	meaning	DJ
+roots-3033	ipa	ˈaɪ̯nˌzeːən
+roots-3033	meaning	to realise, to accept
+roots-3036	drop	participle, not a headword
+roots-3040	ipa	modeˈʁaːtoːɐ̯
+roots-3040	meaning	presenter, host
+roots-3041	meaning	unsure; unsafe
+roots-3045	meaning	catalogue
+roots-3048	meaning	lie
+roots-3050	drop	rare sense, clumsy example
+roots-3055	plural	–
+roots-3057	ipa	ˈvaɪ̯tɐˌmaxn̩
+roots-3059	meaning	rate, quota
+roots-3060	plural	–
+roots-3061	meaning	singer (female)
+roots-3064	ipa	foˈʁaʊ̯sˌzɪçtlɪç
+roots-3067	ipa	ˈaʊ̯sˌblɪk
+roots-3070	meaning	moving in
+roots-3073	meaning	craft, trade
+roots-3074	plural	–
+roots-3075	ipa	bəˈʁuːflɪç
+roots-3079	drop	proper name, not vocabulary
+roots-3080	meaning	minutes; protocol
+roots-3081	ipa	ˈmɪtɡliːtʃaft
+roots-3083	meaning	cup
+roots-3084	meaning	complaint
+roots-3085	ipa	t͡sɛɐ̯ˈʃtøːʁʊŋ
+roots-3087	ipa	ˈaɪ̯nˌʃʁɛŋkʊŋ
+roots-3089	de	Das Parlament hat zwei Kammern.
+roots-3089	en	The parliament has two chambers.
+roots-3089	meaning	chamber
+roots-3091	meaning	pound
+roots-3092	drop	participle, not a headword
+roots-3093	ipa	altɛʁnaˈtiːf
+roots-3095	ipa	ˈʃpiːlˌt͡saɪ̯t
+roots-3096	meaning	to deny, to dispute
+roots-3097	ipa	diaˈɡnoːzə
+roots-3098	meaning	bad; sick
+roots-3099	meaning	teacher (female)
+roots-3100	drop	rare sense
+roots-3103	de	Er erreicht endlich das nächste Level im Spiel.
+roots-3103	display	das Level
+roots-3103	meaning	level
+roots-3103	pos	NOUN · NEUT
+roots-3106	meaning	to record; to grasp
+roots-3108	meaning	pub, restaurant
+roots-3109	ipa	bəˈʁɛçnʊŋ
+roots-3112	meaning	within
+roots-3113	ipa	ˈaʊ̯sˌveːɐ̯tʊŋ
+roots-3115	ipa	ˈfoːɐ̯ˌʃpʁʊŋ
+roots-3115	meaning	lead, head start
+roots-3118	meaning	board, blackboard
+roots-3120	ipa	bəˈdɛkt
+roots-3122	ipa	voˈʁan
+roots-3124	ipa	fakt
+roots-3125	meaning	to follow later

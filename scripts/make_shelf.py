@@ -33,7 +33,7 @@ roots_csv = os.path.join(here, "..", "SampleData", "German", "roots-first-full.c
 fixes_tsv = os.path.join(here, "shelf-data", "german-fixes.tsv")
 
 # Levels read card by card against the card standard (see german-fixes.tsv).
-REVIEWED = {"A1", "A2"}
+REVIEWED = {"A1", "A2", "B1"}
 NO_PLURAL = "–"  # Card.noPlural in the app
 
 FIXES = {}
@@ -65,7 +65,10 @@ BRITISH = {
     "grocery store": "supermarket", "drugstore": "chemist's", "pharmacy": "pharmacy", "cookie": "biscuit",
     "cookies": "biscuits", "candy": "sweets", "soccer ball": "football", "truck": "lorry", "trucks": "lorries",
     "railroad": "railway", "fall semester": "autumn term", "licence plate": "number plate",
-    "license plate": "number plate", "driver's license": "driving licence", "takeoff": "take-off",
+    "license plate": "number plate", "driver's license": "driving licence", "takeoff": "take-off", "cozy": "cosy", "catalog": "catalogue", "tire": "tyre", "tires": "tyres",
+    "mommy": "mummy", "plow": "plough", "theater director": "theatre director", "labor union": "trade union",
+    "kilogram": "kilogram", "cafe": "café", "favorites": "favourites", "neighboring": "neighbouring",
+    "honest": "honest", "counselor": "counsellor", "jewelery": "jewellery", "math": "maths",
 }
 BRITISH_RE = re.compile(r"\b(" + "|".join(sorted(map(re.escape, BRITISH), key=len, reverse=True)) + r")\b", re.I)
 
