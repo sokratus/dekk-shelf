@@ -14,7 +14,7 @@ plural ("–" for a noun with no plural), ipa, de and en (the example and its En
 drop (the value says why the card is left out). Levels in REVIEWED have been read card by
 card: they also get British spellings and no made-up plurals for uncountable nouns.
 
-Writes <out_dir>/decks/<id>.json and adds or replaces its decks in <out_dir>/catalogue.json,
+Writes <out_dir>/decks/<id>/<version>.json and adds or replaces its decks in <out_dir>/catalogue.json,
 leaving the other decks alone. A deck whose contents changed gets the next `version`, which
 is how the app knows to refresh a copy someone already added. The app bundles the catalogue
 and the starter deck; the other decks download on demand from the public
@@ -224,8 +224,6 @@ known = {e["id"]: e for e in catalogue["decks"]}
 for d in decks:
     body = json.dumps({"format": FORMAT, "id": d["id"], "title": d["title"], "language": "de", "cards": d["cards"]},
                       ensure_ascii=False, separators=(",", ":")).encode("utf-8")
-    with open(os.path.join(out, "decks", f"{d['id']}.json"), "wb") as fh:
-        fh.write(body)
     # Peek: three nouns, one of each gender where the deck has them.
     peek = []
     for art in ("die", "das", "der"):
@@ -242,6 +240,11 @@ for d in decks:
                   "cardCount": len(d["cards"]), "bytes": len(body), "sha256": sha,
                   "version": entry["version"] + 1 if changed else entry["version"],
                   "source": d["source"], "peek": peek, "starter": d["id"] == STARTER})
+    # Each version gets a file of its own, never rewritten: shipped apps check the bytes
+    # against the catalogue they carry. decks/<id>.json stays as it is for older apps.
+    os.makedirs(os.path.join(out, "decks", d["id"]), exist_ok=True)
+    with open(os.path.join(out, "decks", d["id"], f"{entry['version']}.json"), "wb") as fh:
+        fh.write(body)
     print(f"{d['id']:15} {len(d['cards']):5} cards {len(body) / 1024:7.0f} KB  v{entry['version']}{'  changed' if changed else ''}")
 with open(cat_path, "w", encoding="utf-8") as fh:
     json.dump(catalogue, fh, ensure_ascii=False, indent=1)

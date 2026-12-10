@@ -3,11 +3,23 @@
 The ready-made decks behind **Find a deck** in Dekk. The app ships `catalogue.json` and the starter deck, and downloads every other deck from here when you tap *Add & start*:
 
 ```
-https://sokratus.github.io/dekk-shelf/catalogue.json
-https://sokratus.github.io/dekk-shelf/decks/<id>.json
+https://sokratus.github.io/dekk-shelf/decks/<id>/<version>.json
+https://sokratus.github.io/dekk-shelf/media/<name>
 ```
 
-Each deck file is checked against the `sha256` in the catalogue before Dekk adds it.
+Each deck file is checked against the `sha256` in the catalogue the app carries before Dekk adds it.
+
+## The publishing rule: never change a published file
+
+Every copy of Dekk out there carries its own catalogue, with each deck's version and checksum, and downloads exactly that version. So:
+
+- **A published file is never rewritten or removed.** A corrected deck is a new `version`, written to a new `decks/<id>/<version>.json`; the old versions stay where they are. The builders do this.
+- **`decks/<id>.json` is version 1, for good.** Apps from before versioned files (build 248 and earlier) download that path, so it stays byte for byte the same as `decks/<id>/1.json`.
+- **Pictures** in `media/` are never changed either; a new picture gets a new name.
+- **The catalogue only gains fields.** Apps ignore fields they don't know; never rename or remove one, or change what one means.
+- **Check before publishing:** `python3 -I scripts/check_shelf.py . --base origin/main`. It fails if a deck wouldn't read in Dekk (missing file, checksum, a missing or mistyped field, a missing picture) or if a published file changed. The same check runs on every push and pull request.
+
+Dekk also has a test that downloads and reads every deck in its catalogue from here, so an app build can't ship with a catalogue the shelf doesn't serve.
 
 | Deck | Cards | Source |
 |---|---|---|
