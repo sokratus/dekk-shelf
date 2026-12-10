@@ -26,7 +26,7 @@ Dekk also has a test that downloads and reads every deck in its catalogue from h
 | German A1, A2, B1, B2 | 498 / 990 / 1,474 / 2,001 | Roots First |
 | German B2 · Part 1 and Part 2 | 775 / 775 | German Vocabulary Anki Decks |
 | German for the driving test | 350 | German Vocabulary Anki Decks |
-| German in sentences · A1, A2, B1 | 500 / 477 / 500 | Tatoeba |
+| German in sentences · A1, A2, B1 | 487 / 477 / 484 | Tatoeba |
 
 ## Credits and licence
 
