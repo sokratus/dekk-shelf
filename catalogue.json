@@ -43,10 +43,10 @@
    "subtitle": "Everyday German, roots before compounds",
    "language": "de",
    "level": "A2",
-   "cardCount": 990,
-   "bytes": 241234,
-   "sha256": "354ef98fe83ad392436256f854f62c76c28b9789eb8dec8a9b6f582f7f495c7f",
-   "version": 2,
+   "cardCount": 1196,
+   "bytes": 290926,
+   "sha256": "389eb36a78044e4bea604128dc96c8d1f09ffa718376a05be2b2565aadd7c74c",
+   "version": 3,
    "source": {
     "name": "Roots First",
     "author": "Blake Caldwell",
@@ -55,18 +55,18 @@
    },
    "peek": [
     {
-     "front": "Stimme",
-     "back": "voice; vote",
+     "front": "Tante",
+     "back": "aunt",
      "article": "die"
     },
     {
-     "front": "Band",
-     "back": "ribbon, tape",
+     "front": "Regal",
+     "back": "shelf, shelves",
      "article": "das"
     },
     {
-     "front": "Samstag",
-     "back": "Saturday",
+     "front": "Onkel",
+     "back": "uncle",
      "article": "der"
     }
    ],
