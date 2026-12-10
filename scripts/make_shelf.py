@@ -170,26 +170,48 @@ def salem_notes(folder):
 
 
 def salem_card(prefix, nid, f):
+    id = f"{prefix}-{nid}"
+    fix = FIXES.get(id, {})
+    if "drop" in fix:
+        return None
     word = plain(f["Word"])
     g = (f.get("Gender") or "").strip()
     if not g:
         m = re.search(r'class="(m|f|n|pl)"', f["Word"])
         g = m.group(1) if m else ""
+    plural = plain(f["Plural"]).removeprefix("Pl.").strip() or None
+    # "der Lehrer / die Lehrerin": the card asks one word, so it keeps the first form.
+    if g in ARTICLE and " / " in word:
+        word = word.split(" / ")[0]
+        plural = plural.split(" / ")[0] if plural else None
+    word = re.sub(r"\s*\([^)]*\)$", "", word)  # "die Straßenverkehrsordnung (StVO)"
+    separable = "·" in word
+    word = word.replace("·", "")  # "um·schreiben"
     article = None
     front = word
     if g in ARTICLE and word.startswith(ARTICLE[g] + " "):
         article, front = ARTICLE[g], word[len(ARTICLE[g]) + 1:]
+        if " " in front:  # "der grüne Pfeil" is a phrase: shown whole, with no der/die/das question
+            article, front = None, word
     elif g == "pl" and word.startswith("die "):
         article, front = Card_plural_only, word[4:]
+    front = fix.get("display", front)
     pos = plain(f["POS"])
     grammar = f"{pos}, {GENDER_WORD[g]}" if pos == "Nomen" and g in GENDER_WORD else pos
+    if separable and pos == "Verb":
+        grammar = "Verb, trennbar"
     extra = plain(f["Grammar"])
     if extra:
         grammar = f"{grammar} · {extra}" if grammar else extra
-    plural = plain(f["Plural"]).removeprefix("Pl.").strip() or None
-    example = plain(re.sub(r"</?b>", "", f["Example"] or "")) or None
-    return card(f"{prefix}-{nid}", front, plain(f["Meaning"]), article, grammar or None, plural, f["IPA"],
-                example, plain(f["ExampleEN"]) or None)
+    if plural and "ohne Plural" in plural:
+        plural = NO_PLURAL
+    elif plural and "nur Plural" in plural:
+        plural = None
+    plural = fix.get("plural", plural)
+    example = fix.get("de") or plain(re.sub(r"</?b>", "", f["Example"] or "")) or None
+    english = fix.get("en") or plain(f["ExampleEN"]) or None
+    meaning = fix.get("meaning") or plain(f["Meaning"])
+    return card(id, front, meaning, article, grammar or None, plural, fix.get("ipa", f["IPA"]), example, english)
 
 
 # ---------------- The shelf ----------------
@@ -210,7 +232,7 @@ for folder, id, title, level, blurb in [] if salem_dir == "-" else [
     ("B2_2", "salem-b2-2", "German B2 · Part 2", "B2", "With verb tables and examples"),
     ("FS", "salem-driving", "German for the driving test", None, "Road signs, rules and the car"),
 ]:
-    cards = [salem_card(id, nid, f) for nid, f in salem_notes(folder)]
+    cards = [c for c in (salem_card(id, nid, f) for nid, f in salem_notes(folder)) if c]
     decks.append({"id": id, "title": title, "subtitle": blurb, "level": level, "source": SALEM, "cards": cards})
 
 STARTER = "roots-a1"

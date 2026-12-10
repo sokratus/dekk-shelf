@@ -24,7 +24,7 @@ Dekk also has a test that downloads and reads every deck in its catalogue from h
 | Deck | Cards | Source |
 |---|---|---|
 | German A1, A2, B1, B2 | 498 / 990 / 1,474 / 2,001 | Roots First |
-| German B2 · Part 1 and Part 2 | 776 / 776 | German Vocabulary Anki Decks |
+| German B2 · Part 1 and Part 2 | 775 / 775 | German Vocabulary Anki Decks |
 | German for the driving test | 350 | German Vocabulary Anki Decks |
 | German in sentences · A1, A2, B1 | 500 / 477 / 500 | Tatoeba |
 
@@ -33,7 +33,7 @@ Dekk also has a test that downloads and reads every deck in its catalogue from h
 The word decks are shared under **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**. It has been modified: it is converted to Dekk's card format, articles and plurals are split into their own fields, markup is removed, and audio is left out.
 
 - **Roots First** by Blake Caldwell: <https://github.com/wblakecaldwell/anki-german-roots-first> (CC BY-SA 4.0). It draws on Wiktionary via kaikki.org (CC BY-SA), [wordfreq](https://github.com/rspeer/wordfreq) (CC BY-SA 4.0, built from SUBTLEX, OpenSubtitles, Google Books Ngrams and others), and the Leipzig Corpora Collection (CC BY 4.0). Modified by Dekk: meanings shortened, plurals and examples corrected, some cards left out, British spelling (see scripts/shelf-data/german-fixes.tsv).
-- **German Vocabulary Anki Decks** by Sajjad Salem: <https://github.com/salemsajjad/german-anki-decks> (CC BY-SA 4.0). Only the B2 and driving-test decks are used here.
+- **German Vocabulary Anki Decks** by Sajjad Salem: <https://github.com/salemsajjad/german-anki-decks> (CC BY-SA 4.0). Only the B2 and driving-test decks are used here. Modified by Dekk: one word per card, meanings shortened, two duplicates left out.
 
 The sentence decks (`sentences-*`) are shared under **[CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/)**, like their source:
 
