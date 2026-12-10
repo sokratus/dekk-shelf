@@ -33,7 +33,7 @@ roots_csv = os.path.join(here, "..", "SampleData", "German", "roots-first-full.c
 fixes_tsv = os.path.join(here, "shelf-data", "german-fixes.tsv")
 
 # Levels read card by card against the card standard (see german-fixes.tsv).
-REVIEWED = {"A1", "A2", "B1"}
+REVIEWED = {"A1", "A2", "B1", "B2"}
 NO_PLURAL = "–"  # Card.noPlural in the app
 
 FIXES = {}

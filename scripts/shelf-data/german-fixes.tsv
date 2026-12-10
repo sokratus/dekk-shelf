@@ -224,6 +224,7 @@ roots-0736	meaning	company; operation
 roots-0746	ipa	fɛɐ̯ˈmuːtlɪç
 roots-0750	de	Ich schaue gerade eine neue Serie.
 roots-0750	en	I am watching a new series at the moment.
+roots-0751	en	The city organises a large music festival every year.
 roots-0760	meaning	study, research
 roots-0764	plural	–
 roots-0767	meaning	violence; force
@@ -374,6 +375,7 @@ roots-1079	pos	ADJ
 roots-1080	meaning	east
 roots-1081	ipa	zaɪ̯tˈdeːm
 roots-1087	meaning	fire brigade
+roots-1089	meaning	to introduce; to import
 roots-1094	de	Das Telefon klingelt.
 roots-1094	en	The telephone is ringing.
 roots-1096	de	Entgegen meinem Rat ist er gefahren.
@@ -414,10 +416,13 @@ roots-1137	en	The line is busy.
 roots-1137	meaning	line, pipe; management
 roots-1140	en	My brother likes watching the Bundesliga.
 roots-1140	meaning	Bundesliga (German league)
+roots-1144	meaning	vending machine
 roots-1146	meaning	career
 roots-1148	meaning	fault, guilt; debt
 roots-1152	en	I forgot my phone.
 roots-1152	meaning	mobile phone
+roots-1156	meaning	trunk; tribe
+roots-1157	en	She wants to ride through the mountains during her holiday.
 roots-1164	meaning	parliament
 roots-1171	meaning	party
 roots-1172	meaning	theatre
@@ -436,6 +441,7 @@ roots-1196	meaning	relationship; ratio
 roots-1203	de	Ich trinke keinen Kaffee, stattdessen nehme ich Tee.
 roots-1203	en	I don't drink coffee; I'll have tea instead.
 roots-1206	meaning	furnishings; institution
+roots-1207	drop	archaic preposition
 roots-1208	ipa	daʁaʊ̯fˈhɪn
 roots-1210	meaning	home, homeland
 roots-1210	plural	–
@@ -620,12 +626,16 @@ roots-1572	meaning	to give (as a gift)
 roots-1577	meaning	brand; stamp
 roots-1579	meaning	course, progress
 roots-1580	meaning	trailer; fan; pendant
+roots-1582	de	Ich hätte gern die mittlere Größe.
+roots-1582	en	I would like the medium size.
+roots-1582	meaning	medium, middle
 roots-1585	meaning	grounds, terrain
 roots-1588	en	I take the underground to work.
 roots-1588	meaning	underground, metro
 roots-1590	meaning	minister
 roots-1591	meaning	injury
 roots-1594	meaning	reputation; call
+roots-1598	drop	rare senses
 roots-1601	meaning	punishment; fine
 roots-1603	meaning	everyday life
 roots-1617	plural	–
@@ -641,6 +651,7 @@ roots-1637	meaning	forum
 roots-1644	drop	not a real headword
 roots-1646	ipa	ˈzɪt͡sʊŋ
 roots-1648	meaning	to run, to operate
+roots-1649	meaning	public prosecutor
 roots-1654	drop	participle, not a headword
 roots-1656	meaning	edition; condition
 roots-1657	pos	ADJ
@@ -685,6 +696,7 @@ roots-1744	en	Patience is her greatest strength.
 roots-1744	meaning	strength
 roots-1749	meaning	operation, surgery
 roots-1756	ipa	finanˈt͡siːʁʊŋ
+roots-1761	drop	rare singular; die Finanzen is the word
 roots-1762	meaning	home
 roots-1763	de	Die Maße des Tisches sind perfekt für das Zimmer.
 roots-1763	en	The table's measurements are perfect for the room.
@@ -727,6 +739,7 @@ roots-1840	drop	not a real headword
 roots-1842	de	Die beiden Freunde sind leider auseinandergegangen.
 roots-1843	ipa	ˈnaːxˌvaɪ̯zn̩
 roots-1849	meaning	Russian person
+roots-1852	meaning	to explain, to clear up
 roots-1857	meaning	board, deck
 roots-1861	ipa	ˈfɛstivəl
 roots-1862	meaning	stock exchange
@@ -745,8 +758,12 @@ roots-1889	meaning	date
 roots-1890	drop	rare word, mostly a surname
 roots-1891	meaning	core; stone, pip
 roots-1893	meaning	bird
+roots-1894	de	Die Jury wertet jeden Sprung einzeln.
+roots-1894	en	The jury scores each jump individually.
+roots-1894	meaning	to rate, to score
 roots-1895	drop	participle, not a headword
 roots-1897	meaning	view; prospect
+roots-1898	en	The shooter aims exactly at the centre of the target.
 roots-1902	meaning	to delete; to put out
 roots-1911	de	Meine Oma wohnt in einem Heim.
 roots-1911	en	My grandma lives in a care home.
@@ -1005,6 +1022,8 @@ roots-2389	meaning	to study (at university)
 roots-2395	meaning	knowledge
 roots-2397	meaning	well …
 roots-2398	plural	–
+roots-2399	de	Sind Sie ledig oder verheiratet?
+roots-2399	en	Are you single or married?
 roots-2401	ipa	ˈɔftmaːls
 roots-2402	drop	political jargon
 roots-2404	plural	–
@@ -1110,9 +1129,13 @@ roots-2579	ipa	ˈʃtɛlʊŋˌnaːmə
 roots-2580	meaning	wing
 roots-2583	meaning	customs; duty
 roots-2584	meaning	consistent
+roots-2585	de	Ich habe nur einen Schein und keine Münzen.
+roots-2585	en	I only have a note and no coins.
+roots-2585	meaning	banknote; glow; appearance
 roots-2587	ipa	ˈaʊ̯sɡəˌʁɛçnət
 roots-2587	meaning	of all things, of all people
 roots-2589	meaning	to leave (to someone)
+roots-2593	en	We want to rent a small house for the holiday.
 roots-2595	ipa	fɛɐ̯ˈʃtɛkt
 roots-2597	meaning	devil
 roots-2599	ipa	kvalifikaˈt͡si̯oːn
@@ -1412,12 +1435,995 @@ roots-3103	pos	NOUN · NEUT
 roots-3106	meaning	to record; to grasp
 roots-3108	meaning	pub, restaurant
 roots-3109	ipa	bəˈʁɛçnʊŋ
+roots-3110	meaning	break, fracture; fraction
 roots-3112	meaning	within
 roots-3113	ipa	ˈaʊ̯sˌveːɐ̯tʊŋ
 roots-3115	ipa	ˈfoːɐ̯ˌʃpʁʊŋ
 roots-3115	meaning	lead, head start
 roots-3118	meaning	board, blackboard
+roots-3119	meaning	to add; to comply
 roots-3120	ipa	bəˈdɛkt
 roots-3122	ipa	voˈʁan
 roots-3124	ipa	fakt
 roots-3125	meaning	to follow later
+roots-3130	plural	–
+roots-3131	drop	colour noun, not vocabulary
+roots-3132	de	Ich kann dir nichts garantieren.
+roots-3132	en	I cannot guarantee you anything.
+roots-3139	meaning	human; humane
+roots-3150	de	Die Zitrone schmeckt sehr sauer.
+roots-3150	en	The lemon tastes very sour.
+roots-3166	plural	–
+roots-3176	meaning	to stand out
+roots-3180	drop	same front as das Erbe
+roots-3184	meaning	extreme, wild
+roots-3185	drop	not a headword
+roots-3186	meaning	municipality
+roots-3188	de	Dank des Autos bin ich sehr mobil.
+roots-3188	en	Thanks to the car I am very mobile.
+roots-3189	drop	slang
+roots-3194	drop	slang
+roots-3196	meaning	manure; rubbish
+roots-3197	en	I have to empty the bin first.
+roots-3199	en	The police are investigating the break-in at the flat.
+roots-3200	meaning	marked, characterised
+roots-3206	drop	rare sense; das Model is the common word
+roots-3211	en	I am spending my holiday in Italy this year.
+roots-3211	meaning	holidays
+roots-3212	plural	–
+roots-3217	meaning	to notice, to pick up
+roots-3219	meaning	canton
+roots-3220	plural	–
+roots-3222	meaning	chancellor (female)
+roots-3223	display	orientieren
+roots-3223	meaning	to orient oneself
+roots-3224	meaning	shower
+roots-3242	meaning	member of parliament
+roots-3247	plural	–
+roots-3252	meaning	brilliant
+roots-3254	drop	jargon
+roots-3256	de	Der Bauer besitzt einen Hektar Land.
+roots-3256	display	der Hektar
+roots-3256	plural	die Hektar
+roots-3256	pos	NOUN · MASC
+roots-3258	meaning	line-up; list
+roots-3259	meaning	blind
+roots-3263	drop	rare word; same front as der Regen
+roots-3264	drop	participle, not a headword
+roots-3272	meaning	seller, shop assistant
+roots-3275	drop	not a headword
+roots-3280	drop	not a headword
+roots-3281	drop	participle, not a headword
+roots-3284	en	The opponent's defence was very strong.
+roots-3284	meaning	defence
+roots-3284	plural	–
+roots-3290	meaning	characteristic, quality
+roots-3295	meaning	highlight
+roots-3296	en	The state must recognise the new passport.
+roots-3296	meaning	to recognise
+roots-3300	meaning	underground station
+roots-3303	en	I am packing my suitcase for the holiday.
+roots-3304	display	erholen
+roots-3304	meaning	to recover, to relax
+roots-3305	en	The defence lawyer helps the defendant in court.
+roots-3305	meaning	defender; defence lawyer
+roots-3315	meaning	orientation
+roots-3323	meaning	to stir; to move
+roots-3324	meaning	to carry out; to realise
+roots-3327	meaning	disability; obstruction
+roots-3333	plural	–
+roots-3335	drop	not a headword
+roots-3345	meaning	Chinese person
+roots-3349	meaning	gram
+roots-3349	plural	die Gramm
+roots-3351	de	Vor dem Kino steht eine lange Schlange.
+roots-3351	en	There is a long queue outside the cinema.
+roots-3351	meaning	snake; queue
+roots-3352	meaning	cupboard, wardrobe
+roots-3354	en	The police defused the bomb in the city centre.
+roots-3356	drop	not vocabulary
+roots-3359	plural	–
+roots-3363	meaning	promise
+roots-3367	drop	not a headword
+roots-3376	meaning	issued; exhibited
+roots-3381	en	He is the favourite to win.
+roots-3381	meaning	favourite
+roots-3383	meaning	click
+roots-3387	drop	participle, not a headword
+roots-3388	meaning	fulfilment
+roots-3388	plural	–
+roots-3391	meaning	minus, deficit
+roots-3394	plural	–
+roots-3395	plural	–
+roots-3396	meaning	diesel
+roots-3397	meaning	survey; elevation
+roots-3398	meaning	jewellery
+roots-3398	plural	–
+roots-3401	drop	English twin of der Laden
+roots-3403	meaning	to be subject to; to lose
+roots-3406	de	Sie findet ihn sehr sexy.
+roots-3406	en	She finds him very sexy.
+roots-3407	meaning	intervention; operation
+roots-3408	display	das Freie
+roots-3408	meaning	open air, outdoors
+roots-3411	plural	–
+roots-3413	plural	–
+roots-3415	drop	rare; wrong spelling in example
+roots-3423	meaning	male
+roots-3426	meaning	battery (rechargeable)
+roots-3427	meaning	target group
+roots-3430	drop	participle, not a headword
+roots-3437	meaning	Pole, Polish person
+roots-3438	meaning	fridge
+roots-3445	en	The villain wants to kill the hero in the film.
+roots-3448	meaning	mode
+roots-3450	en	The car has a licence plate from Berlin.
+roots-3450	meaning	number plate; feature
+roots-3451	display	lohnen
+roots-3451	meaning	to be worth it
+roots-3452	drop	participle, not a headword
+roots-3458	meaning	fruit
+roots-3459	de	Der Lärm geht mir auf die Nerven.
+roots-3459	en	The noise is getting on my nerves.
+roots-3465	en	Please throw the rubbish in the bin.
+roots-3465	meaning	bin; tonne
+roots-3470	meaning	smell, odour
+roots-3475	meaning	to move house; to change
+roots-3478	en	We are looking for cheap accommodation for our holiday.
+roots-3479	meaning	A-levels (school exam)
+roots-3479	plural	–
+roots-3480	meaning	departure; exit
+roots-3482	meaning	fuse; safeguarding
+roots-3486	en	I will cook dinner while you clean the flat.
+roots-3490	de	Ich habe mir auf die Zunge gebissen.
+roots-3490	en	I bit my tongue.
+roots-3494	en	The actors are performing the new play at the theatre.
+roots-3495	plural	–
+roots-3497	meaning	ensemble
+roots-3502	meaning	match
+roots-3505	de	Die Einnahmen der Firma sind gestiegen.
+roots-3505	en	The company's income has risen.
+roots-3505	meaning	income; intake
+roots-3507	meaning	dismantling; mining; cuts
+roots-3507	plural	–
+roots-3509	en	I want to rent out my flat to a student.
+roots-3512	meaning	tank; armour
+roots-3515	meaning	female; feminine
+roots-3518	meaning	to divorce; to separate
+roots-3519	meaning	beyond
+roots-3521	meaning	master's degree
+roots-3522	drop	colour noun, not vocabulary
+roots-3525	plural	–
+roots-3527	meaning	hit
+roots-3532	meaning	breakthrough
+roots-3534	drop	participle, wrong example
+roots-3535	meaning	DVD
+roots-3536	drop	political jargon
+roots-3537	meaning	disappointment
+roots-3544	meaning	arch; bow; sheet
+roots-3545	meaning	to slip one's mind
+roots-3546	de	Der Film ist sehr brutal.
+roots-3546	en	The film is very brutal.
+roots-3552	meaning	Turk, Turkish person
+roots-3554	en	There are many nice people in our neighbourhood.
+roots-3555	plural	–
+roots-3565	drop	not German vocabulary
+roots-3566	drop	not a single word
+roots-3577	de	In der Zwischenzeit lese ich ein Buch.
+roots-3579	meaning	gradual, gradually
+roots-3583	en	I only found one copy of this book in the shop.
+roots-3585	meaning	workshop
+roots-3591	drop	not a headword
+roots-3593	de	Viele Juden leben in Berlin.
+roots-3593	en	Many Jews live in Berlin.
+roots-3596	meaning	comeback
+roots-3599	de	Er hat ein Verbrechen begangen.
+roots-3599	en	He committed a crime.
+roots-3599	meaning	to commit
+roots-3600	meaning	mental, intellectual
+roots-3607	meaning	bodily harm, assault
+roots-3609	meaning	to say goodbye; to pass (a law)
+roots-3614	drop	not a headword
+roots-3615	en	I have to buy a new licence for the software.
+roots-3616	plural	–
+roots-3621	meaning	artist (female)
+roots-3624	meaning	subsequent, belated
+roots-3625	display	das Start-up
+roots-3625	meaning	start-up
+roots-3625	pos	NOUN · NEUT
+roots-3626	de	Welch eine Überraschung!
+roots-3626	display	welch
+roots-3626	en	What a surprise!
+roots-3626	meaning	what (a)
+roots-3631	drop	participle, not a headword
+roots-3633	meaning	reinforcement
+roots-3634	drop	rare sense
+roots-3635	de	Die Pleite der Firma kam überraschend.
+roots-3635	en	The company's bankruptcy came as a surprise.
+roots-3635	meaning	bankruptcy; flop
+roots-3636	de	Die politische Ausrichtung der Partei ändert sich.
+roots-3636	en	The party's political orientation is changing.
+roots-3639	drop	archaic
+roots-3644	display	sehnen
+roots-3648	de	Die Wohnung hat achtzig Quadratmeter.
+roots-3648	en	The flat is eighty square metres.
+roots-3648	meaning	square metre
+roots-3655	plural	die Denkmäler
+roots-3661	de	Ich bade jeden Abend in der Wanne.
+roots-3663	drop	not vocabulary
+roots-3666	drop	not a headword; broken example
+roots-3667	en	Digitalisation is changing the way we work today.
+roots-3667	meaning	digitalisation
+roots-3667	plural	–
+roots-3670	drop	participle, not a headword
+roots-3673	drop	participle, not a headword
+roots-3679	plural	–
+roots-3683	drop	political jargon
+roots-3684	meaning	Spaniard
+roots-3686	meaning	health insurance fund
+roots-3691	meaning	branch
+roots-3692	meaning	cultivation; extension
+roots-3694	de	Sexuelle Belästigung ist strafbar.
+roots-3694	en	Sexual harassment is a criminal offence.
+roots-3700	plural	–
+roots-3705	meaning	full, satisfied
+roots-3709	meaning	rod; staff
+roots-3713	meaning	copy
+roots-3718	drop	English, not German vocabulary
+roots-3721	drop	participle, not a headword
+roots-3722	meaning	illustration, figure
+roots-3726	plural	die Labore
+roots-3729	drop	participle, not a headword
+roots-3740	display	auswirken
+roots-3740	meaning	to have an effect
+roots-3741	meaning	date
+roots-3742	plural	–
+roots-3743	de	Die Kuh frisst Gras auf der Wiese.
+roots-3744	meaning	term; running time
+roots-3745	display	verspäten
+roots-3748	display	weigern
+roots-3751	meaning	switch, changeover
+roots-3761	meaning	Basic Law (constitution)
+roots-3761	plural	–
+roots-3764	meaning	oven, stove
+roots-3774	en	Germany won the World Cup in football.
+roots-3774	meaning	world championship
+roots-3775	meaning	to get, to obtain
+roots-3776	en	The new film offers a lot of action.
+roots-3776	meaning	action, excitement
+roots-3776	plural	–
+roots-3779	en	The two streets cross each other in the city centre.
+roots-3781	plural	–
+roots-3786	meaning	energy, power
+roots-3788	de	Ich glaube, er lügt.
+roots-3788	en	I think he is lying.
+roots-3789	de	Das Benzin ist wieder teurer geworden.
+roots-3789	en	Petrol has become more expensive again.
+roots-3789	meaning	petrol
+roots-3789	plural	–
+roots-3791	meaning	admission, approval
+roots-3792	meaning	horn
+roots-3793	meaning	bear
+roots-3800	meaning	sound
+roots-3802	drop	der/das Verdienst homograph
+roots-3804	meaning	offensive
+roots-3808	meaning	to open
+roots-3810	drop	participle, not a headword
+roots-3812	meaning	internship, placement
+roots-3823	meaning	domestic intelligence service
+roots-3826	meaning	carriageway, road
+roots-3827	meaning	camp
+roots-3829	meaning	tattered; demolished
+roots-3832	meaning	district administrator
+roots-3833	meaning	laptop
+roots-3835	meaning	customer support
+roots-3835	plural	–
+roots-3836	meaning	to wash
+roots-3837	meaning	to lend; to borrow
+roots-3844	drop	not vocabulary
+roots-3846	meaning	Christian
+roots-3849	meaning	distance
+roots-3849	plural	–
+roots-3853	meaning	esports
+roots-3860	meaning	senior citizen
+roots-3866	meaning	construction
+roots-3869	meaning	junction, crossroads
+roots-3870	meaning	pure, neat
+roots-3875	meaning	game (wild animals)
+roots-3878	meaning	to eat (of animals)
+roots-3880	de	Alle neuen Mitarbeiter durchlaufen ein kurzes Training.
+roots-3880	en	All new employees go through a short training course.
+roots-3881	en	The film is based on a true story.
+roots-3884	de	Die Kinder springen in den Pool.
+roots-3884	en	The children jump into the pool.
+roots-3884	meaning	pool
+roots-3885	meaning	to penetrate; to press
+roots-3891	meaning	universe
+roots-3892	meaning	to cause; to dish up
+roots-3898	meaning	memory, storage; attic
+roots-3899	en	Can you please summarise the most important points briefly?
+roots-3901	plural	–
+roots-3903	meaning	property
+roots-3905	meaning	to seize, to take
+roots-3908	meaning	audit; appeal; revision
+roots-3910	drop	der/die Flur homograph, rare
+roots-3912	meaning	nursery, daycare
+roots-3913	drop	rare nautical term
+roots-3914	meaning	inside, indoors
+roots-3921	de	Die Abgabe der Hausarbeit ist am Freitag.
+roots-3921	en	The essay is due in on Friday.
+roots-3921	meaning	handing in; levy
+roots-3922	meaning	special feature
+roots-3924	meaning	medicine, medication
+roots-3927	meaning	to look up, to read up
+roots-3928	meaning	excerpt; moving out
+roots-3929	de	Viele Europäer sprechen mehrere Sprachen.
+roots-3929	en	Many Europeans speak several languages.
+roots-3929	meaning	European
+roots-3930	de	Der Laden verleiht Fahrräder.
+roots-3930	en	The shop hires out bicycles.
+roots-3930	meaning	to lend out; to award
+roots-3933	meaning	myth
+roots-3938	meaning	voucher
+roots-3940	meaning	to stroll
+roots-3941	meaning	dismissal; discharge
+roots-3942	meaning	rhythm
+roots-3943	meaning	further development
+roots-3944	meaning	luggage
+roots-3944	plural	–
+roots-3945	plural	–
+roots-3947	meaning	quake, tremor
+roots-3948	meaning	to owe (thanks to)
+roots-3950	meaning	trio
+roots-3954	drop	participle, not a headword
+roots-3962	plural	die Kaufleute
+roots-3963	meaning	unique; one-off
+roots-3964	meaning	to issue; to waive
+roots-3966	meaning	oh well
+roots-3967	de	Der Stich der Biene tut weh.
+roots-3967	en	The bee sting hurts.
+roots-3967	meaning	sting; stab; stitch
+roots-3968	de	Ich helfe dir, und im Gegenzug machst du den Abwasch.
+roots-3968	en	I'll help you, and in return you do the washing-up.
+roots-3968	meaning	in return (im Gegenzug)
+roots-3968	plural	–
+roots-3969	drop	rare
+roots-3972	de	Der Stellvertreter übernimmt die Leitung, wenn der Chef im Urlaub ist.
+roots-3972	en	The deputy takes over when the boss is on holiday.
+roots-3973	plural	–
+roots-3974	en	He works in a medical centre.
+roots-3976	meaning	golden, gold
+roots-3977	de	Die Polizei meldete den Unfall über Funk.
+roots-3977	en	The police reported the accident by radio.
+roots-3977	meaning	radio (communication)
+roots-3981	de	Das Essen war top.
+roots-3981	en	The food was great.
+roots-3981	meaning	great, first-rate
+roots-3983	plural	–
+roots-3987	meaning	flame
+roots-3988	en	I would like to emphasise this point once more.
+roots-3990	meaning	return, yield
+roots-3992	meaning	to grasp, to understand
+roots-3993	meaning	trade, business
+roots-3998	meaning	instalment
+roots-4003	meaning	shirt, jersey
+roots-4005	drop	same front as umstellen (to rearrange)
+roots-4006	meaning	body
+roots-4008	de	Der Ballon steigt langsam auf.
+roots-4008	en	The balloon rises slowly.
+roots-4008	meaning	to rise; to be promoted
+roots-4010	meaning	to steer, to guide
+roots-4012	meaning	eerie, creepy
+roots-4015	drop	political jargon
+roots-4020	meaning	something, anything
+roots-4021	drop	regional name, not vocabulary
+roots-4022	meaning	trigger; deduction
+roots-4026	meaning	walk, stroll
+roots-4027	meaning	permission
+roots-4029	plural	–
+roots-4030	meaning	analogue
+roots-4034	meaning	upturn, boom
+roots-4036	meaning	drunk
+roots-4037	meaning	pen, pencil
+roots-4038	meaning	to make one's way
+roots-4040	meaning	to correct, to mark
+roots-4043	meaning	apple
+roots-4048	meaning	school year
+roots-4051	meaning	self-controlled
+roots-4052	en	The old residential building in the city centre was completely renovated.
+roots-4052	meaning	residential building
+roots-4053	meaning	jeans
+roots-4057	meaning	dynamics, momentum
+roots-4057	plural	–
+roots-4058	en	In winter, we have to heat the flat well.
+roots-4060	meaning	echo
+roots-4061	meaning	note, slip of paper
+roots-4062	de	Wir ziehen den Plan jetzt durch.
+roots-4062	en	We're going to see the plan through now.
+roots-4062	meaning	to see through
+roots-4063	de	Er schwor Rache.
+roots-4063	en	He swore revenge.
+roots-4064	en	I want to photograph you on holiday.
+roots-4067	meaning	fruit
+roots-4070	meaning	diary
+roots-4071	plural	–
+roots-4072	meaning	completely, entirely
+roots-4076	plural	–
+roots-4077	meaning	meter; counter
+roots-4078	drop	rare sense; übersetzen (translate) is at a lower level
+roots-4079	meaning	colleague (female)
+roots-4081	meaning	reading
+roots-4082	meaning	painting (art)
+roots-4088	meaning	republican
+roots-4089	meaning	fight (against)
+roots-4089	plural	–
+roots-4095	meaning	agenda
+roots-4096	en	Cooking is my favourite hobby.
+roots-4096	meaning	cooking
+roots-4097	meaning	stream
+roots-4101	meaning	stop (bus, tram)
+roots-4103	de	Nach der Wanderung ruhen wir im Schatten.
+roots-4103	en	After the hike we rest in the shade.
+roots-4103	meaning	to rest
+roots-4106	en	The authority must revoke his driver's licence.
+roots-4106	meaning	to withdraw, to revoke
+roots-4109	meaning	hardware
+roots-4111	meaning	pupil (female)
+roots-4114	meaning	command
+roots-4115	meaning	Wi-Fi
+roots-4116	meaning	disabled
+roots-4121	de	Die Batterie ist leer.
+roots-4121	en	The battery is flat.
+roots-4122	meaning	clever, crafty
+roots-4125	en	The company transports the goods with a large lorry.
+roots-4133	meaning	mandate; seat
+roots-4134	de	Sie gab dem Kind einen Kuss auf die Stirn.
+roots-4134	en	She gave the child a kiss on the forehead.
+roots-4134	meaning	forehead
+roots-4136	drop	rare
+roots-4142	drop	participle, not a headword
+roots-4143	meaning	rucksack
+roots-4145	drop	not a noun in use; broken example
+roots-4147	meaning	to look into, to pursue
+roots-4148	meaning	heating, radiator
+roots-4150	plural	–
+roots-4151	de	Der Löwe gilt als König der Tiere.
+roots-4151	en	The lion is considered the king of the animals.
+roots-4152	en	Please be more considerate of your neighbours.
+roots-4152	meaning	consideration
+roots-4152	plural	–
+roots-4153	de	Die Firma will die Preise anheben.
+roots-4153	en	The company wants to raise prices.
+roots-4153	meaning	to raise, to lift
+roots-4154	meaning	to deliver (post)
+roots-4156	meaning	seed
+roots-4157	meaning	locked; withdrawn
+roots-4159	plural	–
+roots-4160	plural	–
+roots-4165	meaning	doctor
+roots-4166	meaning	to phrase, to word
+roots-4168	de	Ich fahre im Winter gern Ski.
+roots-4168	en	I like skiing in winter.
+roots-4170	meaning	to mark, to tag
+roots-4172	en	The married couple is going on holiday together.
+roots-4176	meaning	rejection; cancellation
+roots-4177	drop	colour noun, not vocabulary
+roots-4178	en	Many people criticise modern capitalism.
+roots-4178	plural	–
+roots-4181	plural	–
+roots-4183	meaning	claimant, plaintiff
+roots-4186	meaning	drive, motivation
+roots-4188	meaning	authority; instance
+roots-4189	meaning	gleam, splendour
+roots-4192	drop	participle, not a headword
+roots-4194	meaning	to rustle, to rush
+roots-4197	meaning	fitness
+roots-4200	meaning	damp, moist
+roots-4203	en	Petrol prices are rising again this month.
+roots-4205	meaning	one-sided
+roots-4206	en	The director is currently writing the screenplay for the new film.
+roots-4217	meaning	compensation
+roots-4218	meaning	strengthening
+roots-4220	meaning	floor, storey
+roots-4221	plural	–
+roots-4224	meaning	neutral
+roots-4226	drop	golf jargon
+roots-4228	meaning	housing, living space
+roots-4230	meaning	cleaning; dry cleaner's
+roots-4233	meaning	to complain about
+roots-4234	meaning	tariff, rate
+roots-4237	plural	–
+roots-4241	meaning	iron
+roots-4241	plural	–
+roots-4242	de	Darauf lasse ich mich nicht ein.
+roots-4242	en	I'm not getting involved in that.
+roots-4242	meaning	to let in; to get involved
+roots-4243	meaning	downfall; sinking
+roots-4249	meaning	employee (female)
+roots-4252	meaning	deck (of a ship)
+roots-4254	meaning	burger
+roots-4256	en	Time passes much too quickly on holiday.
+roots-4257	meaning	catering, restaurant trade
+roots-4258	meaning	to stage
+roots-4259	drop	participle, not a headword
+roots-4260	meaning	cycle path
+roots-4261	drop	wrong meaning; rare
+roots-4264	drop	not German vocabulary
+roots-4268	meaning	college
+roots-4274	plural	–
+roots-4275	meaning	voluntary work
+roots-4281	meaning	statement
+roots-4285	meaning	ray, beam; jet
+roots-4289	meaning	officer
+roots-4290	meaning	to derive
+roots-4293	meaning	Federal President
+roots-4296	meaning	social, societal
+roots-4299	meaning	debut
+roots-4300	plural	–
+roots-4303	meaning	to post (online)
+roots-4304	plural	die Parts
+roots-4307	meaning	to be liable; to stick
+roots-4310	meaning	nail
+roots-4314	meaning	understandable
+roots-4316	drop	duplicate of irgendein; misspelt example
+roots-4317	meaning	disgrace, shame
+roots-4318	drop	participle, not a headword
+roots-4319	meaning	city council
+roots-4321	en	The parish is organising a big festival for all members.
+roots-4321	meaning	parish, congregation
+roots-4322	meaning	to outrage
+roots-4323	meaning	consideration
+roots-4330	meaning	transfer
+roots-4335	meaning	to settle
+roots-4336	meaning	in principle
+roots-4341	meaning	to establish
+roots-4343	meaning	public-service
+roots-4345	en	He is too lazy to clean the flat today.
+roots-4347	meaning	cannabis
+roots-4348	meaning	organ (instrument)
+roots-4353	meaning	bachelor's degree
+roots-4353	plural	die Bachelors
+roots-4355	meaning	mouth (of an animal)
+roots-4357	meaning	service
+roots-4363	meaning	spokeswoman
+roots-4365	meaning	beech
+roots-4367	meaning	grandad
+roots-4371	en	The man was arrested for a serious criminal offence.
+roots-4371	meaning	criminal offence
+roots-4372	meaning	consumption
+roots-4372	plural	–
+roots-4375	meaning	content (digital)
+roots-4375	plural	–
+roots-4376	meaning	to shine, to beam
+roots-4380	meaning	medal; order
+roots-4384	meaning	Greek (person)
+roots-4387	en	The end of the film is a real tragedy.
+roots-4390	de	Wir schlagen einen anderen Weg ein.
+roots-4390	en	We take a different path.
+roots-4392	de	Der Roman ist eine literarische Gattung.
+roots-4392	en	The novel is a literary genre.
+roots-4392	meaning	genre; genus
+roots-4393	plural	–
+roots-4394	plural	–
+roots-4398	meaning	liability
+roots-4398	plural	–
+roots-4403	meaning	pension; guesthouse
+roots-4405	meaning	to fell (a tree)
+roots-4410	meaning	slope; tendency
+roots-4411	plural	–
+roots-4412	en	Please throw the rubbish into the bin.
+roots-4412	meaning	waste, rubbish
+roots-4413	meaning	tank
+roots-4414	meaning	container
+roots-4417	de	Er ist gestern seinen ersten Marathon gelaufen.
+roots-4418	en	I am taking the tram to the city centre.
+roots-4418	meaning	tram
+roots-4421	drop	participle, not a headword
+roots-4422	meaning	tender, call for bids
+roots-4423	meaning	suit
+roots-4425	meaning	handball
+roots-4426	meaning	completion
+roots-4426	plural	–
+roots-4427	drop	participle, not a headword
+roots-4428	meaning	millimetre
+roots-4429	meaning	runner
+roots-4433	meaning	momentum, verve
+roots-4434	meaning	wound
+roots-4435	meaning	assessment
+roots-4436	meaning	organ
+roots-4438	meaning	crew; occupation
+roots-4439	meaning	to mislay; to move
+roots-4441	meaning	feed, animal food
+roots-4442	meaning	load, cargo; charge
+roots-4446	meaning	to publish; to hand over
+roots-4449	plural	–
+roots-4452	meaning	platform, track
+roots-4457	de	Das erwies sich als Fehler.
+roots-4457	en	That proved to be a mistake.
+roots-4457	meaning	to prove (sich erweisen)
+roots-4459	meaning	prince
+roots-4460	meaning	box, crate
+roots-4465	meaning	big city
+roots-4466	plural	–
+roots-4467	meaning	accent
+roots-4468	en	The ball flew straight against the post.
+roots-4468	meaning	post
+roots-4470	meaning	directory, index
+roots-4471	meaning	acquisition, purchase
+roots-4471	plural	–
+roots-4472	de	Ich verstehe deinen Standpunkt.
+roots-4472	en	I understand your point of view.
+roots-4475	plural	–
+roots-4478	meaning	to shape; to mint
+roots-4481	drop	participle, not a headword
+roots-4482	meaning	major (rank)
+roots-4485	meaning	St Nicholas
+roots-4486	meaning	federal state
+roots-4487	drop	participle, odd example
+roots-4489	meaning	comic
+roots-4490	meaning	lamp
+roots-4491	plural	–
+roots-4494	meaning	lightning; flash
+roots-4495	meaning	issue, problem
+roots-4495	plural	–
+roots-4496	meaning	upright
+roots-4497	meaning	school report; certificate
+roots-4499	plural	–
+roots-4500	meaning	juice
+roots-4501	drop	participle, not a headword
+roots-4505	meaning	petrol station
+roots-4508	drop	adjectival noun, clashes with der Arm
+roots-4512	meaning	to answer for
+roots-4513	plural	–
+roots-4514	drop	der/die Heide homograph
+roots-4519	meaning	to water; to pour
+roots-4521	meaning	thank-you
+roots-4522	plural	–
+roots-4524	drop	not German vocabulary
+roots-4526	meaning	form
+roots-4533	meaning	smart, clever
+roots-4541	plural	–
+roots-4543	meaning	court (of justice)
+roots-4546	meaning	musical
+roots-4548	meaning	bond, attachment
+roots-4549	plural	–
+roots-4550	meaning	face
+roots-4553	meaning	faculty
+roots-4554	en	He is the head of this organisation.
+roots-4554	meaning	head
+roots-4555	en	When are you coming back from holiday?
+roots-4557	meaning	reunion
+roots-4558	meaning	blister; bubble; bladder
+roots-4561	meaning	to break in
+roots-4565	en	I do not understand what this film is about.
+roots-4566	meaning	lawyer, jurist
+roots-4569	meaning	to rise; to open
+roots-4571	meaning	cover
+roots-4573	drop	political jargon
+roots-4574	meaning	city area
+roots-4576	meaning	federal road
+roots-4577	meaning	Federal Constitutional Court
+roots-4577	plural	–
+roots-4579	en	The general assembly takes place next Saturday at the community centre.
+roots-4579	meaning	general meeting
+roots-4584	meaning	journal, magazine
+roots-4586	plural	die Newsletter
+roots-4588	meaning	stretcher
+roots-4589	de	Der Kellner kassiert am Tisch.
+roots-4589	en	The waiter takes payment at the table.
+roots-4589	meaning	to collect (money)
+roots-4590	meaning	work of art
+roots-4592	meaning	service; waiting staff
+roots-4593	meaning	to rob
+roots-4595	en	Have you already seen the new trailer for the film?
+roots-4595	meaning	trailer
+roots-4596	de	Das kommt nicht in Betracht.
+roots-4596	en	That is out of the question.
+roots-4596	meaning	consideration (in Betracht)
+roots-4597	meaning	employee
+roots-4598	plural	–
+roots-4599	de	Wir sind nur entfernt miteinander verwandt.
+roots-4599	en	We are only distantly related.
+roots-4601	meaning	cover; representation
+roots-4603	meaning	for hours
+roots-4604	meaning	to lay out; to interpret
+roots-4605	meaning	shirt
+roots-4618	meaning	derby
+roots-4619	meaning	loudspeaker
+roots-4620	drop	not a headword
+roots-4622	meaning	cloud (storage)
+roots-4623	meaning	to put away; to concede
+roots-4630	meaning	unrest, restlessness
+roots-4631	meaning	finding, observation
+roots-4633	meaning	elaborate, costly
+roots-4634	meaning	landlord, innkeeper
+roots-4636	drop	rare
+roots-4640	meaning	to burst
+roots-4645	de	Die Römer bauten viele Straßen.
+roots-4645	en	The Romans built many roads.
+roots-4645	meaning	Roman
+roots-4646	meaning	liking, sympathy
+roots-4650	plural	–
+roots-4651	meaning	remark, statement
+roots-4654	meaning	in this regard
+roots-4656	de	Der Täter wurde von der Polizei erschossen.
+roots-4656	en	The offender was shot dead by the police.
+roots-4660	meaning	demolition; breaking off
+roots-4662	meaning	printer
+roots-4664	meaning	leeway
+roots-4665	meaning	in (here)
+roots-4667	meaning	to sting, to prick
+roots-4669	meaning	working group
+roots-4670	meaning	knack; shoot
+roots-4671	plural	–
+roots-4675	meaning	reasoning, argument
+roots-4676	meaning	international (player)
+roots-4677	meaning	ID card
+roots-4679	meaning	wrong; the wrong way round
+roots-4680	en	She finally wants to realise her dream of a trip around the world.
+roots-4680	meaning	to realise, to fulfil
+roots-4683	meaning	management
+roots-4685	meaning	railway
+roots-4686	meaning	monitor, screen
+roots-4686	plural	die Monitore
+roots-4689	meaning	to reduce; to dismantle
+roots-4692	meaning	unbelievable
+roots-4693	meaning	to blow
+roots-4695	meaning	floor, storey
+roots-4699	en	The young footballer trains every day in the park.
+roots-4699	meaning	footballer
+roots-4703	meaning	response; resonance
+roots-4704	meaning	mediocre; moderate
+roots-4705	meaning	legal
+roots-4706	meaning	self-confidence
+roots-4707	meaning	to come here; to come from
+roots-4708	drop	not used alone; wrong example
+roots-4709	meaning	promoted team; climber
+roots-4710	meaning	over, across
+roots-4715	plural	die Fachleute
+roots-4716	meaning	stage, leg
+roots-4717	meaning	vaccination
+roots-4720	plural	–
+roots-4722	meaning	to borrow; to lend
+roots-4724	meaning	boss (female)
+roots-4725	meaning	transparent
+roots-4727	meaning	tool
+roots-4730	en	I am compiling a list of my favourite books.
+roots-4732	meaning	likeable, nice
+roots-4737	meaning	headquarters
+roots-4740	en	Only grey ash remained after the campfire.
+roots-4740	plural	–
+roots-4741	de	Der Ast bricht in der Mitte durch.
+roots-4741	en	The branch snaps in the middle.
+roots-4741	meaning	to break through; to snap
+roots-4742	meaning	draw
+roots-4743	meaning	case law
+roots-4743	plural	–
+roots-4744	meaning	beat; tact
+roots-4746	meaning	coat
+roots-4747	plural	–
+roots-4748	meaning	set meal; menu
+roots-4750	meaning	to be on the phone
+roots-4751	meaning	coin
+roots-4752	plural	–
+roots-4756	meaning	column, pillar
+roots-4761	plural	–
+roots-4766	meaning	receipt; proof
+roots-4767	plural	–
+roots-4769	meaning	to hit
+roots-4770	meaning	mix
+roots-4774	meaning	crime novel, thriller
+roots-4775	meaning	review, look back
+roots-4777	meaning	president (female)
+roots-4779	en	That is my ideal of a perfect holiday.
+roots-4779	meaning	ideal
+roots-4780	meaning	feather; spring
+roots-4784	en	The company must modernise its old machines.
+roots-4784	meaning	to modernise
+roots-4785	meaning	skull
+roots-4787	meaning	fatty, fat
+roots-4788	en	My neighbour's tomcat is very playful.
+roots-4788	meaning	tomcat; hangover
+roots-4791	meaning	scent, fragrance
+roots-4793	meaning	guard; police station
+roots-4794	meaning	last 16
+roots-4795	en	The rally against the war took place in the centre.
+roots-4797	meaning	main road, high street
+roots-4798	meaning	to catch
+roots-4800	meaning	appeal; stimulus
+roots-4802	meaning	to release, to approve
+roots-4803	meaning	to make, to produce
+roots-4805	meaning	fine
+roots-4808	meaning	plane; airman
+roots-4815	drop	participle, not a headword
+roots-4817	en	I am very impressed by this new film.
+roots-4818	en	Do you want to play football in the park this weekend?
+roots-4818	meaning	to play football, to kick
+roots-4820	drop	wrong gender in source; slang
+roots-4821	plural	–
+roots-4822	meaning	probation
+roots-4822	plural	–
+roots-4823	de	Das kommt allen zugute.
+roots-4823	en	That benefits everyone.
+roots-4823	meaning	to the benefit of
+roots-4824	de	Der Kapitän führt die Mannschaft an.
+roots-4824	en	The captain leads the team.
+roots-4831	drop	rare, odd example
+roots-4833	meaning	inevitable
+roots-4834	en	She is wearing a dress that emphasises her slim figure.
+roots-4834	meaning	slim
+roots-4835	meaning	Romanticism; romance
+roots-4837	meaning	T-shirt, top
+roots-4839	drop	colour noun, not vocabulary
+roots-4840	meaning	to strike; to snap up
+roots-4841	meaning	to hang up
+roots-4843	meaning	shelf, shelves
+roots-4845	meaning	client
+roots-4846	plural	–
+roots-4848	meaning	backdrop, scenery
+roots-4849	plural	–
+roots-4851	meaning	bouquet
+roots-4853	meaning	triumph
+roots-4854	meaning	battle, skirmish
+roots-4857	en	The lift in the hotel is unfortunately broken.
+roots-4857	meaning	lift
+roots-4860	meaning	demolition; outline
+roots-4862	meaning	to learn, to master
+roots-4863	meaning	recommended, worthwhile
+roots-4866	meaning	to sign
+roots-4867	drop	brand name, not vocabulary
+roots-4870	meaning	cloth; scarf
+roots-4872	meaning	doctor (female)
+roots-4873	en	The modernisation of the old house took a very long time.
+roots-4873	meaning	modernisation
+roots-4874	en	Please do not take my mobile phone away from me!
+roots-4875	meaning	bread roll
+roots-4876	meaning	feature
+roots-4877	drop	vulgar
+roots-4878	meaning	bass
+roots-4882	meaning	power station
+roots-4885	plural	–
+roots-4889	meaning	consensus
+roots-4889	plural	–
+roots-4895	meaning	flood; high tide
+roots-4898	drop	not vocabulary
+roots-4899	en	The award recognises his years of hard work.
+roots-4899	meaning	to honour, to appreciate
+roots-4900	meaning	committee, panel
+roots-4901	meaning	costume; women's suit
+roots-4902	meaning	to reflect
+roots-4904	meaning	nonsense, rubbish
+roots-4906	drop	English, not German vocabulary
+roots-4907	en	I live in a very quiet neighbourhood.
+roots-4907	meaning	quarters; district
+roots-4910	en	My brother is a very talented football player.
+roots-4910	meaning	footballer
+roots-4912	meaning	final
+roots-4913	drop	English jargon
+roots-4914	meaning	excerpt; neckline
+roots-4915	meaning	leader
+roots-4916	meaning	chair, chairmanship
+roots-4916	plural	–
+roots-4918	meaning	Dutchman, Dutch person
+roots-4920	meaning	seal
+roots-4921	en	Globalisation strongly influences the global economy.
+roots-4921	meaning	globalisation
+roots-4922	meaning	cooker, hob
+roots-4927	meaning	Spanish (language)
+roots-4929	meaning	to clean
+roots-4930	meaning	to visit, to tour
+roots-4934	meaning	orange
+roots-4936	meaning	switch; counter
+roots-4938	meaning	portion
+roots-4939	meaning	swimming pool
+roots-4940	de	Die Kinder gehen heute in den Zirkus.
+roots-4940	en	The children are going to the circus today.
+roots-4940	meaning	circus
+roots-4941	meaning	to change (trains)
+roots-4942	meaning	shopping centre
+roots-4943	meaning	first name
+roots-4952	meaning	reception
+roots-4953	meaning	dish, food
+roots-4954	meaning	letter (a, b, c)
+roots-4955	meaning	disco, club
+roots-4956	en	The film was really exciting.
+roots-4956	meaning	exciting
+roots-4958	meaning	lead (metal)
+roots-4961	meaning	to transfer (money)
+roots-4965	meaning	woolly hat, cap
+roots-4967	plural	–
+roots-4969	drop	der/das Poster homograph, jargon
+roots-4970	meaning	to unpack
+roots-4974	meaning	means of transport
+roots-4976	meaning	flu
+roots-4976	plural	–
+roots-4977	meaning	working day
+roots-4980	meaning	tour, walk round
+roots-4982	meaning	floor, storey
+roots-4983	meaning	fax
+roots-4985	meaning	volleyball
+roots-4988	meaning	device, apparatus
+roots-4989	meaning	hairdresser
+roots-4990	meaning	kiosk
+roots-4991	meaning	blond
+roots-4995	meaning	note
+roots-4996	meaning	writer, scribe
+roots-4998	de	Ich habe es eilig, mein Zug fährt gleich ab.
+roots-4998	en	I'm in a hurry, my train is about to leave.
+roots-5000	de	Wir warten auf dem Bahnsteig auf den Zug.
+roots-5000	en	We wait on the platform for the train.
+roots-5000	meaning	platform
+roots-5001	meaning	gateau, cake
+roots-5002	meaning	good value, cheap
+roots-5003	de	Sie eilt zum Bahnhof.
+roots-5003	en	She hurries to the station.
+roots-5005	meaning	cow; beef
+roots-5006	de	Die Wand ist orange.
+roots-5006	en	The wall is orange.
+roots-5008	meaning	jumper
+roots-5009	en	I apply a moisturising cream to my face every evening.
+roots-5009	meaning	cream
+roots-5010	en	The children are playing football on the sports field.
+roots-5010	meaning	sports ground
+roots-5011	meaning	quiz
+roots-5019	display	verlieben
+roots-5023	en	I forgot my mobile phone in my pocket.
+roots-5023	meaning	mobile phone
+roots-5024	en	I am looking for a small flat in the city centre.
+roots-5025	meaning	onion
+roots-5027	meaning	crockery, dishes
+roots-5027	plural	–
+roots-5028	en	I am writing a postcard from my holiday.
+roots-5032	plural	–
+roots-5036	meaning	sender
+roots-5037	meaning	scooter
+roots-5043	meaning	pear; light bulb
+roots-5045	plural	–
+roots-5046	meaning	purse, wallet
+roots-5054	meaning	Mexican
+roots-5055	meaning	secretary's office
+roots-5057	meaning	brochure, leaflet
+roots-5059	meaning	mechanic
+roots-5061	en	I am booking my holiday at a travel agency.
+roots-5063	meaning	sight, attraction
+roots-5064	de	Wir frühstücken um acht Uhr.
+roots-5064	en	We have breakfast at eight o'clock.
+roots-5064	meaning	to have breakfast
+roots-5065	meaning	guidebook; tour guide
+roots-5066	meaning	to switch on
+roots-5068	de	Ich dusche jeden Morgen.
+roots-5068	en	I shower every morning.
+roots-5069	plural	–
+roots-5071	meaning	ticket
+roots-5072	drop	der/die Finne homograph, rare
+roots-5073	meaning	noodle, pasta
+roots-5075	plural	die Cafeterias
+roots-5076	meaning	street map
+roots-5082	en	We chat every evening on our mobile phones.
+roots-5083	meaning	Luxembourger
+roots-5084	meaning	to fry, to roast
+roots-5085	meaning	consultation hours
+roots-5089	meaning	dialling code
+roots-5093	display	beeilen
+roots-5094	meaning	postcode
+roots-5096	meaning	stamp
+roots-5097	meaning	timetable (school)
+roots-5098	en	We will see each other the day after tomorrow at the cinema.
+roots-5100	meaning	announcement
+roots-5106	meaning	form of address
+roots-5107	de	Heute ist es sehr windig.
+roots-5107	en	It is very windy today.
+roots-5107	meaning	windy
+roots-5108	de	Im Winter schneit es in den Bergen oft.
+roots-5108	en	In winter it often snows in the mountains.
+roots-5109	meaning	chicken
+roots-5112	meaning	nurse (male)
+roots-5115	meaning	to tick
+roots-5120	plural	–
+roots-5123	meaning	answerphone
+roots-5124	meaning	surname
+roots-5127	en	My brother works as a babysitter for the neighbours.
+roots-5139	meaning	businesswoman
+roots-5141	de	Auf Wiederhören!
+roots-5141	en	Goodbye! (on the phone)
+roots-5141	meaning	goodbye (on the phone)
