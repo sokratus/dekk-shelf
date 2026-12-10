@@ -12,8 +12,12 @@ these decks use the main export and credit every sentence's author in
 SUBTLEX, OpenSubtitles, Google Books Ngrams and others): a sentence is as hard as its rarest
 word. Needs `pip install wordfreq`.
 
+Dekk's corrections (old spelling, sentences left out or mended after a read-through) are in
+sentence_fixes.py and scripts/shelf-data/sentence-fixes.tsv, and are applied here.
+
 Writes <shelf_dir>/decks/<id>.json and credits/<id>.tsv, and adds or replaces the decks in
-<shelf_dir>/catalogue.json, leaving the other decks alone.
+<shelf_dir>/catalogue.json, leaving the other decks alone. A deck whose contents changed gets
+the next `version`.
 """
 import hashlib
 import json
@@ -22,6 +26,8 @@ import re
 import sys
 
 from wordfreq import zipf_frequency
+
+from sentence_fixes import body_of, next_version, polish
 
 FORMAT = 1
 src, out = sys.argv[1], sys.argv[2]
@@ -107,6 +113,9 @@ for deck_id, title, level, subtitle, (lo, hi), floor in LEVELS:
     chosen.sort(key=lambda c: (-round(c["mean"], 1), c["n"], int(c["id"])))
     cards = [{"id": f"tatoeba-{c['id']}", "front": c["text"], "back": eng[c["eng"]][0], "tags": "tatoeba"}
              for c in chosen]
+    cards, edited = polish(cards)
+    kept = {c["id"] for c in cards}
+    chosen = [dict(c, edited=f"tatoeba-{c['id']}" in edited) for c in chosen if f"tatoeba-{c['id']}" in kept]
     decks.append((deck_id, title, level, subtitle, chosen, cards))
 
 os.makedirs(os.path.join(out, "decks"), exist_ok=True)
@@ -115,22 +124,24 @@ cat_path = os.path.join(out, "catalogue.json")
 with open(cat_path, encoding="utf-8") as fh:
     catalogue = json.load(fh)
 ours = {d[0] for d in decks}
+before = {e["id"]: e for e in catalogue["decks"]}
 entries = [e for e in catalogue["decks"] if e["id"] not in ours]
 for deck_id, title, level, subtitle, chosen, cards in decks:
-    body = json.dumps({"format": FORMAT, "id": deck_id, "title": title, "language": "de", "cards": cards},
-                      ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    body = body_of(deck_id, title, cards, FORMAT)
     with open(os.path.join(out, "decks", f"{deck_id}.json"), "wb") as fh:
         fh.write(body)
     with open(os.path.join(out, "credits", f"{deck_id}.tsv"), "w", encoding="utf-8") as fh:
-        fh.write("german_id\tgerman_author\tenglish_id\tenglish_author\n")
+        fh.write("german_id\tgerman_author\tenglish_id\tenglish_author\tchanges\n")
         for c in chosen:
-            fh.write(f"{c['id']}\t{c['user']}\t{c['eng']}\t{eng[c['eng']][1]}\n")
+            fh.write(f"{c['id']}\t{c['user']}\t{c['eng']}\t{eng[c['eng']][1]}\t{'edited' if c['edited'] else ''}\n")
     # Peek: one short sentence, shown across the whole band.
     fits = [c for c in cards[:50] if len(c["front"]) <= 28]
     short = max(fits, key=lambda c: len(c["front"])) if fits else cards[0]
     entries.append({"id": deck_id, "title": title, "subtitle": subtitle, "language": "de", "level": level,
                     "cardCount": len(cards), "bytes": len(body), "sha256": hashlib.sha256(body).hexdigest(),
-                    "version": 1, "source": SOURCE, "peek": [{"front": short["front"], "back": short["back"]}],
+                    "version": next_version(before.get(deck_id), hashlib.sha256(body).hexdigest()),
+                    **({"topic": before[deck_id]["topic"]} if "topic" in before.get(deck_id, {}) else {}),
+                    "source": SOURCE, "peek": [{"front": short["front"], "back": short["back"]}],
                     "starter": False})
     print(f"{deck_id:15} {len(cards):5} cards {len(body) / 1024:7.0f} KB   e.g. {cards[0]['front']} / {cards[-1]['front']}")
 

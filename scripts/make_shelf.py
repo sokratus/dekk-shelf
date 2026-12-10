@@ -5,10 +5,21 @@ Usage:
 
 <salem_dir> holds one folder per Salem deck (B2_1, B2_2, FS), each with the unzipped
 `collection.anki2` from https://github.com/salemsajjad/german-anki-decks/tree/main/decks.
-Roots First comes from SampleData/German/roots-first-full.csv (already in the repo).
+Pass "-" to leave the Salem decks as they are and rebuild only Roots First, which comes
+from SampleData/German/roots-first-full.csv (already in the repo).
 
-Writes <out_dir>/catalogue.json and <out_dir>/decks/<id>.json. The app bundles the catalogue
-and the starter deck; the other decks download on demand.
+Dekk's own corrections to Roots First live in scripts/shelf-data/german-fixes.tsv (id, field,
+value) and are applied here, so a rebuild never loses them. Fields: display, pos, meaning,
+plural ("–" for a noun with no plural), ipa, de and en (the example and its English), and
+drop (the value says why the card is left out). Levels in REVIEWED have been read card by
+card: they also get British spellings and no made-up plurals for uncountable nouns.
+
+Writes <out_dir>/decks/<id>.json and adds or replaces its decks in <out_dir>/catalogue.json,
+leaving the other decks alone. A deck whose contents changed gets the next `version`, which
+is how the app knows to refresh a copy someone already added. The app bundles the catalogue
+and the starter deck; the other decks download on demand from the public
+sokratus/dekk-shelf repo (GitHub Pages). Publish the whole <out_dir> there, then keep only
+catalogue.json and the starter deck in the app's Shelf/ folder.
 
 Salem's A1.1 to B1.2 decks are left out on purpose: they follow the Goethe-Institut exam word
 lists, whose selection Salem's CC BY-SA licence can't clear. Beginner levels come from Roots
@@ -19,6 +30,51 @@ import csv, hashlib, html, json, os, re, sqlite3, sys
 salem_dir, out = sys.argv[1:3]
 here = os.path.dirname(os.path.abspath(__file__))
 roots_csv = os.path.join(here, "..", "SampleData", "German", "roots-first-full.csv")
+fixes_tsv = os.path.join(here, "shelf-data", "german-fixes.tsv")
+
+# Levels read card by card against the card standard (see german-fixes.tsv).
+REVIEWED = {"A2"}
+NO_PLURAL = "–"  # Card.noPlural in the app
+
+FIXES = {}
+with open(fixes_tsv, encoding="utf-8") as fh:
+    for row in csv.DictReader(fh, delimiter="\t"):
+        FIXES.setdefault(row["id"], {})[row["field"]] = row["value"]
+
+# The source is in American English; Dekk's cards are in British English.
+BRITISH = {
+    "color": "colour", "colors": "colours", "colorful": "colourful", "favorite": "favourite", "center": "centre",
+    "centers": "centres", "liter": "litre", "liters": "litres", "meter": "metre", "meters": "metres",
+    "kilometer": "kilometre", "kilometers": "kilometres", "centimeter": "centimetre", "centimeters": "centimetres",
+    "theater": "theatre", "theaters": "theatres", "neighbor": "neighbour", "neighbors": "neighbours",
+    "neighborhood": "neighbourhood", "behavior": "behaviour", "fulfill": "fulfil", "traveling": "travelling",
+    "traveled": "travelled", "traveler": "traveller", "gray": "grey", "soccer": "football", "apartment": "flat",
+    "apartments": "flats", "movie": "film", "movies": "films", "vacation": "holiday", "cell phone": "mobile phone",
+    "cellphone": "mobile phone", "pants": "trousers", "math": "maths", "on the weekend": "at the weekend",
+    "on weekends": "at weekends", "subway": "underground", "realize": "realise", "realized": "realised",
+    "realizes": "realises", "organize": "organise", "organized": "organised", "organizes": "organises",
+    "organization": "organisation", "organizations": "organisations", "recognize": "recognise",
+    "recognized": "recognised", "apologize": "apologise", "apologized": "apologised", "honor": "honour",
+    "labor": "labour", "favor": "favour", "humor": "humour", "rumor": "rumour", "harbor": "harbour",
+    "jewelry": "jewellery", "mom": "mum", "airplane": "aeroplane", "airplanes": "aeroplanes", "defense": "defence",
+    "analyze": "analyse", "analyzed": "analysed", "elevator": "lift", "sidewalk": "pavement", "garbage": "rubbish",
+    "trash": "rubbish", "gas station": "petrol station", "program": "programme", "programs": "programmes",
+    "canceled": "cancelled", "criticize": "criticise", "criticized": "criticised", "emphasize": "emphasise",
+    "summarize": "summarise", "specialized": "specialised", "practicing": "practising", "skeptical": "sceptical",
+    "check": "check", "judgment": "judgement", "aluminum": "aluminium", "downtown": "town centre",
+    "grocery store": "supermarket", "drugstore": "chemist's", "pharmacy": "pharmacy", "cookie": "biscuit",
+    "cookies": "biscuits", "candy": "sweets", "soccer ball": "football", "truck": "lorry", "trucks": "lorries",
+    "railroad": "railway", "fall semester": "autumn term", "licence plate": "number plate",
+    "license plate": "number plate", "driver's license": "driving licence", "takeoff": "take-off",
+}
+BRITISH_RE = re.compile(r"\b(" + "|".join(sorted(map(re.escape, BRITISH), key=len, reverse=True)) + r")\b", re.I)
+
+
+def british(s):
+    def swap(m):
+        word = BRITISH[m.group(0).lower()]
+        return word.capitalize() if m.group(0)[0].isupper() else word
+    return BRITISH_RE.sub(swap, s or "")
 
 TAG = re.compile(r"<[^>]+>")
 ARTICLE = {"m": "der", "f": "die", "n": "das"}
@@ -57,9 +113,21 @@ ROOTS_POS = {
 }
 
 
+def roots_plural(note):
+    """The plural out of a note like "pl. die Präsidenten · gen. des Präsidenten · N-Dekl."."""
+    for part in note.split(" · "):
+        if part.strip().startswith("pl. "):
+            return part.strip().removeprefix("pl. ").strip()
+    return None
+
+
 def roots_card(r):
-    pos = r["partOfSpeech"]
-    display = r["display"].strip()
+    fix = FIXES.get(r["id"], {})
+    if "drop" in fix:
+        return None
+    reviewed = r["level"] in REVIEWED
+    pos = fix.get("pos", r["partOfSpeech"])
+    display = fix.get("display", r["display"]).strip()
     article = None
     front = display
     if pos.startswith("NOUN"):
@@ -68,12 +136,19 @@ def roots_card(r):
             front = rest
             article = Card_plural_only if pos == "NOUN · PLURAL" else head
     grammar_note = r["grammar"].strip()
-    plural = None
-    if grammar_note.startswith("pl. "):
-        plural = grammar_note.removeprefix("pl. ")
+    plural = fix.get("plural") or roots_plural(grammar_note)
+    if reviewed and not plural and "uncountable" in grammar_note:
+        plural = NO_PLURAL
+    if article == Card_plural_only:
+        plural = None
     grammar = ROOTS_POS.get(pos, pos.title())
-    return card(r["id"], front, r["meaning"].strip(), article, grammar, plural, r["ipa"],
-                unmark(r["exampleDE"]), r["exampleEN"].strip() or None, f"roots {r['level'].lower()}")
+    meaning = fix.get("meaning", r["meaning"]).strip()
+    example = fix.get("de") or unmark(r["exampleDE"])
+    english = fix.get("en", r["exampleEN"]).strip() or None
+    if reviewed:
+        meaning, english = british(meaning), british(english) or None
+    return card(r["id"], front, meaning, article, grammar, plural, fix.get("ipa", r["ipa"]),
+                example, english, f"roots {r['level'].lower()}")
 
 
 Card_plural_only = "die (pl.)"  # Card.pluralOnlyArticle in the app
@@ -124,10 +199,10 @@ SALEM = {"name": "German Vocabulary Anki Decks", "author": "Sajjad Salem", "lice
 decks = []
 for level, blurb in [("A1", "The first 500 words, most frequent first"), ("A2", "Everyday German, roots before compounds"),
                      ("B1", "Work, news and opinions"), ("B2", "Abstract and formal words")]:
-    cards = [roots_card(r) for r in roots if r["level"] == level]
+    cards = [c for c in (roots_card(r) for r in roots if r["level"] == level) if c]
     decks.append({"id": f"roots-{level.lower()}", "title": f"German {level}", "subtitle": blurb, "level": level,
                   "source": ROOTS, "cards": cards})
-for folder, id, title, level, blurb in [
+for folder, id, title, level, blurb in [] if salem_dir == "-" else [
     ("B2_1", "salem-b2-1", "German B2 · Part 1", "B2", "With verb tables and examples"),
     ("B2_2", "salem-b2-2", "German B2 · Part 2", "B2", "With verb tables and examples"),
     ("FS", "salem-driving", "German for the driving test", None, "Road signs, rules and the car"),
@@ -137,7 +212,12 @@ for folder, id, title, level, blurb in [
 
 STARTER = "roots-a1"
 os.makedirs(os.path.join(out, "decks"), exist_ok=True)
-entries = []
+cat_path = os.path.join(out, "catalogue.json")
+catalogue = {"format": FORMAT, "decks": []}
+if os.path.exists(cat_path):
+    with open(cat_path, encoding="utf-8") as fh:
+        catalogue = json.load(fh)
+known = {e["id"]: e for e in catalogue["decks"]}
 for d in decks:
     body = json.dumps({"format": FORMAT, "id": d["id"], "title": d["title"], "language": "de", "cards": d["cards"]},
                       ensure_ascii=False, separators=(",", ":")).encode("utf-8")
@@ -148,10 +228,17 @@ for d in decks:
     for art in ("die", "das", "der"):
         hit = next((c for c in d["cards"] if c.get("article") == art and len(c["front"]) <= 9), None)
         if hit: peek.append({"front": hit["front"], "back": hit["back"], "article": art})
-    entries.append({"id": d["id"], "title": d["title"], "subtitle": d["subtitle"], "language": "de", "level": d["level"],
-                    "cardCount": len(d["cards"]), "bytes": len(body), "sha256": hashlib.sha256(body).hexdigest(),
-                    "version": 1, "source": d["source"], "peek": peek, "starter": d["id"] == STARTER})
-with open(os.path.join(out, "catalogue.json"), "w", encoding="utf-8") as fh:
-    json.dump({"format": FORMAT, "decks": entries}, fh, ensure_ascii=False, indent=1)
-for e in entries:
-    print(f"{e['id']:15} {e['cardCount']:5} cards {e['bytes'] / 1024:7.0f} KB")
+    sha = hashlib.sha256(body).hexdigest()
+    entry = known.get(d["id"])
+    if entry is None:
+        entry = known[d["id"]] = {"id": d["id"], "version": 0, "sha256": None}
+        catalogue["decks"].append(entry)
+    changed = entry["sha256"] != sha
+    # Keys other builders add to an entry (its topic) stay as they are.
+    entry.update({"title": d["title"], "subtitle": d["subtitle"], "language": "de", "level": d["level"],
+                  "cardCount": len(d["cards"]), "bytes": len(body), "sha256": sha,
+                  "version": entry["version"] + 1 if changed else entry["version"],
+                  "source": d["source"], "peek": peek, "starter": d["id"] == STARTER})
+    print(f"{d['id']:15} {len(d['cards']):5} cards {len(body) / 1024:7.0f} KB  v{entry['version']}{'  changed' if changed else ''}")
+with open(cat_path, "w", encoding="utf-8") as fh:
+    json.dump(catalogue, fh, ensure_ascii=False, indent=1)
