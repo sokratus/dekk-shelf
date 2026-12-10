@@ -34,7 +34,8 @@
      "article": "der"
     }
    ],
-   "starter": true
+   "starter": true,
+   "topic": "languages"
   },
   {
    "id": "roots-a2",
@@ -69,7 +70,8 @@
      "article": "der"
     }
    ],
-   "starter": false
+   "starter": false,
+   "topic": "languages"
   },
   {
    "id": "roots-b1",
@@ -104,7 +106,8 @@
      "article": "der"
     }
    ],
-   "starter": false
+   "starter": false,
+   "topic": "languages"
   },
   {
    "id": "roots-b2",
@@ -139,7 +142,8 @@
      "article": "der"
     }
    ],
-   "starter": false
+   "starter": false,
+   "topic": "languages"
   },
   {
    "id": "salem-b2-1",
@@ -174,7 +178,8 @@
      "article": "der"
     }
    ],
-   "starter": false
+   "starter": false,
+   "topic": "languages"
   },
   {
    "id": "salem-b2-2",
@@ -209,7 +214,8 @@
      "article": "der"
     }
    ],
-   "starter": false
+   "starter": false,
+   "topic": "languages"
   },
   {
    "id": "salem-driving",
@@ -244,7 +250,8 @@
      "article": "der"
     }
    ],
-   "starter": false
+   "starter": false,
+   "topic": "languages"
   },
   {
    "id": "sentences-a1",
@@ -268,7 +275,8 @@
      "back": "We don't know where he is."
     }
    ],
-   "starter": false
+   "starter": false,
+   "topic": "languages"
   },
   {
    "id": "sentences-a2",
@@ -292,7 +300,8 @@
      "back": "That's quite obvious."
     }
    ],
-   "starter": false
+   "starter": false,
+   "topic": "languages"
   },
   {
    "id": "sentences-b1",
@@ -314,6 +323,151 @@
     {
      "front": "Es ist Frost auf der Straße.",
      "back": "There is frost on the road."
+    }
+   ],
+   "starter": false,
+   "topic": "languages"
+  },
+  {
+   "id": "20th-century",
+   "title": "The 20th century",
+   "subtitle": "One moment for every year, 1900 to 1999",
+   "language": "en",
+   "level": null,
+   "topic": "history",
+   "cardCount": 100,
+   "bytes": 17711,
+   "sha256": "3bb2767711addaabcbc5fd151c27688d78a955503208bdcd3341874eeb5d8eee",
+   "version": 1,
+   "source": {
+    "name": "Dekk",
+    "author": "Dekk, checked against Wikidata",
+    "licence": "CC0 1.0",
+    "url": "https://www.wikidata.org"
+   },
+   "peek": [
+    {
+     "front": "1914",
+     "back": "The First World War begins",
+     "label": "Europe"
+    },
+    {
+     "front": "1969",
+     "back": "Humans land on the Moon",
+     "label": "Moon"
+    },
+    {
+     "front": "1989",
+     "back": "The Berlin Wall falls",
+     "label": "Germany"
+    }
+   ],
+   "starter": false
+  },
+  {
+   "id": "100-paintings",
+   "title": "100 paintings",
+   "subtitle": "From Van Eyck to Mondrian, painting first",
+   "language": "en",
+   "level": null,
+   "topic": "art",
+   "cardCount": 100,
+   "bytes": 32028250,
+   "sha256": "35f1c300db11cd2f15fc77b0eab2095b58a1407cb9bac4a12733ffd07d2fcba1",
+   "version": 1,
+   "source": {
+    "name": "Dekk",
+    "author": "Dekk; pictures from Wikimedia Commons",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org"
+   },
+   "peek": [
+    {
+     "front": "The Kiss",
+     "back": "Gustav Klimt",
+     "label": "Klimt"
+    },
+    {
+     "front": "The Scream",
+     "back": "Edvard Munch",
+     "label": "Munch"
+    },
+    {
+     "front": "Sunflowers",
+     "back": "Vincent van Gogh",
+     "label": "Van Gogh"
+    }
+   ],
+   "starter": false
+  },
+  {
+   "id": "world-capitals",
+   "title": "World capitals",
+   "subtitle": "All 193 UN members, with their flags",
+   "language": "en",
+   "level": null,
+   "topic": "geography",
+   "cardCount": 193,
+   "bytes": 3647292,
+   "sha256": "4ed0334045cd8ffac6a088bb9d187d598131926ca7a3784a6cab2f197e7413d7",
+   "version": 1,
+   "source": {
+    "name": "Dekk",
+    "author": "Dekk; pictures from Wikimedia Commons",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org"
+   },
+   "peek": [
+    {
+     "front": "France",
+     "back": "Paris",
+     "label": "Europe"
+    },
+    {
+     "front": "Peru",
+     "back": "Lima",
+     "label": "South America"
+    },
+    {
+     "front": "Japan",
+     "back": "Tokyo",
+     "label": "Asia"
+    }
+   ],
+   "starter": false
+  },
+  {
+   "id": "the-elements",
+   "title": "The elements",
+   "subtitle": "All 118, from H to Og",
+   "language": "en",
+   "level": null,
+   "topic": "science",
+   "cardCount": 118,
+   "bytes": 13620,
+   "sha256": "87b5beb05238d19087c3d75cba99cdccedf90238c91ddde831d482d684f8fb04",
+   "version": 1,
+   "source": {
+    "name": "Dekk",
+    "author": "Dekk, checked against Wikidata",
+    "licence": "CC0 1.0",
+    "url": "https://www.wikidata.org"
+   },
+   "peek": [
+    {
+     "front": "Fe",
+     "back": "Iron",
+     "label": "26"
+    },
+    {
+     "front": "Au",
+     "back": "Gold",
+     "label": "79"
+    },
+    {
+     "front": "Ne",
+     "back": "Neon",
+     "label": "10"
     }
    ],
    "starter": false
