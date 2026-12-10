@@ -5,7 +5,7 @@ without the Tatoeba exports:
 
     python3 -I scripts/sentence_fixes.py <shelf_dir>
 
-That rewrites <shelf_dir>/decks/sentences-*.json and credits, and gives a changed deck the
+That writes <shelf_dir>/decks/sentences-*/<version>.json and credits, and gives a changed deck the
 next `version` in catalogue.json, which is how the app knows to refresh a copy someone added.
 
 Two kinds of correction:
@@ -89,14 +89,12 @@ if __name__ == "__main__":
     for entry in catalogue["decks"]:
         if not entry["id"].startswith("sentences-"):
             continue
-        path = os.path.join(shelf, "decks", f"{entry['id']}.json")
+        path = os.path.join(shelf, "decks", entry["id"], f"{entry['version']}.json")
         with open(path, encoding="utf-8") as fh:
             deck = json.load(fh)
         cards, edited = polish(deck["cards"])
         body = body_of(deck["id"], deck["title"], cards, deck["format"])
         sha = hashlib.sha256(body).hexdigest()
-        with open(path, "wb") as fh:
-            fh.write(body)
         credits = os.path.join(shelf, "credits", f"{entry['id']}.tsv")
         with open(credits, encoding="utf-8") as fh:
             rows = [line.rstrip("\n").split("\t") for line in fh]
@@ -109,6 +107,9 @@ if __name__ == "__main__":
                     fh.write("\t".join(row[:4] + ["edited" if f"tatoeba-{row[0]}" in edited else was]) + "\n")
         was_count = entry["cardCount"]
         entry.update({"cardCount": len(cards), "bytes": len(body), "version": next_version(entry, sha), "sha256": sha})
+        # A changed deck is a new version, in a file of its own; the old one stays (see README).
+        with open(os.path.join(shelf, "decks", entry["id"], f"{entry['version']}.json"), "wb") as fh:
+            fh.write(body)
         fronts = {c["front"] for c in cards}
         if not any(p["front"] in fronts for p in entry.get("peek", [])):
             fits = [c for c in cards[:50] if len(c["front"]) <= 28]

@@ -15,7 +15,7 @@ word. Needs `pip install wordfreq`.
 Dekk's corrections (old spelling, sentences left out or mended after a read-through) are in
 sentence_fixes.py and scripts/shelf-data/sentence-fixes.tsv, and are applied here.
 
-Writes <shelf_dir>/decks/<id>.json and credits/<id>.tsv, and adds or replaces the decks in
+Writes <shelf_dir>/decks/<id>/<version>.json and credits/<id>.tsv, and adds or replaces the decks in
 <shelf_dir>/catalogue.json, leaving the other decks alone. A deck whose contents changed gets
 the next `version`.
 """
@@ -128,8 +128,6 @@ before = {e["id"]: e for e in catalogue["decks"]}
 entries = [e for e in catalogue["decks"] if e["id"] not in ours]
 for deck_id, title, level, subtitle, chosen, cards in decks:
     body = body_of(deck_id, title, cards, FORMAT)
-    with open(os.path.join(out, "decks", f"{deck_id}.json"), "wb") as fh:
-        fh.write(body)
     with open(os.path.join(out, "credits", f"{deck_id}.tsv"), "w", encoding="utf-8") as fh:
         fh.write("german_id\tgerman_author\tenglish_id\tenglish_author\tchanges\n")
         for c in chosen:
@@ -143,6 +141,11 @@ for deck_id, title, level, subtitle, chosen, cards in decks:
                     **({"topic": before[deck_id]["topic"]} if "topic" in before.get(deck_id, {}) else {}),
                     "source": SOURCE, "peek": [{"front": short["front"], "back": short["back"]}],
                     "starter": False})
+    # Each version gets a file of its own, never rewritten (see README).
+    version = entries[-1]["version"]
+    os.makedirs(os.path.join(out, "decks", deck_id), exist_ok=True)
+    with open(os.path.join(out, "decks", deck_id, f"{version}.json"), "wb") as fh:
+        fh.write(body)
     print(f"{deck_id:15} {len(cards):5} cards {len(body) / 1024:7.0f} KB   e.g. {cards[0]['front']} / {cards[-1]['front']}")
 
 catalogue["decks"] = entries
