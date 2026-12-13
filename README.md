@@ -44,6 +44,7 @@ The **Leben in Deutschland** decks (`lid-*`) are the official question catalogue
 
 - The questions are Anlage 1 of the *Einbürgerungstestverordnung* (<https://www.gesetze-im-internet.de/einbtestv/>), a federal ordinance, which has no copyright (§ 5 Abs. 1 UrhG). The answers, in the wording the test uses, and which one is right, are from the BAMF's practice site (<https://oet.bamf.de>), kept in `scripts/shelf-data/lid-answers.json`. The coats of arms, flags, maps and ballot paper are from the BAMF's *Gesamtfragenkatalog* (<https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html>).
 - The catalogue's five press photos (questions 55, 70, 181, 216 and 235, credited to the Bundestag and the Bundesregierung) are not used. Questions 55 and 216 show freely licensed photos of the same places instead, both **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**: [Berlín, Reichstag 1](https://commons.wikimedia.org/wiki/File:Berl%C3%ADn,_Reichstag_1.jpg) by LBM1948 (`media/shelf-lid-055.jpg`) and [Deutscher Bundestag](https://commons.wikimedia.org/wiki/File:2020-02-13_Deutscher_Bundestag_IMG_3438_by_Stepro.jpg) by Steffen Prößdorf (`media/shelf-lid-216.jpg`), both resized. The other three describe their photo in the question.
+- The English under each question and answer (version 2) is Dekk's own translation, kept in `scripts/shelf-data/lid-english.json`. It is a study aid: the test itself is in German.
 
 These decks contain no exam-board word lists.
 
