@@ -30,7 +30,10 @@ def need(cond, message):
         problems.append(message)
     return cond
 
-OPTIONAL = ("article", "grammar", "plural", "ipa", "example", "translation", "tags")
+OPTIONAL = ("article", "grammar", "plural", "ipa", "example", "translation", "tags",
+            # Deck format 2: multiple choice.
+            "kind", "options", "prompt", "eyebrow")
+MARKER = "\x06"
 
 with open(os.path.join(shelf, "catalogue.json"), encoding="utf-8") as fh:
     catalogue = json.load(fh)
@@ -43,6 +46,10 @@ for entry in catalogue["decks"]:
     for key, kind in (("id", str), ("title", str), ("subtitle", str), ("language", str), ("cardCount", int),
                       ("bytes", int), ("sha256", str), ("version", int), ("source", dict), ("peek", list), ("starter", bool)):
         need(isinstance(entry.get(key), kind), f"{deck_id}: catalogue entry needs {key} ({kind.__name__})")
+    for key, kind in (("level", str), ("topic", str), ("minFormat", int), ("group", str), ("groupTitle", str), ("variant", str)):
+        need(entry.get(key) is None or isinstance(entry[key], kind), f"{deck_id}: catalogue entry's {key} must be {kind.__name__}")
+    need(all(isinstance(p.get("front"), str) and isinstance(p.get("back"), str) for p in entry.get("peek", [])),
+         f"{deck_id}: every peek needs front and back")
     path = os.path.join(shelf, "decks", str(deck_id), f"{version}.json")
     if not need(os.path.exists(path), f"{deck_id}: missing {path}"):
         continue
@@ -64,6 +71,21 @@ for entry in catalogue["decks"]:
             need(isinstance(card.get(key), str), f"{deck_id} v{version} card {n}: needs {key}")
         for key in OPTIONAL:
             need(card.get(key) is None or isinstance(card[key], str), f"{deck_id} v{version} card {n}: {key} must be text")
+        if card.get("kind") == "quiz":
+            # A multiple-choice card needs a newer app: the entry must say so, or older apps
+            # would show it. Its answer is one of its options.
+            need((entry.get("minFormat") or 1) >= 2 and deck.get("format", 1) >= 2,
+                 f"{deck_id} v{version}: quiz cards need minFormat and format 2")
+            options = (card.get("options") or "").split("|")
+            need(len(options) >= 2 and all(o.strip() for o in options), f"{deck_id} v{version} card {n}: quiz needs options")
+            need(card.get("back") in options, f"{deck_id} v{version} card {n}: the answer isn't one of the options")
+            need(isinstance(card.get("prompt"), str) and card["prompt"].strip(), f"{deck_id} v{version} card {n}: quiz needs a prompt")
+        # Every picture a card shows is listed with the deck, so it downloads.
+        listed = {m.get("name") for m in deck.get("media") or []}
+        for field in ("front", "back", "options"):
+            text = card.get(field) or ""
+            for name in text.split(MARKER)[1::2]:
+                need(name in listed, f"{deck_id} v{version} card {n}: picture {name} isn't in the deck's media")
     for media in deck.get("media") or []:
         name = media.get("name")
         if not (need(isinstance(name, str) and isinstance(media.get("bytes"), int) and isinstance(media.get("sha256"), str),
