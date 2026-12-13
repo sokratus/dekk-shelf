@@ -471,6 +471,662 @@
     }
    ],
    "starter": false
+  },
+  {
+   "id": "lid-bw",
+   "version": 1,
+   "sha256": "6822231a058c7efd9f2e650630e54c1f5bbbcc55be4eecc8fbe8ae8cd3970bca",
+   "title": "Leben in Deutschland · Baden-Württemberg",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Baden-Württemberg",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132676,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "Stuttgart",
+     "back": "Die Landeshauptstadt von Baden-Württemberg heißt ...",
+     "label": "Baden-Württemberg · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Baden-Württemberg",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
+  },
+  {
+   "id": "lid-by",
+   "version": 1,
+   "sha256": "a3d38240266c2ede7cc6b905b23bbfc09b2d22c63638429698478edf9ae970a3",
+   "title": "Leben in Deutschland · Bayern",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Bayern",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132266,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "München",
+     "back": "Die Landeshauptstadt von Bayern heißt ...",
+     "label": "Bayern · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Bayern",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
+  },
+  {
+   "id": "lid-be",
+   "version": 1,
+   "sha256": "9e8004baed5492480e1d2d00445b2fbdde95feb33ab3c63f3fc31116d149b454",
+   "title": "Leben in Deutschland · Berlin",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Berlin",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132416,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "Berlin",
+     "back": "Welches Bundesland ist ein Stadtstaat?",
+     "label": "Berlin · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Berlin",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
+  },
+  {
+   "id": "lid-bb",
+   "version": 1,
+   "sha256": "12897407f253990d108dc3f591b0b1a5ef6f605d08ed78bb57d38e7538b696ef",
+   "title": "Leben in Deutschland · Brandenburg",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Brandenburg",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132425,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "Potsdam",
+     "back": "Die Landeshauptstadt von Brandenburg heißt ...",
+     "label": "Brandenburg · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Brandenburg",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
+  },
+  {
+   "id": "lid-hb",
+   "version": 1,
+   "sha256": "4c9b95b7cee3a3d110e300999c1d87c1cbca07ffd9ff231c63f3d76cdd1b3009",
+   "title": "Leben in Deutschland · Bremen",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Bremen",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132365,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "Bremen",
+     "back": "Was ist ein deutscher Stadtstaat?",
+     "label": "Bremen · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Bremen",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
+  },
+  {
+   "id": "lid-hh",
+   "version": 1,
+   "sha256": "71b1ff80c47cbf8105033fea2a0e8493c8306e23df5d2a67768c968b58bbc6da",
+   "title": "Leben in Deutschland · Hamburg",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Hamburg",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132437,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "Hamburg",
+     "back": "Welches Bundesland ist ein Stadtstaat?",
+     "label": "Hamburg · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Hamburg",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
+  },
+  {
+   "id": "lid-he",
+   "version": 1,
+   "sha256": "1016a4764759488597b67861905302c846686635823bdf2ac3ee412ba943b376",
+   "title": "Leben in Deutschland · Hessen",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Hessen",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132267,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "Wiesbaden",
+     "back": "Die Landeshauptstadt von Hessen heißt ...",
+     "label": "Hessen · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Hessen",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
+  },
+  {
+   "id": "lid-mv",
+   "version": 1,
+   "sha256": "41351096622af5cad439857b219ee4aaa2d7257430f7ad1b515829831f4b8ca9",
+   "title": "Leben in Deutschland · Mecklenburg-Vorpommern",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Mecklenburg-Vorpommern",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132828,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "Schwerin",
+     "back": "Die Landeshauptstadt von Mecklenburg-Vorpommern heißt ...",
+     "label": "Mecklenburg-Vorpommern · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Mecklenburg-Vorpommern",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
+  },
+  {
+   "id": "lid-ni",
+   "version": 1,
+   "sha256": "c108d6dad1aa50665425010335b6ee4cd23a34da5d8e368b7bf2140bff6abbdd",
+   "title": "Leben in Deutschland · Niedersachsen",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Niedersachsen",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132497,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "Hannover",
+     "back": "Die Landeshauptstadt von Niedersachsen heißt …",
+     "label": "Niedersachsen · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Niedersachsen",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
+  },
+  {
+   "id": "lid-nw",
+   "version": 1,
+   "sha256": "dc13802c9090fb51ac16db2b883540364b13fc8f086a53ceb061636887b5a3a2",
+   "title": "Leben in Deutschland · Nordrhein-Westfalen",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Nordrhein-Westfalen",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132679,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "Düsseldorf",
+     "back": "Die Landeshauptstadt von Nordrhein-Westfalen heißt …",
+     "label": "Nordrhein-Westfalen · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Nordrhein-Westfalen",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
+  },
+  {
+   "id": "lid-rp",
+   "version": 1,
+   "sha256": "7f246a76e2be07055ec4a4f4f6b0655dae565a89ecbab1da1b8fbe79d5a89cc6",
+   "title": "Leben in Deutschland · Rheinland-Pfalz",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Rheinland-Pfalz",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132549,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "Mainz",
+     "back": "Die Landeshauptstadt von Rheinland-Pfalz heißt …",
+     "label": "Rheinland-Pfalz · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Rheinland-Pfalz",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
+  },
+  {
+   "id": "lid-sl",
+   "version": 1,
+   "sha256": "256c375e5383013073226a35703331fe99bb15d9965e6a2f2c935479a5136d5f",
+   "title": "Leben in Deutschland · Saarland",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Saarland",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132400,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "Saarbrücken",
+     "back": "Die Landeshauptstadt des Saarlandes heißt …",
+     "label": "Saarland · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Saarland",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
+  },
+  {
+   "id": "lid-sn",
+   "version": 1,
+   "sha256": "057be26222d8e458485dfb01c540ffe18914aacaebf49591141de04890b21e85",
+   "title": "Leben in Deutschland · Sachsen",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Sachsen",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132291,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "Dresden",
+     "back": "Die Landeshauptstadt von Sachsen heißt …",
+     "label": "Sachsen · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Sachsen",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
+  },
+  {
+   "id": "lid-st",
+   "version": 1,
+   "sha256": "83df1c3b4ed992a8ff39de8423c0f741574dc4437629eef2331426fd720af53d",
+   "title": "Leben in Deutschland · Sachsen-Anhalt",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Sachsen-Anhalt",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132493,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "Magdeburg",
+     "back": "Die Landeshauptstadt von Sachsen-Anhalt heißt …",
+     "label": "Sachsen-Anhalt · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Sachsen-Anhalt",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
+  },
+  {
+   "id": "lid-sh",
+   "version": 1,
+   "sha256": "2a53b68a4c019b3ee8b0b364f52531066fda617d5f72fd6f5e826c0890968b2f",
+   "title": "Leben in Deutschland · Schleswig-Holstein",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Schleswig-Holstein",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132648,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "Kiel",
+     "back": "Die Landeshauptstadt von Schleswig-Holstein heißt …",
+     "label": "Schleswig-Holstein · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Schleswig-Holstein",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
+  },
+  {
+   "id": "lid-th",
+   "version": 1,
+   "sha256": "1776be4a485727eae6f69c8dd20267e6841ed9e077a4d75bb0beaaa986629c0e",
+   "title": "Leben in Deutschland · Thüringen",
+   "subtitle": "The citizenship test: all 300 questions, and 10 on Thüringen",
+   "language": "de",
+   "level": null,
+   "cardCount": 310,
+   "bytes": 132372,
+   "source": {
+    "name": "Gesamtfragenkatalog „Leben in Deutschland“",
+    "author": "Bundesamt für Migration und Flüchtlinge",
+    "licence": "Public domain",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html"
+   },
+   "peek": [
+    {
+     "front": "Grundgesetz",
+     "back": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+     "label": "Frage 11"
+    },
+    {
+     "front": "1949",
+     "back": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+     "label": "Frage 169"
+    },
+    {
+     "front": "Erfurt",
+     "back": "Die Landeshauptstadt von Thüringen heißt …",
+     "label": "Thüringen · Frage 7"
+    }
+   ],
+   "starter": false,
+   "topic": "citizenship",
+   "minFormat": 2,
+   "group": "leben-in-deutschland",
+   "groupTitle": "Leben in Deutschland",
+   "variant": "Thüringen",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   }
  ]
 }

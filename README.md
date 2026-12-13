@@ -27,6 +27,7 @@ Dekk also has a test that downloads and reads every deck in its catalogue from h
 | German B2 · Part 1 and Part 2 | 775 / 775 | German Vocabulary Anki Decks |
 | German for the driving test | 350 | German Vocabulary Anki Decks |
 | German in sentences · A1, A2, B1 | 487 / 477 / 484 | Tatoeba |
+| Leben in Deutschland · one per Bundesland | 310 each | BAMF, Einbürgerungstestverordnung |
 
 ## Credits and licence
 
@@ -39,8 +40,14 @@ The sentence decks (`sentences-*`) are shared under **[CC BY 2.0 FR](https://cre
 
 - **Tatoeba** (<https://tatoeba.org>): German sentences and their English translations, by Tatoeba's contributors. `credits/<deck>.tsv` names the author of every sentence, and each card's id (`tatoeba-<id>`) links back to `https://tatoeba.org/sentences/show/<id>`. Sentences are picked and ordered by difficulty using [wordfreq](https://github.com/rspeer/wordfreq) (CC BY-SA 4.0); none of its data ships in the decks. Some sentences are left out or corrected (today's spelling, mended translations); `credits/<deck>.tsv` marks each edited sentence.
 
+The **Leben in Deutschland** decks (`lid-*`) are the official question catalogue of the German citizenship test and the integration course's "Leben in Deutschland" test: the 300 general questions and the 10 for one Bundesland, as multiple choice (deck format 2, so apps that don't know multiple choice leave them out).
+
+- The questions are Anlage 1 of the *Einbürgerungstestverordnung* (<https://www.gesetze-im-internet.de/einbtestv/>), a federal ordinance, which has no copyright (§ 5 Abs. 1 UrhG). The answers, in the wording the test uses, and which one is right, are from the BAMF's practice site (<https://oet.bamf.de>), kept in `scripts/shelf-data/lid-answers.json`. The coats of arms, flags, maps and ballot paper are from the BAMF's *Gesamtfragenkatalog* (<https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.html>).
+- The catalogue's five press photos (questions 55, 70, 181, 216 and 235, credited to the Bundestag and the Bundesregierung) are not used. Questions 55 and 216 show freely licensed photos of the same places instead, both **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**: [Berlín, Reichstag 1](https://commons.wikimedia.org/wiki/File:Berl%C3%ADn,_Reichstag_1.jpg) by LBM1948 (`media/shelf-lid-055.jpg`) and [Deutscher Bundestag](https://commons.wikimedia.org/wiki/File:2020-02-13_Deutscher_Bundestag_IMG_3438_by_Stepro.jpg) by Steffen Prößdorf (`media/shelf-lid-216.jpg`), both resized. The other three describe their photo in the question.
+
 These decks contain no exam-board word lists.
 
 `scripts/make_shelf.py` rebuilds the word decks: `python3 -I scripts/make_shelf.py <salem_dir> .`
 `scripts/make_sentences.py` rebuilds the sentence decks from Tatoeba's per-language exports: `python3 -I scripts/make_sentences.py <tatoeba_dir> .`
+`scripts/make_lid.py` rebuilds the Leben in Deutschland decks from the ordinance and the BAMF catalogue (PyMuPDF and Pillow): `python3 -I scripts/make_lid.py EinbTestV.pdf gesamtfragenkatalog.pdf .`
 `scripts/sentence_fixes.py` applies the corrections in `scripts/shelf-data/sentence-fixes.tsv` to the sentence decks: `python3 -I scripts/sentence_fixes.py .` (pass `-` as `<salem_dir>` to `make_shelf.py` to rebuild only the Roots First decks).
