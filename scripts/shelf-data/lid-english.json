@@ -1,0 +1,4142 @@
+{
+ "lid-001": {
+  "options": [
+   "freedom of religion applies here.",
+   "people pay taxes.",
+   "people have the right to vote.",
+   "freedom of expression applies here."
+  ],
+  "prompt": "In Germany, people may openly say things against the government because …"
+ },
+ "lid-002": {
+  "options": [
+   "history lessons.",
+   "religious education.",
+   "politics lessons.",
+   "language lessons."
+  ],
+  "prompt": "In Germany, until their child turns 14, parents can decide whether the child takes part at school in …"
+ },
+ "lid-003": {
+  "options": [
+   "All residents and the state must obey the law.",
+   "The state does not have to obey the law.",
+   "Only Germans have to follow the law.",
+   "The courts make the laws."
+  ],
+  "prompt": "Germany is a state under the rule of law. What does that mean?"
+ },
+ "lid-004": {
+  "options": [
+   "owning weapons",
+   "the law of the fist",
+   "freedom of expression",
+   "vigilante justice"
+  ],
+  "prompt": "Which right is one of the fundamental rights in Germany?"
+ },
+ "lid-005": {
+  "options": [
+   "You may accept money for voting for a particular candidate.",
+   "Only people who have never been in prison may vote.",
+   "Voters may not be influenced or forced to vote a particular way, and must not suffer any disadvantage for how they vote.",
+   "Everyone entitled to vote must vote."
+  ],
+  "prompt": "Elections in Germany are free. What does that mean?"
+ },
+ "lid-006": {
+  "options": [
+   "People's Law",
+   "Federal Law",
+   "German Law",
+   "Basic Law (Grundgesetz)"
+  ],
+  "prompt": "What is the German constitution called?"
+ },
+ "lid-007": {
+  "options": [
+   "freedom of belief and conscience.",
+   "entertainment.",
+   "work.",
+   "housing."
+  ],
+  "prompt": "Which right is one of the fundamental rights guaranteed by the German constitution? The right to …"
+ },
+ "lid-008": {
+  "options": [
+   "Human dignity is inviolable.",
+   "Everyone should have the same amount of money.",
+   "Everyone may say what they think.",
+   "Everyone is equal before the law."
+  ],
+  "prompt": "What is not in Germany's Basic Law?"
+ },
+ "lid-009": {
+  "options": [
+   "protection of the family",
+   "human dignity",
+   "asylum",
+   "freedom of expression"
+  ],
+  "prompt": "Which fundamental right in Germany applies only to foreigners? The fundamental right to …"
+ },
+ "lid-010": {
+  "options": [
+   "corporal punishment",
+   "torture",
+   "the death penalty",
+   "a fine"
+  ],
+  "prompt": "What is compatible with the German Basic Law?"
+ },
+ "lid-011": {
+  "options": [
+   "Basic Law (Grundgesetz)",
+   "Federal Constitution",
+   "Code of law",
+   "Constitutional treaty"
+  ],
+  "prompt": "What is the constitution of the Federal Republic of Germany called?"
+ },
+ "lid-012": {
+  "options": [
+   "Yes, if more than half of the members of the Bundestag are in favour.",
+   "Yes, but two thirds of the members of the Bundestag must be in favour.",
+   "No, because freedom of the press is a fundamental right. It cannot be abolished.",
+   "No, because only the Bundesrat can abolish freedom of the press."
+  ],
+  "prompt": "A party in the Bundestag wants to abolish freedom of the press. Is that possible?"
+ },
+ "lid-013": {
+  "options": [
+   "the governing parties.",
+   "the parliamentary group with the most members.",
+   "all parties that cleared the 5% threshold at the last election.",
+   "all members who do not belong to the governing party or parties."
+  ],
+  "prompt": "In parliament, the term \"opposition\" stands for …"
+ },
+ "lid-014": {
+  "options": [
+   "may insult passers-by in the street",
+   "can express my opinion on the internet",
+   "may wear Nazi, Hamas or Islamic State symbols in public",
+   "may express my opinion only as long as I don't contradict the government"
+  ],
+  "prompt": "Freedom of expression in Germany means, for example, that I"
+ },
+ "lid-015": {
+  "options": [
+   "military service",
+   "forced labour",
+   "free choice of occupation",
+   "working abroad"
+  ],
+  "prompt": "What does the German Basic Law prohibit?"
+ },
+ "lid-016": {
+  "options": [
+   "when false claims about individuals are spread publicly",
+   "when giving opinions about the federal government",
+   "in discussions about religions",
+   "when criticising the state"
+  ],
+  "prompt": "When is freedom of expression restricted in Germany?"
+ },
+ "lid-017": {
+  "options": [
+   "freedom of expression for residents.",
+   "petitions by citizens.",
+   "freedom of assembly for residents.",
+   "unequal treatment of citizens by the state."
+  ],
+  "prompt": "German law prohibits …"
+ },
+ "lid-018": {
+  "options": [
+   "the inviolability of human dignity",
+   "the right to life",
+   "freedom of religion",
+   "freedom of expression"
+  ],
+  "prompt": "Which fundamental right is guaranteed in Article 1 of the Basic Law?"
+ },
+ "lid-019": {
+  "options": [
+   "You may choose where you live.",
+   "You can change your job.",
+   "You may choose another religion.",
+   "You may only go out in public lightly dressed."
+  ],
+  "prompt": "What is meant by the right to \"freedom of movement\" in Germany?"
+ },
+ "lid-020": {
+  "options": [
+   "tolerant.",
+   "committed to the rule of law.",
+   "law-abiding.",
+   "unconstitutional."
+  ],
+  "prompt": "A party in Germany aims to set up a dictatorship. It is then …"
+ },
+ "lid-021": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which is the coat of arms of the Federal Republic of Germany?"
+ },
+ "lid-022": {
+  "options": [
+   "monarchy",
+   "dictatorship",
+   "republic",
+   "principality"
+  ],
+  "prompt": "What form of state does Germany have?"
+ },
+ "lid-023": {
+  "options": [
+   "work in small family businesses.",
+   "volunteer for a federal state.",
+   "are self-employed with their own company.",
+   "are employed by a company or public authority."
+  ],
+  "prompt": "In Germany, most working people …"
+ },
+ "lid-024": {
+  "options": [
+   "14",
+   "15",
+   "16",
+   "17"
+  ],
+  "prompt": "How many federal states does the Federal Republic of Germany have?"
+ },
+ "lid-025": {
+  "options": [
+   "Alsace-Lorraine",
+   "North Rhine-Westphalia",
+   "Mecklenburg-Western Pomerania",
+   "Saxony-Anhalt"
+  ],
+  "prompt": "Which is not a federal state of the Federal Republic of Germany?"
+ },
+ "lid-026": {
+  "options": [
+   "a communist republic.",
+   "a democratic and social federal state.",
+   "a capitalist and social monarchy.",
+   "a social and socialist federal state."
+  ],
+  "prompt": "Germany is …"
+ },
+ "lid-027": {
+  "options": [
+   "a socialist state.",
+   "a federal state.",
+   "a dictatorship.",
+   "a monarchy."
+  ],
+  "prompt": "Germany is …"
+ },
+ "lid-028": {
+  "options": [
+   "the military",
+   "business",
+   "the people entitled to vote",
+   "the civil service"
+  ],
+  "prompt": "Who elects the members of the Bundestag in Germany?"
+ },
+ "lid-029": {
+  "options": [
+   "lion",
+   "eagle",
+   "bear",
+   "horse"
+  ],
+  "prompt": "Which animal is on the coat of arms of the Federal Republic of Germany?"
+ },
+ "lid-030": {
+  "options": [
+   "regular elections",
+   "press censorship",
+   "freedom of expression",
+   "different parties"
+  ],
+  "prompt": "What is not a feature of our democracy?"
+ },
+ "lid-031": {
+  "options": [
+   "unity.",
+   "a coalition.",
+   "a ministry.",
+   "a parliamentary group."
+  ],
+  "prompt": "In Germany, parties working together to form a government is called …"
+ },
+ "lid-032": {
+  "options": [
+   "legislation",
+   "government",
+   "the press",
+   "the judiciary"
+  ],
+  "prompt": "What is not a branch of state power in Germany?"
+ },
+ "lid-033": {
+  "options": [
+   "state and religious communities are separate.",
+   "the religious communities form the state.",
+   "the state depends on the religious communities.",
+   "state and religious communities form one unit."
+  ],
+  "prompt": "Which statement is correct? In Germany …"
+ },
+ "lid-034": {
+  "options": [
+   "a democracy",
+   "a state under the rule of law",
+   "a monarchy",
+   "a welfare state"
+  ],
+  "prompt": "What is Germany not?"
+ },
+ "lid-035": {
+  "options": [
+   "church taxes",
+   "social security contributions",
+   "donations",
+   "club membership fees"
+  ],
+  "prompt": "How does the German state finance social insurance?"
+ },
+ "lid-036": {
+  "options": [
+   "health insurance",
+   "car insurance",
+   "building insurance",
+   "liability insurance"
+  ],
+  "prompt": "Which measure creates social security in Germany?"
+ },
+ "lid-037": {
+  "options": [
+   "First Minister",
+   "Prime Minister",
+   "Senator",
+   "Minister-President"
+  ],
+  "prompt": "What are the heads of government of most German federal states called?"
+ },
+ "lid-038": {
+  "options": [
+   "union of states.",
+   "federal state.",
+   "confederation.",
+   "centralised state."
+  ],
+  "prompt": "The Federal Republic of Germany is a democratic and social …"
+ },
+ "lid-039": {
+  "options": [
+   "its own foreign minister",
+   "its own currency",
+   "its own army",
+   "its own government"
+  ],
+  "prompt": "What does every German federal state have?"
+ },
+ "lid-040": {
+  "options": [
+   "\"Peoples, hear the signals …\"",
+   "\"Unity and justice and freedom …\"",
+   "\"Joy, beautiful spark of the gods …\"",
+   "\"Germany, united fatherland …\""
+  ],
+  "prompt": "With which words does the German national anthem begin?"
+ },
+ "lid-041": {
+  "options": [
+   "because the different opinions of citizens are represented that way",
+   "so that bribery in politics is limited",
+   "to prevent political demonstrations",
+   "to encourage economic competition"
+  ],
+  "prompt": "Why is there more than one party in a democracy?"
+ },
+ "lid-042": {
+  "options": [
+   "the government",
+   "parliament",
+   "the courts",
+   "the police"
+  ],
+  "prompt": "Who passes a new law in Germany?"
+ },
+ "lid-043": {
+  "options": [
+   "when its election campaign is too expensive",
+   "when it fights against the constitution",
+   "when it criticises the head of state",
+   "when its programme proposes a new direction"
+  ],
+  "prompt": "When can a party be banned in Germany?"
+ },
+ "lid-044": {
+  "options": [
+   "members of the European Parliament",
+   "the Federal President",
+   "members of a state parliament",
+   "members of the Bundestag"
+  ],
+  "prompt": "Whom can citizens in Germany not elect directly?"
+ },
+ "lid-045": {
+  "options": [
+   "social insurance",
+   "accident insurance",
+   "household contents insurance",
+   "liability and fire insurance"
+  ],
+  "prompt": "Which kind of insurance does long-term care insurance belong to?"
+ },
+ "lid-046": {
+  "options": [
+   "It builds roads and schools.",
+   "It sells food and clothing.",
+   "It provides all residents with free newspapers.",
+   "It produces cars and buses."
+  ],
+  "prompt": "The German state has many tasks. Which task is one of them?"
+ },
+ "lid-047": {
+  "options": [
+   "It pays for holidays for all its citizens.",
+   "It pays child benefit.",
+   "It supports museums.",
+   "It supports athletes."
+  ],
+  "prompt": "The German state has many tasks. Which task is not one of them?"
+ },
+ "lid-048": {
+  "options": [
+   "the Bundesrat",
+   "the Federal President",
+   "the citizens' assembly",
+   "the government"
+  ],
+  "prompt": "Which body is not one of Germany's constitutional bodies?"
+ },
+ "lid-049": {
+  "options": [
+   "the teachers",
+   "the federal states",
+   "the Ministry for Family Affairs",
+   "the universities"
+  ],
+  "prompt": "Who decides school policy in Germany?"
+ },
+ "lid-050": {
+  "options": [
+   "free central economy.",
+   "social market economy.",
+   "directed central economy.",
+   "planned economy."
+  ],
+  "prompt": "The economic system in Germany is called …"
+ },
+ "lid-051": {
+  "options": [
+   "people can criticise the government.",
+   "citizens may demonstrate peacefully.",
+   "people are arrested by a private police force for no reason.",
+   "someone commits a crime and is arrested for it."
+  ],
+  "prompt": "It is not part of a democratic state under the rule of law that …"
+ },
+ "lid-052": {
+  "options": [
+   "the people.",
+   "the Bundestag.",
+   "the Prussian king.",
+   "the Federal Constitutional Court."
+  ],
+  "prompt": "What does \"sovereignty of the people\" mean? All state authority comes from …"
+ },
+ "lid-053": {
+  "options": [
+   "The state is always right.",
+   "There are only right-wing parties.",
+   "The citizens decide on laws.",
+   "The state must obey the law."
+  ],
+  "prompt": "What does \"Rechtsstaat\" (rule of law) mean in Germany?"
+ },
+ "lid-054": {
+  "options": [
+   "legislative",
+   "judicial",
+   "executive",
+   "directive"
+  ],
+  "prompt": "What is not a branch of state power in Germany?"
+ },
+ "lid-055": {
+  "options": [
+   "the seat of the Bundestag in Berlin",
+   "the Federal Constitutional Court in Karlsruhe",
+   "the Bundesrat building in Berlin",
+   "the Federal Chancellery in Berlin"
+  ],
+  "prompt": "What does this picture show?"
+ },
+ "lid-056": {
+  "options": [
+   "parish office",
+   "public order office",
+   "tax office",
+   "Foreign Office"
+  ],
+  "prompt": "Which office is part of the local municipal administration in Germany?"
+ },
+ "lid-057": {
+  "options": [
+   "the oldest member of parliament",
+   "the Minister-President of the largest federal state",
+   "a former Federal Chancellor",
+   "a member of the largest parliamentary group"
+  ],
+  "prompt": "Who is usually elected President of the Bundestag?"
+ },
+ "lid-058": {
+  "options": [
+   "the President of the Federal Constitutional Court",
+   "the Federal President",
+   "the President of the Bundesrat",
+   "the President of the Bundestag"
+  ],
+  "prompt": "Who appoints the ministers of the federal government in Germany?"
+ },
+ "lid-059": {
+  "options": [
+   "about 300 years ago",
+   "about 700 years ago",
+   "about 1150 years ago",
+   "about 1700 years ago"
+  ],
+  "prompt": "How long ago was there first a Jewish community in what is now Germany?"
+ },
+ "lid-060": {
+  "options": [
+   "executive.",
+   "legislative.",
+   "directive.",
+   "judiciary."
+  ],
+  "prompt": "In Germany, the Bundestag and the Bundesrat belong to the …"
+ },
+ "lid-061": {
+  "options": [
+   "The king or queen rules over the people.",
+   "The Federal Constitutional Court stands above the constitution.",
+   "Interest groups exercise sovereignty together with the government.",
+   "State authority comes from the people."
+  ],
+  "prompt": "What does \"sovereignty of the people\" mean?"
+ },
+ "lid-062": {
+  "options": [
+   "a local election.",
+   "a state election.",
+   "a European election.",
+   "a federal election."
+  ],
+  "prompt": "When the parliament of a German federal state is elected, it is called …"
+ },
+ "lid-063": {
+  "options": [
+   "the police",
+   "the courts",
+   "the tax office",
+   "the ministries"
+  ],
+  "prompt": "What is not part of the executive in Germany?"
+ },
+ "lid-064": {
+  "options": [
+   "four occupation zones.",
+   "an eastern state and a western state.",
+   "16 cantons.",
+   "the federation, the states and the municipalities."
+  ],
+  "prompt": "Today the Federal Republic of Germany is divided into …"
+ },
+ "lid-065": {
+  "options": [
+   "to draft laws.",
+   "to scrutinise the federal government.",
+   "to elect the Federal Chancellor.",
+   "to form the federal cabinet."
+  ],
+  "prompt": "It is not one of the Bundestag's tasks …"
+ },
+ "lid-066": {
+  "options": [
+   "Berlin and Munich",
+   "Hamburg and Essen",
+   "Nuremberg and Stuttgart",
+   "Worms and Speyer"
+  ],
+  "prompt": "Which cities have the largest Jewish communities in Germany?"
+ },
+ "lid-067": {
+  "options": [
+   "defence policy",
+   "foreign policy",
+   "economic policy",
+   "school policy"
+  ],
+  "prompt": "What is mainly a task of the federal states in Germany?"
+ },
+ "lid-068": {
+  "options": [
+   "because there are only state schools in Germany",
+   "because all pupils must get a school-leaving qualification",
+   "because the federal states have different schools",
+   "because the Basic Law makes it its task"
+  ],
+  "prompt": "Why does the state oversee schooling in Germany?"
+ },
+ "lid-069": {
+  "options": [
+   "city councils",
+   "district administrators",
+   "municipalities",
+   "district offices"
+  ],
+  "prompt": "The Federal Republic of Germany has three levels of administration. What is the lowest political level called?"
+ },
+ "lid-070": {
+  "options": [
+   "He or she runs the government's business.",
+   "He or she controls the governing party.",
+   "He or she chooses the ministers.",
+   "He or she proposes the chancellor for election."
+  ],
+  "prompt": "In 1974 Federal President Gustav Heinemann hands Helmut Schmidt his certificate of appointment as Federal Chancellor. What is one of the Federal President's tasks?"
+ },
+ "lid-071": {
+  "options": [
+   "in Bonn, because the Federal Chancellery and the Bundestag are there.",
+   "at Meseberg Palace, the federal government's guest house, to receive state guests.",
+   "at Bellevue Palace, the Federal President's official residence, to receive state guests.",
+   "in Berlin, because the Federal Chancellery and the Bundestag are there."
+  ],
+  "prompt": "Where does the German Federal Chancellor spend most time? Most often he or she is …"
+ },
+ "lid-072": {
+  "options": [
+   "Gerhard Schröder",
+   "Angela Merkel",
+   "Ursula von der Leyen",
+   "Friedrich Merz"
+  ],
+  "prompt": "What is the name of the current Federal Chancellor of Germany?"
+ },
+ "lid-073": {
+  "options": [
+   "CDU/CSU and AfD.",
+   "Die Linke and Bündnis 90/Die Grünen.",
+   "Bündnis 90/Die Grünen and SPD.",
+   "Die Linke and CDU/CSU."
+  ],
+  "prompt": "The two largest parliamentary groups in the Bundestag are currently …"
+ },
+ "lid-074": {
+  "options": [
+   "Federal Convention",
+   "People's Chamber",
+   "Bundestag",
+   "Federal Court of Justice"
+  ],
+  "prompt": "What is the parliament for the whole of Germany called?"
+ },
+ "lid-075": {
+  "options": [
+   "Frank-Walter Steinmeier",
+   "Bärbel Bas",
+   "Bodo Ramelow",
+   "Joachim Gauck"
+  ],
+  "prompt": "What is the name of Germany's current head of state?"
+ },
+ "lid-076": {
+  "options": [
+   "Christian German Union",
+   "Club of German Entrepreneurs",
+   "Christian German Environmental Protection",
+   "Christian Democratic Union"
+  ],
+  "prompt": "What does the abbreviation CDU stand for in Germany?"
+ },
+ "lid-077": {
+  "options": [
+   "the German police",
+   "a German port",
+   "a German citizens' initiative",
+   "the German armed forces"
+  ],
+  "prompt": "What is the Bundeswehr?"
+ },
+ "lid-078": {
+  "options": [
+   "Socialist Party of Germany",
+   "Social Policy Party of Germany",
+   "Social Democratic Party of Germany",
+   "Socially Just Party of Germany"
+  ],
+  "prompt": "What does the abbreviation SPD stand for?"
+ },
+ "lid-079": {
+  "options": [
+   "Peaceful Demonstrative Party",
+   "Free Germany Party",
+   "Leading Democratic Party",
+   "Free Democratic Party"
+  ],
+  "prompt": "What does the abbreviation FDP stand for in Germany?"
+ },
+ "lid-080": {
+  "options": [
+   "Higher Regional Court",
+   "Local Court",
+   "Federal Constitutional Court",
+   "Administrative Court"
+  ],
+  "prompt": "Which court in Germany is responsible for interpreting the Basic Law?"
+ },
+ "lid-081": {
+  "options": [
+   "the Bundesrat",
+   "the Federal Convention",
+   "the people",
+   "the Bundestag"
+  ],
+  "prompt": "Who elects the Federal Chancellor in Germany?"
+ },
+ "lid-082": {
+  "options": [
+   "the President of the Bundestag",
+   "the Federal President",
+   "the President of the Bundesrat",
+   "the Federal Chancellor"
+  ],
+  "prompt": "Who leads the German federal cabinet?"
+ },
+ "lid-083": {
+  "options": [
+   "the people",
+   "the Federal Convention",
+   "the Bundestag",
+   "the federal government"
+  ],
+  "prompt": "Who elects the German Federal Chancellor?"
+ },
+ "lid-084": {
+  "options": [
+   "governs the country.",
+   "drafts the laws.",
+   "represents the country.",
+   "makes sure the laws are kept."
+  ],
+  "prompt": "What is the main task of the German Federal President? He or she …"
+ },
+ "lid-085": {
+  "options": [
+   "the members of the Bundestag",
+   "the ministers of the federal government",
+   "representatives of the state governments",
+   "party members"
+  ],
+  "prompt": "Who makes up the German Bundesrat?"
+ },
+ "lid-086": {
+  "options": [
+   "the Federal Convention",
+   "the Bundesrat",
+   "the federal parliament",
+   "the Federal Constitutional Court"
+  ],
+  "prompt": "Who elects the Federal President in Germany?"
+ },
+ "lid-087": {
+  "options": [
+   "the Federal Chancellor",
+   "the Federal President",
+   "the President of the Bundesrat",
+   "the President of the Bundestag"
+  ],
+  "prompt": "Who is the head of state of the Federal Republic of Germany?"
+ },
+ "lid-088": {
+  "options": [
+   "scrutinises the government.",
+   "decides who becomes a federal minister.",
+   "decides who sits in the Bundesrat.",
+   "proposes the heads of the state governments."
+  ],
+  "prompt": "The parliamentary opposition in the Bundestag …"
+ },
+ "lid-089": {
+  "options": [
+   "association",
+   "council of elders",
+   "parliamentary group (Fraktion)",
+   "opposition"
+  ],
+  "prompt": "In Germany, what is a group of one party's members in parliament called?"
+ },
+ "lid-090": {
+  "options": [
+   "the Bundesrat.",
+   "the Federal Convention.",
+   "the Bundestag.",
+   "the federal government."
+  ],
+  "prompt": "The German federal states take part in federal legislation through …"
+ },
+ "lid-091": {
+  "options": [
+   "harder if the majority in the Bundestag changes as a result.",
+   "easier if new parties get into the Bundesrat as a result.",
+   "harder if the majority in the Bundesrat changes as a result.",
+   "easier if it is a rich federal state."
+  ],
+  "prompt": "In Germany, a change of government in a federal state can affect federal politics. Governing becomes …"
+ },
+ "lid-092": {
+  "options": [
+   "Christian Safe Union",
+   "Christian South German Union",
+   "Christian Social Employers' Association",
+   "Christian Social Union"
+  ],
+  "prompt": "What does the abbreviation CSU stand for in Germany?"
+ },
+ "lid-093": {
+  "options": [
+   "fewer first votes it can have.",
+   "more of the party's constituency candidates enter parliament.",
+   "greater the risk of having to form a coalition.",
+   "more seats the party gets in parliament."
+  ],
+  "prompt": "The more \"second votes\" a party gets in a Bundestag election, the …"
+ },
+ "lid-094": {
+  "options": [
+   "16",
+   "18",
+   "21",
+   "23"
+  ],
+  "prompt": "From what age may you vote in elections to the Bundestag?"
+ },
+ "lid-095": {
+  "options": [
+   "compulsory voting",
+   "compulsory schooling",
+   "duty of confidentiality",
+   "compulsory religion"
+  ],
+  "prompt": "What applies to most children in Germany?"
+ },
+ "lid-096": {
+  "options": [
+   "cuts to social benefits",
+   "up to 100 hours of community service",
+   "not at all, Holocaust denial is allowed",
+   "with up to five years in prison or a fine"
+  ],
+  "prompt": "How can someone who denies the Holocaust be punished?"
+ },
+ "lid-097": {
+  "options": [
+   "social insurance",
+   "social assistance",
+   "child benefit",
+   "housing benefit"
+  ],
+  "prompt": "What do you pay automatically in Germany when you are in permanent employment?"
+ },
+ "lid-098": {
+  "options": [
+   "they may no longer attend sessions of parliament.",
+   "the government can lose its majority.",
+   "the Federal President must agree first.",
+   "their voters may vote again."
+  ],
+  "prompt": "When members of the Bundestag switch parliamentary group, …"
+ },
+ "lid-099": {
+  "options": [
+   "employers and employees",
+   "only employees",
+   "all citizens",
+   "only employers"
+  ],
+  "prompt": "Who pays for social insurance in Germany?"
+ },
+ "lid-100": {
+  "options": [
+   "life insurance",
+   "statutory pension insurance",
+   "unemployment insurance",
+   "long-term care insurance"
+  ],
+  "prompt": "What is not part of statutory social insurance?"
+ },
+ "lid-101": {
+  "options": [
+   "young people.",
+   "employees.",
+   "pensioners.",
+   "employers."
+  ],
+  "prompt": "Trade unions are interest groups of …"
+ },
+ "lid-102": {
+  "options": [
+   "Federal Cross of Merit",
+   "Federal Eagle",
+   "Patriotic Order of Merit",
+   "honorary title \"Hero of the German Democratic Republic\""
+  ],
+  "prompt": "What can you be honoured with in Germany for outstanding achievement in politics, business, culture, intellectual life or social work? With the …"
+ },
+ "lid-103": {
+  "options": [
+   "of the CDU and CSU groups in the Bundestag",
+   "of SPD, FDP and Bündnis 90/Die Grünen in one government",
+   "of CSU, Die LINKE and Bündnis 90/Die Grünen in one government",
+   "of the CDU and SPD groups in the Bundestag"
+  ],
+  "prompt": "What is called a \"traffic-light coalition\" in Germany? The cooperation …"
+ },
+ "lid-104": {
+  "options": [
+   "She has been ill and unable to work for a long time.",
+   "She often came to work late.",
+   "She does private things during working hours.",
+   "She is having a baby and her boss knows."
+  ],
+  "prompt": "A woman in Germany loses her job. What may not be the reason for her dismissal?"
+ },
+ "lid-105": {
+  "options": [
+   "They help old people cast their vote in the voting booth.",
+   "They write the polling cards before the election.",
+   "They pass interim results to the media.",
+   "They count the votes after the polls close."
+  ],
+  "prompt": "What is a task of election helpers in Germany?"
+ },
+ "lid-106": {
+  "options": [
+   "They help children and old people vote.",
+   "They write cards and letters giving the polling station.",
+   "They pass interim results to journalists.",
+   "They count the votes after the polls close."
+  ],
+  "prompt": "In Germany, volunteer election helpers help at elections. What is one of their tasks?"
+ },
+ "lid-107": {
+  "options": [
+   "2 years",
+   "4 years",
+   "6 years",
+   "8 years"
+  ],
+  "prompt": "For how many years is the Bundestag elected?"
+ },
+ "lid-108": {
+  "options": [
+   "lives in Germany and wants to vote.",
+   "is a citizen of the Federal Republic of Germany and at least 18 years old.",
+   "has lived in Germany for at least 3 years.",
+   "is a citizen of the Federal Republic of Germany and at least 21 years old."
+  ],
+  "prompt": "In a Bundestag election, anyone may vote who …"
+ },
+ "lid-109": {
+  "options": [
+   "every three years",
+   "every four years",
+   "every five years",
+   "every six years"
+  ],
+  "prompt": "How often are there normally Bundestag elections?"
+ },
+ "lid-110": {
+  "options": [
+   "2 years",
+   "3 years",
+   "4 years",
+   "5 years"
+  ],
+  "prompt": "For how many years is the Bundestag elected?"
+ },
+ "lid-111": {
+  "options": [
+   "publicly criticising Israel's policies",
+   "hanging an Israeli flag on private property",
+   "a discussion about Israel's policies",
+   "publicly calling for the destruction of Israel"
+  ],
+  "prompt": "Which act concerning the State of Israel is prohibited in Germany?"
+ },
+ "lid-112": {
+  "options": [
+   "special.",
+   "secret.",
+   "job-related.",
+   "gender-dependent."
+  ],
+  "prompt": "Elections in Germany are …"
+ },
+ "lid-113": {
+  "options": [
+   "gets the most votes.",
+   "most men voted for.",
+   "got the most votes from workers.",
+   "got the most first votes for its candidate for chancellor."
+  ],
+  "prompt": "Elections in Germany are won by the party that …"
+ },
+ "lid-114": {
+  "options": [
+   "a duty.",
+   "a right.",
+   "a compulsion.",
+   "a burden."
+  ],
+  "prompt": "Taking part in democratic elections in Germany is …"
+ },
+ "lid-115": {
+  "options": [
+   "You can be elected.",
+   "You have to go and vote.",
+   "You can vote.",
+   "You have to go to the counting of votes."
+  ],
+  "prompt": "What does the \"active right to vote\" mean in Germany?"
+ },
+ "lid-116": {
+  "options": [
+   "active election campaign.",
+   "active voting procedure.",
+   "active electioneering.",
+   "the active right to vote."
+  ],
+  "prompt": "If you may vote in a Bundestag election, this is called …"
+ },
+ "lid-117": {
+  "options": [
+   "3%",
+   "4%",
+   "5%",
+   "6%"
+  ],
+  "prompt": "What minimum percentage of second votes must parties get to be elected to the Bundestag?"
+ },
+ "lid-118": {
+  "options": [
+   "only Germans",
+   "only Israelis",
+   "only religious people",
+   "everyone"
+  ],
+  "prompt": "Who may become a member of the roughly 40 Jewish Maccabi sports clubs?"
+ },
+ "lid-119": {
+  "options": [
+   "No convicted offenders may vote.",
+   "If I want to vote, my employer must give me time off.",
+   "Everyone can decide without pressure whether to vote and whom to vote for.",
+   "I can freely decide where I go to vote."
+  ],
+  "prompt": "Elections in Germany are free. What does that mean?"
+ },
+ "lid-120": {
+  "options": [
+   "a property-based franchise.",
+   "a three-class franchise.",
+   "a mixed majority and proportional system.",
+   "universal male suffrage."
+  ],
+  "prompt": "The electoral system in Germany is …"
+ },
+ "lid-121": {
+  "options": [
+   "the 5% threshold.",
+   "admission limit.",
+   "base value.",
+   "guideline."
+  ],
+  "prompt": "A party wants to get into the Bundestag but needs a minimum share of the votes. This is called …"
+ },
+ "lid-122": {
+  "options": [
+   "free, equal, secret.",
+   "open, safe, free.",
+   "closed, equal, safe.",
+   "safe, open, voluntary."
+  ],
+  "prompt": "Which principle do elections in Germany follow? Elections in Germany are …"
+ },
+ "lid-123": {
+  "options": [
+   "a voting rule in the Bundestag for small parties",
+   "an attendance check in the Bundestag for votes",
+   "the minimum share of votes needed to get into parliament",
+   "an attendance check in the Bundesrat for votes"
+  ],
+  "prompt": "What is the \"5% threshold\" in Germany?"
+ },
+ "lid-124": {
+  "options": [
+   "the Federal Chancellor.",
+   "the state parliaments.",
+   "the parliament for Germany.",
+   "the Federal President."
+  ],
+  "prompt": "The Bundestag election is the election of …"
+ },
+ "lid-125": {
+  "options": [
+   "to force citizens to vote.",
+   "to allow a change of government as the majority of voters wishes.",
+   "to keep the country's existing laws.",
+   "to give the poor more power."
+  ],
+  "prompt": "In a democracy, one function of regular elections is …"
+ },
+ "lid-126": {
+  "options": [
+   "a polling card from the municipality",
+   "a permission to vote from the Federal President",
+   "a notification from the Federal Convention",
+   "a notification from the parish office"
+  ],
+  "prompt": "What do citizens entitled to vote in Germany receive before an election?"
+ },
+ "lid-127": {
+  "options": [
+   "the programmes of many small parties have a lot in common.",
+   "citizens can lose their bearings with many small parties.",
+   "many small parties make it harder to form a government.",
+   "small parties don't have enough money to pay their politicians."
+  ],
+  "prompt": "Why does Germany's electoral law have the 5% threshold? It exists because …"
+ },
+ "lid-128": {
+  "options": [
+   "members of parliament (Abgeordnete).",
+   "chancellors.",
+   "ambassadors.",
+   "ministers-president."
+  ],
+  "prompt": "Members of parliament elected by the citizens are called …"
+ },
+ "lid-129": {
+  "options": [
+   "the Federal Chancellor.",
+   "the Minister-President of a federal state.",
+   "the Bundestag.",
+   "the Federal President."
+  ],
+  "prompt": "In Germany, the people elect …"
+ },
+ "lid-130": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which ballot paper would be valid in a Bundestag election?"
+ },
+ "lid-131": {
+  "options": [
+   "the head of a school.",
+   "the boss of a bank.",
+   "the head of a municipality.",
+   "the chair of a party."
+  ],
+  "prompt": "In Germany, a mayor is …"
+ },
+ "lid-132": {
+  "options": [
+   "They work as soldiers.",
+   "They work voluntarily and unpaid in clubs and associations.",
+   "They work in the federal government.",
+   "They work in a hospital and earn money doing so."
+  ],
+  "prompt": "Many people in Germany do voluntary work in their free time. What does that mean?"
+ },
+ "lid-133": {
+  "options": [
+   "A husband votes for his wife too.",
+   "You can cast your vote by post.",
+   "You can cast your vote by phone on election day.",
+   "Children aged 14 and over may vote."
+  ],
+  "prompt": "What is allowed in Bundestag and state elections in Germany?"
+ },
+ "lid-134": {
+  "options": [
+   "I join a citizens' initiative to keep the bus route, or start one myself.",
+   "I join a sports club and train cycling.",
+   "I go to the tax office, because as a taxpayer I have a right to the bus route.",
+   "I write a letter to the municipal forestry office."
+  ],
+  "prompt": "They want to cut the bus route you always take to work. What can you do to keep it?"
+ },
+ "lid-135": {
+  "options": [
+   "large companies",
+   "small companies",
+   "the self-employed",
+   "employees"
+  ],
+  "prompt": "Whom do trade unions represent in Germany?"
+ },
+ "lid-136": {
+  "options": [
+   "a wrong utility bill.",
+   "unjustified dismissal by your boss.",
+   "problems with your neighbours.",
+   "trouble after a traffic accident."
+  ],
+  "prompt": "In Germany you go to the labour court about …"
+ },
+ "lid-137": {
+  "options": [
+   "the family court",
+   "the criminal court",
+   "the labour court",
+   "the local court"
+  ],
+  "prompt": "Which court in Germany deals with disputes at work?"
+ },
+ "lid-138": {
+  "options": [
+   "keep working and be friendly to my boss",
+   "start a payment reminder procedure against my employer",
+   "bring an action for protection against dismissal",
+   "report my employer to the police"
+  ],
+  "prompt": "What can I do in Germany if my employer has dismissed me unfairly?"
+ },
+ "lid-139": {
+  "options": [
+   "converts to another religion.",
+   "has committed an offence and is charged.",
+   "holds a different opinion from the government.",
+   "has parked their car wrongly and it is towed away."
+  ],
+  "prompt": "When does a case come to trial in court in Germany? When someone …"
+ },
+ "lid-140": {
+  "options": [
+   "decides on guilt and sentence together with judges.",
+   "gives citizens legal advice.",
+   "issues certificates.",
+   "defends the accused."
+  ],
+  "prompt": "What does a lay judge (Schöffe) do in Germany? He or she …"
+ },
+ "lid-141": {
+  "options": [
+   "a lawyer",
+   "a judge",
+   "a lay judge",
+   "a public prosecutor"
+  ],
+  "prompt": "Who advises people on legal questions in Germany and represents them in court?"
+ },
+ "lid-142": {
+  "options": [
+   "represents citizens in court.",
+   "works at a court and delivers judgments.",
+   "changes laws.",
+   "looks after young people in court."
+  ],
+  "prompt": "What is a judge's main task in Germany? A judge …"
+ },
+ "lid-143": {
+  "options": [
+   "judiciary.",
+   "executive.",
+   "operative.",
+   "legislative."
+  ],
+  "prompt": "In Germany, a judge belongs to the …"
+ },
+ "lid-144": {
+  "options": [
+   "executive power.",
+   "judicial power.",
+   "planning power.",
+   "legislative power."
+  ],
+  "prompt": "In Germany, a judge belongs to the …"
+ },
+ "lid-145": {
+  "options": [
+   "judiciary",
+   "executive",
+   "press",
+   "legislative"
+  ],
+  "prompt": "State power in Germany is divided. Which branch does a judge work for? For the …"
+ },
+ "lid-146": {
+  "options": [
+   "programme",
+   "procedure",
+   "protocol",
+   "trial (Prozess)"
+  ],
+  "prompt": "What are court proceedings called in Germany?"
+ },
+ "lid-147": {
+  "options": [
+   "governing Germany",
+   "administering justice",
+   "drawing up plans",
+   "enacting laws"
+  ],
+  "prompt": "What is a judge's work in Germany?"
+ },
+ "lid-148": {
+  "options": [
+   "defending the country",
+   "tapping citizens' phones",
+   "passing laws",
+   "making sure laws are kept"
+  ],
+  "prompt": "What is a task of the police in Germany?"
+ },
+ "lid-149": {
+  "options": [
+   "attending a Jewish festival",
+   "criticising the Israeli government",
+   "denying the Holocaust",
+   "playing football against Jews"
+  ],
+  "prompt": "What is an example of antisemitic behaviour?"
+ },
+ "lid-150": {
+  "options": [
+   "the deputy of the head of the city.",
+   "an honorary, unpaid judge.",
+   "a member of a municipal council.",
+   "a person who has studied law."
+  ],
+  "prompt": "A lay judge (Gerichtsschöffe) in Germany is …"
+ },
+ "lid-151": {
+  "options": [
+   "Great Britain",
+   "the GDR",
+   "the Federal Republic of Germany",
+   "the USA"
+  ],
+  "prompt": "Who built the Wall in Berlin?"
+ },
+ "lid-152": {
+  "options": [
+   "1918 to 1923",
+   "1932 to 1950",
+   "1933 to 1945",
+   "1945 to 1989"
+  ],
+  "prompt": "When were the National Socialists under Adolf Hitler in power in Germany?"
+ },
+ "lid-153": {
+  "options": [
+   "Adolf Hitler's death",
+   "the start of building the Berlin Wall",
+   "Konrad Adenauer's election as Federal Chancellor",
+   "the end of the Second World War in Europe"
+  ],
+  "prompt": "What happened on 8 May 1945?"
+ },
+ "lid-154": {
+  "options": [
+   "1933",
+   "1945",
+   "1949",
+   "1961"
+  ],
+  "prompt": "When did the Second World War end?"
+ },
+ "lid-155": {
+  "options": [
+   "1888 to 1918",
+   "1921 to 1934",
+   "1933 to 1945",
+   "1949 to 1963"
+  ],
+  "prompt": "When were the National Socialists in power in Germany?"
+ },
+ "lid-156": {
+  "options": [
+   "1923",
+   "1927",
+   "1933",
+   "1936"
+  ],
+  "prompt": "In which year did Hitler become Reich Chancellor?"
+ },
+ "lid-157": {
+  "options": [
+   "a dictatorship.",
+   "a democratic state.",
+   "a monarchy.",
+   "a principality."
+  ],
+  "prompt": "In 1933 the National Socialists under Adolf Hitler set up in Germany …"
+ },
+ "lid-158": {
+  "options": [
+   "dictatorship.",
+   "democracy.",
+   "monarchy.",
+   "council republic."
+  ],
+  "prompt": "The \"Third Reich\" was a …"
+ },
+ "lid-159": {
+  "options": [
+   "free elections",
+   "press censorship",
+   "arbitrary arrests",
+   "persecution of the Jews"
+  ],
+  "prompt": "What did not exist in Germany under National Socialism?"
+ },
+ "lid-160": {
+  "options": [
+   "the First World War",
+   "the Second World War",
+   "the Vietnam War",
+   "the Gulf War"
+  ],
+  "prompt": "Which war lasted from 1939 to 1945?"
+ },
+ "lid-161": {
+  "options": [
+   "state racism",
+   "freedom of expression",
+   "general freedom of religion",
+   "developing democracy"
+  ],
+  "prompt": "What characterised the Nazi state? A policy of …"
+ },
+ "lid-162": {
+  "options": [
+   "a gold medal at the 1936 Olympic Games.",
+   "building the Reichstag building.",
+   "building up the Wehrmacht.",
+   "the attempt on Hitler's life on 20 July 1944."
+  ],
+  "prompt": "Claus Schenk Graf von Stauffenberg became known for …"
+ },
+ "lid-163": {
+  "options": [
+   "1925",
+   "1930",
+   "1938",
+   "1945"
+  ],
+  "prompt": "In which year did the National Socialists destroy synagogues and Jewish shops in Germany?"
+ },
+ "lid-164": {
+  "options": [
+   "The Second World War begins with the attack on Poland.",
+   "The National Socialists lose an election and dissolve the Reichstag.",
+   "Jewish shops and synagogues are destroyed by the National Socialists and their followers.",
+   "Hitler becomes Reich President and bans all parties."
+  ],
+  "prompt": "What happened in Germany on 9 November 1938?"
+ },
+ "lid-165": {
+  "options": [
+   "Konrad Adenauer",
+   "Kurt Georg Kiesinger",
+   "Helmut Schmidt",
+   "Willy Brandt"
+  ],
+  "prompt": "What was the name of the first Federal Chancellor of the Federal Republic of Germany?"
+ },
+ "lid-166": {
+  "options": [
+   "the workers' uprising of 1953 in the GDR",
+   "the 1968 demonstrations in the Federal Republic",
+   "the 1985 anti-nuclear demonstrations in the Federal Republic",
+   "the 1989 Monday demonstrations in the GDR"
+  ],
+  "prompt": "At which demonstrations in Germany did people shout \"We are the people\"?"
+ },
+ "lid-167": {
+  "options": [
+   "Soviet Union, Great Britain, Poland, Sweden",
+   "France, Soviet Union, Italy, Japan",
+   "USA, Soviet Union, Spain, Portugal",
+   "USA, Soviet Union, Great Britain, France"
+  ],
+  "prompt": "Which countries were called the \"Allied occupying powers\" in Germany after the Second World War?"
+ },
+ "lid-168": {
+  "options": [
+   "USA",
+   "Soviet Union",
+   "France",
+   "Japan"
+  ],
+  "prompt": "Which country was not an \"Allied occupying power\" in Germany?"
+ },
+ "lid-169": {
+  "options": [
+   "1939",
+   "1945",
+   "1949",
+   "1951"
+  ],
+  "prompt": "When was the Federal Republic of Germany founded?"
+ },
+ "lid-170": {
+  "options": [
+   "the banning of parties",
+   "the right to develop one's personality freely",
+   "freedom of the press",
+   "protection of human dignity"
+  ],
+  "prompt": "What existed in Germany under National Socialism?"
+ },
+ "lid-171": {
+  "options": [
+   "is steered by supply and demand alone.",
+   "is planned and steered by the state, without regard to supply and demand.",
+   "follows demand abroad.",
+   "follows supply and demand, but the state makes sure there is social balance."
+  ],
+  "prompt": "A social market economy means the economy …"
+ },
+ "lid-172": {
+  "options": [
+   "American zone",
+   "French zone",
+   "British zone",
+   "Soviet zone"
+  ],
+  "prompt": "In which occupation zone was the GDR founded? In the …"
+ },
+ "lid-173": {
+  "options": [
+   "of the North Atlantic Treaty (NATO).",
+   "of the United Nations (UN).",
+   "of the European Union (EU).",
+   "of the Warsaw Pact."
+  ],
+  "prompt": "The Federal Republic of Germany is a founding member …"
+ },
+ "lid-174": {
+  "options": [
+   "1947",
+   "1949",
+   "1953",
+   "1956"
+  ],
+  "prompt": "When was the GDR founded?"
+ },
+ "lid-175": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "How many occupation zones were there in Germany after the Second World War?"
+ },
+ "lid-176": {
+  "options": [
+   "1=Great Britain, 2=Soviet Union, 3=France, 4=USA",
+   "1=Soviet Union, 2=Great Britain, 3=USA, 4=France",
+   "1=Great Britain, 2=Soviet Union, 3=USA, 4=France",
+   "1=Great Britain, 2=USA, 3=Soviet Union, 4=France"
+  ],
+  "prompt": "How were Germany's occupation zones divided after 1945?"
+ },
+ "lid-177": {
+  "options": [
+   "Munich",
+   "Berlin",
+   "Dresden",
+   "Frankfurt (Oder)"
+  ],
+  "prompt": "Which German city was divided into four sectors after the Second World War?"
+ },
+ "lid-178": {
+  "options": [
+   "For France, supplying West Berlin by plane was cheaper.",
+   "The American soldiers were afraid of attacks on land transport.",
+   "For Great Britain, supplying by airlift was faster.",
+   "The Soviet Union cut off all traffic by land."
+  ],
+  "prompt": "From June 1948 to May 1949 the people of West Berlin were supplied by an airlift. What caused this?"
+ },
+ "lid-179": {
+  "options": [
+   "with Adolf Hitler's death",
+   "with Germany's unconditional surrender",
+   "with the Germans' withdrawal from the occupied territories",
+   "through a revolution in Germany"
+  ],
+  "prompt": "How did the Second World War officially end in Europe?"
+ },
+ "lid-180": {
+  "options": [
+   "Ludwig Erhard.",
+   "Willy Brandt.",
+   "Konrad Adenauer.",
+   "Gerhard Schröder."
+  ],
+  "prompt": "The first Federal Chancellor of the Federal Republic of Germany was …"
+ },
+ "lid-181": {
+  "options": [
+   "He submitted to the former Allies.",
+   "He asked Poland and the Polish Jews for forgiveness.",
+   "He showed his humility before the Warsaw Pact.",
+   "He said a prayer at the Tomb of the Unknown Soldier."
+  ],
+  "prompt": "What did Willy Brandt want to express by kneeling in 1970 at the former Jewish ghetto in Warsaw?"
+ },
+ "lid-182": {
+  "options": [
+   "basilica",
+   "mosque",
+   "synagogue",
+   "church"
+  ],
+  "prompt": "What is the Jewish house of prayer called?"
+ },
+ "lid-183": {
+  "options": [
+   "the 1940s",
+   "the 1950s",
+   "the 1970s",
+   "the 1980s"
+  ],
+  "prompt": "When was the \"economic miracle\" in the Federal Republic of Germany?"
+ },
+ "lid-184": {
+  "options": [
+   "a United Nations resolution",
+   "a decision of the Zionist Congress",
+   "a proposal by the federal government",
+   "a proposal by the USSR"
+  ],
+  "prompt": "On what legal basis was the State of Israel founded?"
+ },
+ "lid-185": {
+  "options": [
+   "of the Warsaw Pact from the West",
+   "of northern Germany from southern Germany",
+   "of Nazi Germany from the Allies",
+   "of Europe from the USA"
+  ],
+  "prompt": "What did the term \"Iron Curtain\" stand for? The sealing off …"
+ },
+ "lid-186": {
+  "options": [
+   "1 May",
+   "17 June",
+   "20 July",
+   "9 November"
+  ],
+  "prompt": "In 1953 there was an uprising in the GDR, long remembered by a public holiday in the Federal Republic. When was it?"
+ },
+ "lid-187": {
+  "options": [
+   "Prussia",
+   "Federal Republic of Germany",
+   "\"Third Reich\"",
+   "GDR"
+  ],
+  "prompt": "Which German state had a black-red-gold flag with a hammer, a pair of compasses and a wreath of grain?"
+ },
+ "lid-188": {
+  "options": [
+   "1953",
+   "1956",
+   "1959",
+   "1961"
+  ],
+  "prompt": "In which year was the Wall in Berlin built?"
+ },
+ "lid-189": {
+  "options": [
+   "1919",
+   "1933",
+   "1961",
+   "1990"
+  ],
+  "prompt": "When did the GDR build the Wall in Berlin?"
+ },
+ "lid-190": {
+  "options": [
+   "Third German Radio",
+   "The German Republic",
+   "Third German Republic",
+   "German Democratic Republic"
+  ],
+  "prompt": "What does the abbreviation DDR (GDR) stand for?"
+ },
+ "lid-191": {
+  "options": [
+   "1987",
+   "1989",
+   "1992",
+   "1995"
+  ],
+  "prompt": "When was the Wall in Berlin opened to everyone?"
+ },
+ "lid-192": {
+  "options": [
+   "Brandenburg",
+   "Bavaria",
+   "Saarland",
+   "Hesse"
+  ],
+  "prompt": "Which of today's federal states used to be part of the GDR?"
+ },
+ "lid-193": {
+  "options": [
+   "without a mayor.",
+   "a state of its own.",
+   "divided by a wall.",
+   "reachable only by plane."
+  ],
+  "prompt": "From 1961 to 1989 Berlin was …"
+ },
+ "lid-194": {
+  "options": [
+   "Unity.",
+   "Nation.",
+   "Federal States.",
+   "Cities."
+  ],
+  "prompt": "On 3 October Germany celebrates the Day of German …"
+ },
+ "lid-195": {
+  "options": [
+   "Hesse",
+   "Saxony-Anhalt",
+   "North Rhine-Westphalia",
+   "Saarland"
+  ],
+  "prompt": "Which of today's federal states used to be part of the GDR?"
+ },
+ "lid-196": {
+  "options": [
+   "from a dictatorship to a democracy.",
+   "from a liberal market economy to socialism.",
+   "from a monarchy to social democracy.",
+   "from a religious state to a communist state."
+  ],
+  "prompt": "Why is the time in autumn 1989 in the GDR called \"the Wende\" (the turn)? At that time the GDR changed politically …"
+ },
+ "lid-197": {
+  "options": [
+   "Thuringia",
+   "Hesse",
+   "Bavaria",
+   "Bremen"
+  ],
+  "prompt": "Which of today's federal states used to be part of the GDR?"
+ },
+ "lid-198": {
+  "options": [
+   "Bavaria",
+   "Lower Saxony",
+   "Saxony",
+   "Baden-Württemberg"
+  ],
+  "prompt": "Which of today's federal states used to be part of the GDR?"
+ },
+ "lid-199": {
+  "options": [
+   "the parliament.",
+   "the Ministry for State Security.",
+   "a governing party.",
+   "the Ministry of Education."
+  ],
+  "prompt": "In the GDR, the abbreviation \"Stasi\" meant …"
+ },
+ "lid-200": {
+  "options": [
+   "Hesse",
+   "Schleswig-Holstein",
+   "Mecklenburg-Western Pomerania",
+   "Saarland"
+  ],
+  "prompt": "Which of today's federal states used to be part of the GDR?"
+ },
+ "lid-201": {
+  "options": [
+   "Lower Saxony, North Rhine-Westphalia, Hesse, Schleswig-Holstein, Brandenburg",
+   "Mecklenburg-Western Pomerania, Brandenburg, Saxony, Saxony-Anhalt, Thuringia",
+   "Bavaria, Baden-Württemberg, Rhineland-Palatinate, Thuringia, Saxony",
+   "Saxony, Thuringia, Hesse, Lower Saxony, Brandenburg"
+  ],
+  "prompt": "Which of these lists contains only federal states that were part of the former GDR?"
+ },
+ "lid-202": {
+  "options": [
+   "the Western powers",
+   "the Warsaw Pact",
+   "NATO",
+   "the non-aligned states"
+  ],
+  "prompt": "Which side did the GDR belong to in the \"Cold War\"?"
+ },
+ "lid-203": {
+  "options": [
+   "market economy",
+   "planned economy",
+   "supply and demand",
+   "capitalism"
+  ],
+  "prompt": "What was the GDR's economic system called?"
+ },
+ "lid-204": {
+  "options": [
+   "The Federal Republic occupied the GDR.",
+   "Today's five eastern federal states joined the Federal Republic of Germany.",
+   "The western federal states joined the GDR.",
+   "The GDR occupied the Federal Republic of Germany."
+  ],
+  "prompt": "How did the Federal Republic of Germany and the GDR become one state?"
+ },
+ "lid-205": {
+  "options": [
+   "the European Union.",
+   "the Warsaw Pact.",
+   "OPEC.",
+   "the European Defence Community."
+  ],
+  "prompt": "When the GDR joined the Federal Republic, the new federal states also became part of …"
+ },
+ "lid-206": {
+  "options": [
+   "famous German politicians",
+   "the victims of National Socialism",
+   "people killed in traffic",
+   "well-known Jewish musicians"
+  ],
+  "prompt": "What do the so-called \"Stolpersteine\" (stumbling stones) in Germany commemorate?"
+ },
+ "lid-207": {
+  "options": [
+   "NATO",
+   "the Confederation of the Rhine",
+   "the Warsaw Pact",
+   "the European alliance"
+  ],
+  "prompt": "Which military alliance was the GDR a member of?"
+ },
+ "lid-208": {
+  "options": [
+   "the secret service of the \"Third Reich\"",
+   "a famous German memorial",
+   "the secret service of the GDR",
+   "a German sports club during the Second World War"
+  ],
+  "prompt": "What was the \"Stasi\"?"
+ },
+ "lid-209": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which was the coat of arms of the German Democratic Republic?"
+ },
+ "lid-210": {
+  "options": [
+   "the formal accession to the Warsaw Pact",
+   "nationwide strikes and a popular uprising",
+   "the 1st SED party congress",
+   "Fidel Castro's first visit"
+  ],
+  "prompt": "What happened in the GDR on 17 June 1953?"
+ },
+ "lid-211": {
+  "options": [
+   "Helmut Kohl",
+   "Willy Brandt",
+   "Mikhail Gorbachev",
+   "Ludwig Erhard"
+  ],
+  "prompt": "Which politician is associated with the \"Eastern Treaties\"?"
+ },
+ "lid-212": {
+  "options": [
+   "Federal State of Germany",
+   "Federal States of Germany",
+   "Federal Republic of Germany",
+   "Federal District of Germany"
+  ],
+  "prompt": "What is Germany's full name?"
+ },
+ "lid-213": {
+  "options": [
+   "70 million",
+   "78 million",
+   "84 million",
+   "90 million"
+  ],
+  "prompt": "How many inhabitants does Germany have?"
+ },
+ "lid-214": {
+  "options": [
+   "black-red-gold",
+   "red-white-black",
+   "black-red-green",
+   "black-yellow-red"
+  ],
+  "prompt": "What colours is the German flag?"
+ },
+ "lid-215": {
+  "options": [
+   "Gerhard Schröder",
+   "Helmut Kohl",
+   "Konrad Adenauer",
+   "Helmut Schmidt"
+  ],
+  "prompt": "Who is called the \"Chancellor of German Unity\"?"
+ },
+ "lid-216": {
+  "options": [
+   "the Federal Eagle.",
+   "the flag of the city of Berlin.",
+   "the Imperial Eagle.",
+   "the Imperial Crown."
+  ],
+  "prompt": "Which symbol can be seen in the plenary chamber of the Bundestag?"
+ },
+ "lid-217": {
+  "options": [
+   "1919 to 1927",
+   "1933 to 1945",
+   "1945 to 1961",
+   "1949 to 1990"
+  ],
+  "prompt": "When did the German Democratic Republic (GDR) exist?"
+ },
+ "lid-218": {
+  "options": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "prompt": "How many federal states joined the Federal Republic of Germany at reunification in 1990?"
+ },
+ "lid-219": {
+  "options": [
+   "1933",
+   "1949",
+   "1971",
+   "1990"
+  ],
+  "prompt": "The Federal Republic of Germany has had its present borders since …"
+ },
+ "lid-220": {
+  "options": [
+   "the end of the Second World War",
+   "the adoption of the Basic Law",
+   "the reunification of Germany",
+   "the victims of National Socialism (the day the Auschwitz extermination camp was liberated)"
+  ],
+  "prompt": "27 January is an official day of remembrance in Germany. What does it commemorate?"
+ },
+ "lid-221": {
+  "options": [
+   "Germans can travel to many European countries without passport checks.",
+   "Anyone can enter Germany without checks.",
+   "Germans can travel to any country without passport checks.",
+   "Germans can pay with the euro in every country."
+  ],
+  "prompt": "Germany is a member of the Schengen Agreement. What does that mean?"
+ },
+ "lid-222": {
+  "options": [
+   "Hungary",
+   "Portugal",
+   "Spain",
+   "Switzerland"
+  ],
+  "prompt": "Which country is a neighbour of Germany?"
+ },
+ "lid-223": {
+  "options": [
+   "Romania",
+   "Bulgaria",
+   "Poland",
+   "Greece"
+  ],
+  "prompt": "Which country is a neighbour of Germany?"
+ },
+ "lid-224": {
+  "options": [
+   "European Enterprises",
+   "European Union",
+   "Unified Union",
+   "Euro Union"
+  ],
+  "prompt": "What does the abbreviation EU stand for?"
+ },
+ "lid-225": {
+  "options": [
+   "Czech Republic",
+   "Norway",
+   "Spain",
+   "Austria"
+  ],
+  "prompt": "In which other country is there a large German-speaking population?"
+ },
+ "lid-226": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which is the flag of the European Union?"
+ },
+ "lid-227": {
+  "options": [
+   "Finland",
+   "Denmark",
+   "Norway",
+   "Sweden"
+  ],
+  "prompt": "Which country is a neighbour of Germany?"
+ },
+ "lid-228": {
+  "options": [
+   "NATO's eastward enlargement",
+   "the EU's eastward enlargement",
+   "German reunification",
+   "European Community"
+  ],
+  "prompt": "What is the GDR's accession to the Federal Republic in 1990 generally called?"
+ },
+ "lid-229": {
+  "options": [
+   "Spain",
+   "Bulgaria",
+   "Norway",
+   "Luxembourg"
+  ],
+  "prompt": "Which country is a neighbour of Germany?"
+ },
+ "lid-230": {
+  "options": [
+   "5 years.",
+   "6 years.",
+   "7 years.",
+   "8 years."
+  ],
+  "prompt": "The European Parliament is elected regularly, namely every …"
+ },
+ "lid-231": {
+  "options": [
+   "It refers to American immigrants in Europe.",
+   "It means stopping immigration into Europe.",
+   "It refers to European emigrants in the USA.",
+   "It means European states joining together in the EU."
+  ],
+  "prompt": "What does the term \"European integration\" mean?"
+ },
+ "lid-232": {
+  "options": [
+   "the European Commission",
+   "the countries allowed to join the EU",
+   "the members of the European Parliament",
+   "the European constitution"
+  ],
+  "prompt": "Who is elected in the European election?"
+ },
+ "lid-233": {
+  "options": [
+   "Czech Republic",
+   "Bulgaria",
+   "Greece",
+   "Portugal"
+  ],
+  "prompt": "Which country is a neighbour of Germany?"
+ },
+ "lid-234": {
+  "options": [
+   "London",
+   "Paris",
+   "Berlin",
+   "Strasbourg"
+  ],
+  "prompt": "Where is a seat of the European Parliament?"
+ },
+ "lid-235": {
+  "options": [
+   "friendship between England and Germany",
+   "freedom to travel to all EU countries",
+   "peace and security in the EU countries",
+   "the same public holidays in all EU countries"
+  ],
+  "prompt": "French President François Mitterrand and German Chancellor Helmut Kohl remember the dead of both world wars together at Verdun. Which aim of the European Union does this meeting show?"
+ },
+ "lid-236": {
+  "options": [
+   "21",
+   "23",
+   "25",
+   "27"
+  ],
+  "prompt": "How many member states does the EU have today?"
+ },
+ "lid-237": {
+  "options": [
+   "Germany joining NATO",
+   "founding the European Economic Community (EEC)",
+   "Germany's obligation to pay reparations",
+   "fixing the Oder-Neisse line as the eastern border"
+  ],
+  "prompt": "In 2007 the 50th anniversary of the \"Treaties of Rome\" was celebrated. What did the treaties contain?"
+ },
+ "lid-238": {
+  "options": [
+   "Paris, London and The Hague",
+   "Strasbourg, Luxembourg and Brussels",
+   "Rome, Bern and Vienna",
+   "Bonn, Zurich and Milan"
+  ],
+  "prompt": "Where does the European Parliament work?"
+ },
+ "lid-239": {
+  "options": [
+   "the \"Treaties of Hamburg\"",
+   "the \"Treaties of Rome\"",
+   "the \"Treaties of Paris\"",
+   "the \"Treaties of London\""
+  ],
+  "prompt": "Through which treaties did the Federal Republic join other states to form the European Economic Community?"
+ },
+ "lid-240": {
+  "options": [
+   "1995",
+   "1998",
+   "2002",
+   "2005"
+  ],
+  "prompt": "Since when have people in Germany paid cash in euros?"
+ },
+ "lid-241": {
+  "options": [
+   "She must write to her health insurance fund.",
+   "She must apply to the parental allowance office.",
+   "Nothing, because she gets parental allowance automatically.",
+   "She must ask the job centre for permission."
+  ],
+  "prompt": "Ms Seger is having a baby. What must she do to receive parental allowance?"
+ },
+ "lid-242": {
+  "options": [
+   "the state",
+   "the federal states",
+   "the parents or guardians",
+   "the schools"
+  ],
+  "prompt": "Who decides whether a child in Germany goes to kindergarten?"
+ },
+ "lid-243": {
+  "options": [
+   "They must register the demonstration.",
+   "Nothing. In Germany you may demonstrate anywhere at any time.",
+   "Nothing at all, because demonstrations are always banned in Germany.",
+   "They must found a new association, because only associations may demonstrate."
+  ],
+  "prompt": "Maik and Sybille want to hold a street demonstration with friends in the German town where they live. What must they do first?"
+ },
+ "lid-244": {
+  "options": [
+   "the Abitur",
+   "a diploma",
+   "power of attorney (Prokura)",
+   "a journeyman's examination"
+  ],
+  "prompt": "Which school-leaving qualification do you normally need to start studying at a university in Germany?"
+ },
+ "lid-245": {
+  "options": [
+   "Hans (20) and Marie (19)",
+   "Tom (20) and Klaus (45)",
+   "Sofie (35) and Lisa (40)",
+   "Anne (13) and Tim (25)"
+  ],
+  "prompt": "Who may not live together as a couple in Germany?"
+ },
+ "lid-246": {
+  "options": [
+   "16",
+   "18",
+   "19",
+   "21"
+  ],
+  "prompt": "At what age do you come of age in Germany?"
+ },
+ "lid-247": {
+  "options": [
+   "parental leave",
+   "maternity protection",
+   "birth preparation",
+   "postnatal period"
+  ],
+  "prompt": "A woman is pregnant. Shortly before and after the birth she is specially protected by law. What is this protection called?"
+ },
+ "lid-248": {
+  "options": [
+   "of the state.",
+   "of the parents.",
+   "of the grandparents.",
+   "of the schools."
+  ],
+  "prompt": "In Germany, bringing up children is mainly the task …"
+ },
+ "lid-249": {
+  "options": [
+   "the state",
+   "the parents",
+   "the relatives",
+   "the schools"
+  ],
+  "prompt": "Who is mainly responsible for bringing up children in Germany?"
+ },
+ "lid-250": {
+  "options": [
+   "are Catholic.",
+   "are well trained.",
+   "are a woman.",
+   "are a member of a party."
+  ],
+  "prompt": "In Germany you have the best chance of a well-paid job if you …"
+ },
+ "lid-251": {
+  "options": [
+   "it is nobody else's business.",
+   "it is only the family's business.",
+   "you cannot be punished for it.",
+   "you can be punished for it."
+  ],
+  "prompt": "If you hit a child in Germany, …"
+ },
+ "lid-252": {
+  "options": [
+   "you may be married to only one partner at a time.",
+   "you can have several spouses at once.",
+   "you may not marry again once you have been married.",
+   "a woman may not remarry when her husband has died."
+  ],
+  "prompt": "In Germany …"
+ },
+ "lid-253": {
+  "options": [
+   "at the residents' registration office",
+   "at the registry office",
+   "at the public order office",
+   "at the trade office"
+  ],
+  "prompt": "Where must you register when you move house in Germany?"
+ },
+ "lid-254": {
+  "options": [
+   "The divorce proceedings take a year.",
+   "The spouses are married for a year, then divorce is possible.",
+   "Visiting rights for the children last a year.",
+   "The spouses live their own lives apart for at least a year. After that, divorce is possible."
+  ],
+  "prompt": "Married couples in Germany may divorce. Usually they must first observe the \"year of separation\". What does that mean?"
+ },
+ "lid-255": {
+  "options": [
+   "public order office.",
+   "school authority.",
+   "youth welfare office.",
+   "health office."
+  ],
+  "prompt": "Parents in Germany who have problems bringing up their children can get help from the …"
+ },
+ "lid-256": {
+  "options": [
+   "permission from the police",
+   "approval from a party",
+   "approval from the residents' registration office",
+   "a restaurant licence from the responsible authority"
+  ],
+  "prompt": "A married couple wants to open a restaurant in Germany. What do they definitely need?"
+ },
+ "lid-257": {
+  "options": [
+   "a university.",
+   "an evening grammar school.",
+   "a Hauptschule (secondary general school).",
+   "a private university."
+  ],
+  "prompt": "An adult woman in Germany wants to take the Abitur later in life. She can do this at …"
+ },
+ "lid-258": {
+  "options": [
+   "It decides which school the child attends.",
+   "It can take a child who is beaten or starved out of the family.",
+   "It pays child benefit to the parents.",
+   "It checks whether the child goes to kindergarten."
+  ],
+  "prompt": "What may the youth welfare office do in Germany?"
+ },
+ "lid-259": {
+  "options": [
+   "calculating pensions.",
+   "finding an apprenticeship.",
+   "tax returns.",
+   "health insurance."
+  ],
+  "prompt": "The career information centre (BIZ) at the Federal Employment Agency helps with …"
+ },
+ "lid-260": {
+  "options": [
+   "a right to unlimited free time.",
+   "free choice of all subjects.",
+   "a right to school fees.",
+   "a duty to attend."
+  ],
+  "prompt": "In Germany, a child at school has …"
+ },
+ "lid-261": {
+  "options": [
+   "a university",
+   "an evening grammar school",
+   "a Hauptschule (secondary general school)",
+   "a private university"
+  ],
+  "prompt": "A 30-year-old man wants to take the Abitur in Germany. Where can he do this? At …"
+ },
+ "lid-262": {
+  "options": [
+   "Nobody may be disadvantaged, for example because of a disability.",
+   "You may disadvantage others if you have good enough personal reasons.",
+   "Nobody may sue if they have been disadvantaged.",
+   "Everyone is required by law to donate money to disadvantaged groups every year."
+  ],
+  "prompt": "What does the principle of equal treatment mean in Germany?"
+ },
+ "lid-263": {
+  "options": [
+   "are punished.",
+   "are treated like adults.",
+   "share the punishment with their parents.",
+   "are not punished."
+  ],
+  "prompt": "In Germany, young people are criminally responsible from the age of 14. That means young people aged 14 and over who break criminal law …"
+ },
+ "lid-264": {
+  "options": [
+   "on Rose Monday (carnival)",
+   "on May Day",
+   "at the Oktoberfest",
+   "at Pentecost"
+  ],
+  "prompt": "At which festival do people in Germany wear colourful costumes and masks?"
+ },
+ "lid-265": {
+  "options": [
+   "the residents' registration office",
+   "the public order office",
+   "the employment agency",
+   "the registry office"
+  ],
+  "prompt": "Where must you go first in Germany if you want to get married?"
+ },
+ "lid-266": {
+  "options": [
+   "when the sun sets",
+   "when the neighbours go to bed",
+   "at 0:00, midnight",
+   "at 10 pm"
+  ],
+  "prompt": "When does the legal night-time quiet period begin in Germany?"
+ },
+ "lid-267": {
+  "options": [
+   "They must respect the decision of their adult daughter.",
+   "They have the right to bring their daughter back to the family home.",
+   "They can go to the police and report their daughter.",
+   "They look for another man for their daughter."
+  ],
+  "prompt": "A 22-year-old woman in Germany lives with her boyfriend. Her parents don't like it because they don't like him. What can the parents do?"
+ },
+ "lid-268": {
+  "options": [
+   "She must live in Germany for at least ten years before she can get a licence.",
+   "If she doesn't speak German, she may not have a licence.",
+   "She must get her licence in a country where her language is spoken.",
+   "She may be able to take the theory test in her own language. There are more than ten languages to choose from."
+  ],
+  "prompt": "A young woman wants to get her driving licence. She is afraid of the test because German is not her first language. What is correct?"
+ },
+ "lid-269": {
+  "options": [
+   "monthly pocket money.",
+   "a place in a sports club.",
+   "a kindergarten place.",
+   "a holiday pass."
+  ],
+  "prompt": "In Germany, children from age three until they start school are entitled to …"
+ },
+ "lid-270": {
+  "options": [
+   "for religious education.",
+   "only for young people.",
+   "for further education.",
+   "only for pensioners."
+  ],
+  "prompt": "The Volkshochschule (adult education centre) in Germany is an institution …"
+ },
+ "lid-271": {
+  "options": [
+   "hiding coloured eggs",
+   "decorating a fir tree",
+   "dressing up in masks and costumes",
+   "putting pumpkins outside the door"
+  ],
+  "prompt": "What is a Christmas custom in Germany?"
+ },
+ "lid-272": {
+  "options": [
+   "A man and a woman are divorced and live with new partners.",
+   "Two women live together.",
+   "A single father lives with his two children.",
+   "A man is married to two women at the same time."
+  ],
+  "prompt": "Which way of living together is not allowed in Germany?"
+ },
+ "lid-273": {
+  "options": [
+   "to the doctor.",
+   "to the health office.",
+   "to the residents' registration office.",
+   "to the youth welfare office."
+  ],
+  "prompt": "If you have problems bringing up your children in Germany, you go …"
+ },
+ "lid-274": {
+  "options": [
+   "the right to remain silent",
+   "the privacy of correspondence",
+   "the duty of confidentiality",
+   "freedom of expression"
+  ],
+  "prompt": "In Germany you deliberately opened a letter addressed to someone else. What did you disregard?"
+ },
+ "lid-275": {
+  "options": [
+   "your parents' consent",
+   "a doctor's certificate",
+   "your children's consent",
+   "the help of a lawyer"
+  ],
+  "prompt": "What do you need in Germany to get divorced?"
+ },
+ "lid-276": {
+  "options": [
+   "I can do nothing.",
+   "I have to put up with it.",
+   "I threaten the person.",
+   "I can complain to the head of the authority."
+  ],
+  "prompt": "What should you do if the person dealing with you at a German authority treats you badly?"
+ },
+ "lid-277": {
+  "options": [
+   "doesn't speak English.",
+   "asks for too high a salary.",
+   "has no experience in this job.",
+   "is a mother."
+  ],
+  "prompt": "A woman with a two-year-old child applies for a job in Germany. What is an example of discrimination? She doesn't get the job only because she …"
+ },
+ "lid-278": {
+  "options": [
+   "uses a wheelchair.",
+   "has no experience.",
+   "asks for too high a salary.",
+   "doesn't speak English."
+  ],
+  "prompt": "A man in a wheelchair has applied for a job as an accountant. What is an example of discrimination? He doesn't get the job only because he …"
+ },
+ "lid-279": {
+  "options": [
+   "rules for using public transport.",
+   "all the tenants in the building.",
+   "rules that all residents must follow.",
+   "the address of the nearest public order office."
+  ],
+  "prompt": "Most rented buildings in Germany have \"house rules\". What do such house rules contain? They set out …"
+ },
+ "lid-280": {
+  "options": [
+   "do nothing.",
+   "throw the assessment away.",
+   "lodge an objection.",
+   "wait until another assessment comes."
+  ],
+  "prompt": "If you want to challenge a wrong tax assessment in Germany, you must …"
+ },
+ "lid-281": {
+  "options": [
+   "freedom of expression.",
+   "equal treatment.",
+   "freedom of assembly.",
+   "freedom of movement."
+  ],
+  "prompt": "Two friends want to go to a public swimming pool in Germany. Both have dark skin and are not let in because of it. Which right is violated? The right to …"
+ },
+ "lid-282": {
+  "options": [
+   "club coach",
+   "election helper",
+   "library supervisor",
+   "teacher"
+  ],
+  "prompt": "Which voluntary office must German citizens take on when asked to?"
+ },
+ "lid-283": {
+  "options": [
+   "I leave the bill lying there.",
+   "I lodge an objection with the authority.",
+   "I send the bill back to the authority.",
+   "I take the bill to the tax office."
+  ],
+  "prompt": "What do you do if you get a wrong bill from a German authority?"
+ },
+ "lid-284": {
+  "options": [
+   "It doesn't matter what you learn.",
+   "Adults must keep learning even after their training.",
+   "Children learn everything important for work at school. After school you don't need to keep learning.",
+   "Everyone must stop working earlier because everything changes."
+  ],
+  "prompt": "What you need to know for work will change very quickly in future. What can you do?"
+ },
+ "lid-285": {
+  "options": [
+   "income tax",
+   "unemployment insurance contributions",
+   "pension and health insurance contributions",
+   "value added tax"
+  ],
+  "prompt": "Ms Frost is a permanent employee in an office. What does she not have to pay out of her salary?"
+ },
+ "lid-286": {
+  "options": [
+   "the works council",
+   "the company auditor",
+   "the company group",
+   "the company management"
+  ],
+  "prompt": "Which body in a company helps employees with problems with their employer?"
+ },
+ "lid-287": {
+  "options": [
+   "the salary payments",
+   "the working hours",
+   "the period of notice",
+   "compulsory insurance"
+  ],
+  "prompt": "You want to end your employment with a company in Germany. What must you keep to?"
+ },
+ "lid-288": {
+  "options": [
+   "membership of the European Union (EU)",
+   "the National Socialist crimes against Jews",
+   "the Basic Law of the Federal Republic of Germany",
+   "the Christian tradition"
+  ],
+  "prompt": "What is the basis of Germany's special responsibility towards Israel?"
+ },
+ "lid-289": {
+  "options": [
+   "his German is not good enough.",
+   "he asks for too high a salary.",
+   "he has dark skin.",
+   "he has no experience in the job."
+  ],
+  "prompt": "A man with dark skin applies for a job as a waiter in a restaurant in Germany. What is an example of discrimination? He doesn't get the job only because …"
+ },
+ "lid-290": {
+  "options": [
+   "report it to the police",
+   "make a complaint about the television to the shop",
+   "swap the device without asking",
+   "extend the guarantee"
+  ],
+  "prompt": "You bought a television in Germany. At home you unpack it, but it doesn't work. The television is broken. What can you do?"
+ },
+ "lid-291": {
+  "options": [
+   "there is a church tax linked to income tax and wage tax.",
+   "it is important for statistics in Germany.",
+   "you have to pay more tax if you don't belong to a church.",
+   "the church is responsible for the tax return."
+  ],
+  "prompt": "Why must you state on your tax return in Germany whether you belong to a church? Because …"
+ },
+ "lid-292": {
+  "options": [
+   "No mosques may be built.",
+   "Everyone believes in God.",
+   "Everyone can believe what they want.",
+   "The state decides which god people believe in."
+  ],
+  "prompt": "People in Germany live by the principle of religious tolerance. What does that mean?"
+ },
+ "lid-293": {
+  "options": [
+   "putting pumpkins outside the door",
+   "decorating a fir tree",
+   "painting eggs",
+   "shooting rockets into the air"
+  ],
+  "prompt": "What is an Easter custom in Germany?"
+ },
+ "lid-294": {
+  "options": [
+   "Christian holiday.",
+   "German day of remembrance.",
+   "international day of mourning.",
+   "Bavarian custom."
+  ],
+  "prompt": "Pentecost is a …"
+ },
+ "lid-295": {
+  "options": [
+   "Hinduism",
+   "Christianity",
+   "Buddhism",
+   "Islam"
+  ],
+  "prompt": "Which religion has shaped European and German culture?"
+ },
+ "lid-296": {
+  "options": [
+   "the Day of Repentance and Prayer.",
+   "the harvest festival.",
+   "Advent.",
+   "All Saints' Day."
+  ],
+  "prompt": "In Germany, the last four weeks before Christmas are called …"
+ },
+ "lid-297": {
+  "options": [
+   "Italy",
+   "Poland",
+   "Morocco",
+   "Turkey"
+  ],
+  "prompt": "From which country have most migrants come to Germany?"
+ },
+ "lid-298": {
+  "options": [
+   "Vietnam, Poland, Mozambique.",
+   "France, Romania, Somalia.",
+   "Chile, Hungary, Zimbabwe.",
+   "North Korea, Mexico, Egypt."
+  ],
+  "prompt": "The migrants in the GDR came mainly from …"
+ },
+ "lid-299": {
+  "options": [
+   "illegal workers.",
+   "guest workers (Gastarbeiter).",
+   "temporary workers.",
+   "shift workers."
+  ],
+  "prompt": "Foreign workers recruited by the Federal Republic in the 1950s and 1960s were called …"
+ },
+ "lid-300": {
+  "options": [
+   "Italy",
+   "Spain",
+   "Portugal",
+   "Turkey"
+  ],
+  "prompt": "From which country did the first guest workers come to Germany?"
+ },
+ "lid-bb-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the state of Brandenburg?"
+ },
+ "lid-bb-02": {
+  "options": [
+   "Prignitz",
+   "Rhein-Sieg district",
+   "Vogtland district",
+   "Amberg-Sulzbach"
+  ],
+  "prompt": "Which is a district (Landkreis) in Brandenburg?"
+ },
+ "lid-bb-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament (Landtag) of Brandenburg elected?"
+ },
+ "lid-bb-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in local elections in Brandenburg?"
+ },
+ "lid-bb-05": {
+  "options": [
+   "blue-white-red",
+   "red-white",
+   "green-white-red",
+   "black-yellow"
+  ],
+  "prompt": "What colours is the state flag of Brandenburg?"
+ },
+ "lid-bb-06": {
+  "options": [
+   "at the churches",
+   "at the municipal public order office",
+   "at the State Agency for Civic Education",
+   "at the consumer advice centre"
+  ],
+  "prompt": "Where can you find information about political topics in Brandenburg?"
+ },
+ "lid-bb-07": {
+  "options": [
+   "Potsdam.",
+   "Cottbus.",
+   "Brandenburg.",
+   "Frankfurt (Oder)."
+  ],
+  "prompt": "The capital of Brandenburg is …"
+ },
+ "lid-bb-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is Brandenburg?"
+ },
+ "lid-bb-09": {
+  "options": [
+   "First Minister",
+   "Prime Minister",
+   "Mayor",
+   "Minister-President"
+  ],
+  "prompt": "What is the head of government in Brandenburg called?"
+ },
+ "lid-bb-10": {
+  "options": [
+   "justice minister",
+   "foreign minister",
+   "finance minister",
+   "interior minister"
+  ],
+  "prompt": "Which minister does Brandenburg not have?"
+ },
+ "lid-be-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the state of Berlin?"
+ },
+ "lid-be-02": {
+  "options": [
+   "Altona",
+   "Prignitz",
+   "Pankow",
+   "Mecklenburg Lake District"
+  ],
+  "prompt": "Which is a borough of Berlin?"
+ },
+ "lid-be-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament of Berlin elected?"
+ },
+ "lid-be-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in local elections (for the borough assemblies) in Berlin?"
+ },
+ "lid-be-05": {
+  "options": [
+   "blue-white-red",
+   "white-red",
+   "green-white-red",
+   "black-gold"
+  ],
+  "prompt": "What colours is the state flag of Berlin?"
+ },
+ "lid-be-06": {
+  "options": [
+   "at the municipal public order office",
+   "at the churches",
+   "at the consumer advice centre",
+   "at the State Agency for Civic Education"
+  ],
+  "prompt": "Where can you find information about political topics in Berlin?"
+ },
+ "lid-be-07": {
+  "options": [
+   "Berlin",
+   "Saarland",
+   "Brandenburg",
+   "Hesse"
+  ],
+  "prompt": "Which federal state is a city-state?"
+ },
+ "lid-be-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is Berlin?"
+ },
+ "lid-be-09": {
+  "options": [
+   "Minister-President",
+   "Lord Mayor",
+   "President of the Senate",
+   "Governing Mayor"
+  ],
+  "prompt": "What is the head of government of the city-state of Berlin called?"
+ },
+ "lid-be-10": {
+  "options": [
+   "senator for finance",
+   "senator for the interior",
+   "senator for foreign relations",
+   "senator for justice"
+  ],
+  "prompt": "Which senator does Berlin not have?"
+ },
+ "lid-bw-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the state of Baden-Württemberg?"
+ },
+ "lid-bw-02": {
+  "options": [
+   "Mecklenburg Lake District",
+   "Neckar-Odenwald district",
+   "Nordfriesland",
+   "Altötting"
+  ],
+  "prompt": "Which is a district (Landkreis) in Baden-Württemberg?"
+ },
+ "lid-bw-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament (Landtag) of Baden-Württemberg elected?"
+ },
+ "lid-bw-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in local elections in Baden-Württemberg?"
+ },
+ "lid-bw-05": {
+  "options": [
+   "blue-white-red",
+   "black-gold",
+   "white-blue",
+   "green-white-red"
+  ],
+  "prompt": "What colours is the state flag of Baden-Württemberg?"
+ },
+ "lid-bw-06": {
+  "options": [
+   "at the municipal public order office",
+   "at the consumer advice centre",
+   "at the State Agency for Civic Education",
+   "at the churches"
+  ],
+  "prompt": "Where can you find information about political topics in Baden-Württemberg?"
+ },
+ "lid-bw-07": {
+  "options": [
+   "Heidelberg.",
+   "Stuttgart.",
+   "Karlsruhe.",
+   "Mannheim."
+  ],
+  "prompt": "The capital of Baden-Württemberg is …"
+ },
+ "lid-bw-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is Baden-Württemberg?"
+ },
+ "lid-bw-09": {
+  "options": [
+   "First Minister",
+   "Prime Minister",
+   "Mayor",
+   "Minister-President"
+  ],
+  "prompt": "What is the head of government in Baden-Württemberg called?"
+ },
+ "lid-bw-10": {
+  "options": [
+   "finance minister",
+   "justice minister",
+   "interior minister",
+   "foreign minister"
+  ],
+  "prompt": "Which minister does Baden-Württemberg not have?"
+ },
+ "lid-by-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the Free State of Bavaria?"
+ },
+ "lid-by-02": {
+  "options": [
+   "Prignitz",
+   "Rhein-Sieg district",
+   "Nordfriesland",
+   "Altötting"
+  ],
+  "prompt": "Which is a district (Landkreis) in Bavaria?"
+ },
+ "lid-by-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament (Landtag) of Bavaria elected?"
+ },
+ "lid-by-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in local elections in Bavaria?"
+ },
+ "lid-by-05": {
+  "options": [
+   "blue-white-red",
+   "white-blue",
+   "green-white-red",
+   "black-yellow"
+  ],
+  "prompt": "What colours is the state flag of Bavaria?"
+ },
+ "lid-by-06": {
+  "options": [
+   "at the municipal public order office",
+   "at the State Agency for Civic Education",
+   "at the consumer advice centre",
+   "at the churches"
+  ],
+  "prompt": "Where can you find information about political topics in Bavaria?"
+ },
+ "lid-by-07": {
+  "options": [
+   "Ingolstadt.",
+   "Regensburg.",
+   "Nuremberg.",
+   "Munich."
+  ],
+  "prompt": "The capital of Bavaria is …"
+ },
+ "lid-by-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is Bavaria?"
+ },
+ "lid-by-09": {
+  "options": [
+   "First Minister",
+   "Prime Minister",
+   "Mayor",
+   "Minister-President"
+  ],
+  "prompt": "What is the head of government in Bavaria called?"
+ },
+ "lid-by-10": {
+  "options": [
+   "justice minister",
+   "foreign minister",
+   "finance minister",
+   "interior minister"
+  ],
+  "prompt": "Which minister does Bavaria not have?"
+ },
+ "lid-hb-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the Free Hanseatic City of Bremen?"
+ },
+ "lid-hb-02": {
+  "options": [
+   "Altona",
+   "Hemelingen",
+   "Pankow",
+   "Babelsberg"
+  ],
+  "prompt": "Which is a district of Bremen?"
+ },
+ "lid-hb-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament of Bremen elected?"
+ },
+ "lid-hb-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in elections to the Bürgerschaft (state parliament) in Bremen?"
+ },
+ "lid-hb-05": {
+  "options": [
+   "blue-white-red",
+   "red-white",
+   "green-white-red",
+   "black-gold"
+  ],
+  "prompt": "What colours is the state flag of Bremen?"
+ },
+ "lid-hb-06": {
+  "options": [
+   "at the municipal public order office",
+   "at the State Agency for Civic Education",
+   "at the churches",
+   "at the consumer advice centre"
+  ],
+  "prompt": "Where can you find information about political topics in Bremen?"
+ },
+ "lid-hb-07": {
+  "options": [
+   "Bremen",
+   "Munich",
+   "Frankfurt",
+   "Erfurt"
+  ],
+  "prompt": "What is a German city-state?"
+ },
+ "lid-hb-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is Bremen?"
+ },
+ "lid-hb-09": {
+  "options": [
+   "Minister-President",
+   "First Mayor",
+   "President of the Senate",
+   "Governing Mayor"
+  ],
+  "prompt": "What is the head of government of the city-state of Bremen called?"
+ },
+ "lid-hb-10": {
+  "options": [
+   "senator for foreign relations",
+   "senator for finance",
+   "senator for justice",
+   "senator for the interior"
+  ],
+  "prompt": "Which senator does Bremen not have?"
+ },
+ "lid-he-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the state of Hesse?"
+ },
+ "lid-he-02": {
+  "options": [
+   "Ammerland",
+   "Altötting",
+   "Prignitz",
+   "Main-Taunus district"
+  ],
+  "prompt": "Which is a district (Landkreis) in Hesse?"
+ },
+ "lid-he-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament (Landtag) of Hesse elected?"
+ },
+ "lid-he-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in local elections in Hesse?"
+ },
+ "lid-he-05": {
+  "options": [
+   "blue-white-red",
+   "red-white",
+   "black-gold",
+   "green-white-red"
+  ],
+  "prompt": "What colours is the state flag of Hesse?"
+ },
+ "lid-he-06": {
+  "options": [
+   "at the State Agency for Civic Education",
+   "at the consumer advice centre",
+   "at the municipal public order office",
+   "at the churches"
+  ],
+  "prompt": "Where can you find information about political topics in Hesse?"
+ },
+ "lid-he-07": {
+  "options": [
+   "Kassel.",
+   "Darmstadt.",
+   "Frankfurt.",
+   "Wiesbaden."
+  ],
+  "prompt": "The capital of Hesse is …"
+ },
+ "lid-he-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is Hesse?"
+ },
+ "lid-he-09": {
+  "options": [
+   "First Minister",
+   "Prime Minister",
+   "Mayor",
+   "Minister-President"
+  ],
+  "prompt": "What is the head of government in Hesse called?"
+ },
+ "lid-he-10": {
+  "options": [
+   "justice minister",
+   "foreign minister",
+   "finance minister",
+   "interior minister"
+  ],
+  "prompt": "Which minister does Hesse not have?"
+ },
+ "lid-hh-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the Free and Hanseatic City of Hamburg?"
+ },
+ "lid-hh-02": {
+  "options": [
+   "Altona",
+   "Hemelingen",
+   "Pankow",
+   "Mecklenburg Lake District"
+  ],
+  "prompt": "Which is a borough of Hamburg?"
+ },
+ "lid-hh-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament of Hamburg elected?"
+ },
+ "lid-hh-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in local elections (for the district assemblies) in Hamburg?"
+ },
+ "lid-hh-05": {
+  "options": [
+   "blue-white-red",
+   "white-red",
+   "green-white-red",
+   "black-yellow"
+  ],
+  "prompt": "What colours is the state flag of Hamburg?"
+ },
+ "lid-hh-06": {
+  "options": [
+   "at the municipal public order office",
+   "at the consumer advice centre",
+   "at the churches",
+   "at the State Agency for Civic Education"
+  ],
+  "prompt": "Where can you find information about political topics in Hamburg?"
+ },
+ "lid-hh-07": {
+  "options": [
+   "Hamburg",
+   "Saxony",
+   "Bavaria",
+   "Thuringia"
+  ],
+  "prompt": "Which federal state is a city-state?"
+ },
+ "lid-hh-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is Hamburg?"
+ },
+ "lid-hh-09": {
+  "options": [
+   "Minister-President",
+   "First Mayor",
+   "Governing Senator",
+   "Lord Mayor"
+  ],
+  "prompt": "What is the head of government of the city-state of Hamburg called?"
+ },
+ "lid-hh-10": {
+  "options": [
+   "senator for justice",
+   "senator for foreign relations",
+   "senator for finance",
+   "senator for the interior"
+  ],
+  "prompt": "Which senator does Hamburg not have?"
+ },
+ "lid-mv-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the state of Mecklenburg-Western Pomerania?"
+ },
+ "lid-mv-02": {
+  "options": [
+   "Prignitz",
+   "Mecklenburg Lake District",
+   "Vogtland district",
+   "Rhein-Sieg district"
+  ],
+  "prompt": "Which is a district (Landkreis) in Mecklenburg-Western Pomerania?"
+ },
+ "lid-mv-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament (Landtag) of Mecklenburg-Western Pomerania elected?"
+ },
+ "lid-mv-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in local elections in Mecklenburg-Western Pomerania?"
+ },
+ "lid-mv-05": {
+  "options": [
+   "black-red-gold",
+   "blue-white-yellow-red",
+   "green-white-red",
+   "black-yellow"
+  ],
+  "prompt": "What colours is the state flag of Mecklenburg-Western Pomerania?"
+ },
+ "lid-mv-06": {
+  "options": [
+   "at the State Agency for Civic Education",
+   "at the churches",
+   "at the municipal public order office",
+   "at the consumer advice centre"
+  ],
+  "prompt": "Where can you find information about political topics in Mecklenburg-Western Pomerania?"
+ },
+ "lid-mv-07": {
+  "options": [
+   "Greifswald.",
+   "Schwerin.",
+   "Rostock.",
+   "Wismar."
+  ],
+  "prompt": "The capital of Mecklenburg-Western Pomerania is …"
+ },
+ "lid-mv-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is Mecklenburg-Western Pomerania?"
+ },
+ "lid-mv-09": {
+  "options": [
+   "First Minister",
+   "Prime Minister",
+   "Mayor",
+   "Minister-President"
+  ],
+  "prompt": "What is the head of government in Mecklenburg-Western Pomerania called?"
+ },
+ "lid-mv-10": {
+  "options": [
+   "justice minister",
+   "foreign minister",
+   "finance minister",
+   "interior minister"
+  ],
+  "prompt": "Which minister does Mecklenburg-Western Pomerania not have?"
+ },
+ "lid-ni-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the state of Lower Saxony?"
+ },
+ "lid-ni-02": {
+  "options": [
+   "Ammerland",
+   "Rhein-Sieg district",
+   "Nordfriesland",
+   "Vogtland district"
+  ],
+  "prompt": "Which is a district (Landkreis) in Lower Saxony?"
+ },
+ "lid-ni-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament (Landtag) of Lower Saxony elected?"
+ },
+ "lid-ni-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in local elections in Lower Saxony?"
+ },
+ "lid-ni-05": {
+  "options": [
+   "white-blue",
+   "black-red-gold",
+   "black-yellow",
+   "blue-white-red"
+  ],
+  "prompt": "What colours is the state flag of Lower Saxony?"
+ },
+ "lid-ni-06": {
+  "options": [
+   "at the State Agency for Civic Education",
+   "at the municipal public order office",
+   "at the consumer advice centre",
+   "at the churches"
+  ],
+  "prompt": "Where can you find information about political topics in Lower Saxony?"
+ },
+ "lid-ni-07": {
+  "options": [
+   "Hanover.",
+   "Braunschweig.",
+   "Wolfsburg.",
+   "Osnabrück."
+  ],
+  "prompt": "The capital of Lower Saxony is …"
+ },
+ "lid-ni-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is Lower Saxony?"
+ },
+ "lid-ni-09": {
+  "options": [
+   "First Minister",
+   "Prime Minister",
+   "Mayor",
+   "Minister-President"
+  ],
+  "prompt": "What is the head of government in Lower Saxony called?"
+ },
+ "lid-ni-10": {
+  "options": [
+   "justice minister",
+   "foreign minister",
+   "finance minister",
+   "interior minister"
+  ],
+  "prompt": "Which minister does Lower Saxony not have?"
+ },
+ "lid-nw-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the state of North Rhine-Westphalia?"
+ },
+ "lid-nw-02": {
+  "options": [
+   "Ammerland",
+   "Rhein-Sieg district",
+   "Nordfriesland",
+   "Vogtland district"
+  ],
+  "prompt": "Which is a district (Landkreis) in North Rhine-Westphalia?"
+ },
+ "lid-nw-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament (Landtag) of North Rhine-Westphalia elected?"
+ },
+ "lid-nw-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in local elections in North Rhine-Westphalia?"
+ },
+ "lid-nw-05": {
+  "options": [
+   "red-white",
+   "green-white-red",
+   "black-gold",
+   "blue-white-red"
+  ],
+  "prompt": "What colours is the state flag of North Rhine-Westphalia?"
+ },
+ "lid-nw-06": {
+  "options": [
+   "at the churches",
+   "at the municipal public order office",
+   "at the consumer advice centre",
+   "at the State Agency for Civic Education"
+  ],
+  "prompt": "Where can you find information about political topics in North Rhine-Westphalia?"
+ },
+ "lid-nw-07": {
+  "options": [
+   "Cologne.",
+   "Bonn.",
+   "Düsseldorf.",
+   "Dortmund."
+  ],
+  "prompt": "The capital of North Rhine-Westphalia is …"
+ },
+ "lid-nw-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is North Rhine-Westphalia?"
+ },
+ "lid-nw-09": {
+  "options": [
+   "First Minister",
+   "Prime Minister",
+   "Mayor",
+   "Minister-President"
+  ],
+  "prompt": "What is the head of government in North Rhine-Westphalia called?"
+ },
+ "lid-nw-10": {
+  "options": [
+   "justice minister",
+   "foreign minister",
+   "finance minister",
+   "interior minister"
+  ],
+  "prompt": "Which minister does North Rhine-Westphalia not have?"
+ },
+ "lid-rp-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the state of Rhineland-Palatinate?"
+ },
+ "lid-rp-02": {
+  "options": [
+   "Westerwald district",
+   "Altötting",
+   "Emsland",
+   "Prignitz"
+  ],
+  "prompt": "Which is a district (Landkreis) in Rhineland-Palatinate?"
+ },
+ "lid-rp-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament (Landtag) of Rhineland-Palatinate elected?"
+ },
+ "lid-rp-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in local elections in Rhineland-Palatinate?"
+ },
+ "lid-rp-05": {
+  "options": [
+   "white-red",
+   "black-red-gold",
+   "black-yellow",
+   "green-white-red"
+  ],
+  "prompt": "What colours is the state flag of Rhineland-Palatinate?"
+ },
+ "lid-rp-06": {
+  "options": [
+   "at the churches",
+   "at the consumer advice centre",
+   "at the municipal public order office",
+   "at the State Agency for Civic Education"
+  ],
+  "prompt": "Where can you find information about political topics in Rhineland-Palatinate?"
+ },
+ "lid-rp-07": {
+  "options": [
+   "Mainz.",
+   "Kaiserslautern.",
+   "Ludwigshafen.",
+   "Koblenz."
+  ],
+  "prompt": "The capital of Rhineland-Palatinate is …"
+ },
+ "lid-rp-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is Rhineland-Palatinate?"
+ },
+ "lid-rp-09": {
+  "options": [
+   "First Minister",
+   "Prime Minister",
+   "Mayor",
+   "Minister-President"
+  ],
+  "prompt": "What is the head of government in Rhineland-Palatinate called?"
+ },
+ "lid-rp-10": {
+  "options": [
+   "justice minister",
+   "foreign minister",
+   "finance minister",
+   "interior minister"
+  ],
+  "prompt": "Which minister does Rhineland-Palatinate not have?"
+ },
+ "lid-sh-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the state of Schleswig-Holstein?"
+ },
+ "lid-sh-02": {
+  "options": [
+   "Ammerland",
+   "Mecklenburg Lake District",
+   "Nordfriesland",
+   "Rhein-Sieg district"
+  ],
+  "prompt": "Which is a district (Landkreis) in Schleswig-Holstein?"
+ },
+ "lid-sh-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament (Landtag) of Schleswig-Holstein elected?"
+ },
+ "lid-sh-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in local elections in Schleswig-Holstein?"
+ },
+ "lid-sh-05": {
+  "options": [
+   "white-blue",
+   "blue-white-red",
+   "white-red",
+   "green-white-red"
+  ],
+  "prompt": "What colours is the state flag of Schleswig-Holstein?"
+ },
+ "lid-sh-06": {
+  "options": [
+   "at the consumer advice centre",
+   "at the municipal public order office",
+   "at the State Commissioner for Civic Education",
+   "at the churches"
+  ],
+  "prompt": "Where can you find information about political topics in Schleswig-Holstein?"
+ },
+ "lid-sh-07": {
+  "options": [
+   "Husum.",
+   "Flensburg.",
+   "Lübeck.",
+   "Kiel."
+  ],
+  "prompt": "The capital of Schleswig-Holstein is …"
+ },
+ "lid-sh-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is Schleswig-Holstein?"
+ },
+ "lid-sh-09": {
+  "options": [
+   "First Minister",
+   "Prime Minister",
+   "Mayor",
+   "Minister-President"
+  ],
+  "prompt": "What is the head of government in Schleswig-Holstein called?"
+ },
+ "lid-sh-10": {
+  "options": [
+   "justice minister",
+   "foreign minister",
+   "finance minister",
+   "interior minister"
+  ],
+  "prompt": "Which minister does Schleswig-Holstein not have?"
+ },
+ "lid-sl-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the state of Saarland?"
+ },
+ "lid-sl-02": {
+  "options": [
+   "Mecklenburg Lake District",
+   "Altötting",
+   "Neunkirchen",
+   "Rhein-Sieg district"
+  ],
+  "prompt": "Which is a district (Landkreis) in Saarland?"
+ },
+ "lid-sl-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament (Landtag) of Saarland elected?"
+ },
+ "lid-sl-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in local elections in Saarland?"
+ },
+ "lid-sl-05": {
+  "options": [
+   "white-blue",
+   "black-red-gold",
+   "black-yellow",
+   "green-white-red"
+  ],
+  "prompt": "What colours is the state flag of Saarland?"
+ },
+ "lid-sl-06": {
+  "options": [
+   "at the churches",
+   "at the State Agency for Civic Education",
+   "at the consumer advice centre",
+   "at the municipal public order office"
+  ],
+  "prompt": "Where can you find information about political topics in Saarland?"
+ },
+ "lid-sl-07": {
+  "options": [
+   "Neunkirchen.",
+   "Homburg.",
+   "Saarbrücken.",
+   "Völklingen."
+  ],
+  "prompt": "The capital of Saarland is …"
+ },
+ "lid-sl-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is Saarland?"
+ },
+ "lid-sl-09": {
+  "options": [
+   "First Minister",
+   "Prime Minister",
+   "Mayor",
+   "Minister-President"
+  ],
+  "prompt": "What is the head of government of Saarland called?"
+ },
+ "lid-sl-10": {
+  "options": [
+   "justice minister",
+   "foreign minister",
+   "finance minister",
+   "interior minister"
+  ],
+  "prompt": "Which minister does Saarland not have?"
+ },
+ "lid-sn-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the Free State of Saxony?"
+ },
+ "lid-sn-02": {
+  "options": [
+   "Vogtland district",
+   "Altötting",
+   "Uckermark",
+   "Nordfriesland"
+  ],
+  "prompt": "Which is a district (Landkreis) in Saxony?"
+ },
+ "lid-sn-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament (Landtag) of Saxony elected?"
+ },
+ "lid-sn-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in local elections in Saxony?"
+ },
+ "lid-sn-05": {
+  "options": [
+   "blue-white-red",
+   "white-green",
+   "green-white-red",
+   "black-yellow"
+  ],
+  "prompt": "What colours is the state flag of Saxony?"
+ },
+ "lid-sn-06": {
+  "options": [
+   "at the State Agency for Civic Education",
+   "at the municipal public order office",
+   "at the churches",
+   "at the consumer advice centre"
+  ],
+  "prompt": "Where can you find information about political topics in Saxony?"
+ },
+ "lid-sn-07": {
+  "options": [
+   "Leipzig.",
+   "Dresden.",
+   "Chemnitz.",
+   "Zwickau."
+  ],
+  "prompt": "The capital of Saxony is …"
+ },
+ "lid-sn-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is Saxony?"
+ },
+ "lid-sn-09": {
+  "options": [
+   "First Minister",
+   "Prime Minister",
+   "Mayor",
+   "Minister-President"
+  ],
+  "prompt": "What is the head of government in Saxony called?"
+ },
+ "lid-sn-10": {
+  "options": [
+   "justice minister",
+   "foreign minister",
+   "finance minister",
+   "interior minister"
+  ],
+  "prompt": "Which minister does Saxony not have?"
+ },
+ "lid-st-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the state of Saxony-Anhalt?"
+ },
+ "lid-st-02": {
+  "options": [
+   "Ammerland",
+   "Altötting",
+   "Uckermark",
+   "Börde"
+  ],
+  "prompt": "Which is a district (Landkreis) in Saxony-Anhalt?"
+ },
+ "lid-st-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament (Landtag) of Saxony-Anhalt elected?"
+ },
+ "lid-st-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in local elections in Saxony-Anhalt?"
+ },
+ "lid-st-05": {
+  "options": [
+   "blue-white-red",
+   "yellow-black",
+   "green-white-red",
+   "white-red"
+  ],
+  "prompt": "What colours is the state flag of Saxony-Anhalt?"
+ },
+ "lid-st-06": {
+  "options": [
+   "at the churches",
+   "at the State Agency for Civic Education",
+   "at the municipal public order office",
+   "at the consumer advice centre"
+  ],
+  "prompt": "Where can you find information about political topics in Saxony-Anhalt?"
+ },
+ "lid-st-07": {
+  "options": [
+   "Halle.",
+   "Dessau.",
+   "Magdeburg.",
+   "Wittenberg."
+  ],
+  "prompt": "The capital of Saxony-Anhalt is …"
+ },
+ "lid-st-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is Saxony-Anhalt?"
+ },
+ "lid-st-09": {
+  "options": [
+   "First Minister",
+   "Prime Minister",
+   "Mayor",
+   "Minister-President"
+  ],
+  "prompt": "What is the head of government in Saxony-Anhalt called?"
+ },
+ "lid-st-10": {
+  "options": [
+   "justice minister",
+   "foreign minister",
+   "finance minister",
+   "interior minister"
+  ],
+  "prompt": "Which minister does Saxony-Anhalt not have?"
+ },
+ "lid-th-01": {
+  "options": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "prompt": "Which coat of arms belongs to the Free State of Thuringia?"
+ },
+ "lid-th-02": {
+  "options": [
+   "Ammerland",
+   "Altötting",
+   "Nordfriesland",
+   "Wartburg district"
+  ],
+  "prompt": "Which is a district (Landkreis) in Thuringia?"
+ },
+ "lid-th-03": {
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "prompt": "For how many years is the state parliament (Landtag) of Thuringia elected?"
+ },
+ "lid-th-04": {
+  "options": [
+   "14",
+   "16",
+   "18",
+   "20"
+  ],
+  "prompt": "From what age may you vote in local elections in Thuringia?"
+ },
+ "lid-th-05": {
+  "options": [
+   "blue-white-red",
+   "white-red",
+   "green-white-red",
+   "black-gold"
+  ],
+  "prompt": "What colours is the state flag of Thuringia?"
+ },
+ "lid-th-06": {
+  "options": [
+   "at the churches",
+   "at the consumer advice centre",
+   "at the State Agency for Civic Education",
+   "at the municipal public order office"
+  ],
+  "prompt": "Where can you find information about political topics in Thuringia?"
+ },
+ "lid-th-07": {
+  "options": [
+   "Eisenach.",
+   "Erfurt.",
+   "Gera.",
+   "Jena."
+  ],
+  "prompt": "The capital of Thuringia is …"
+ },
+ "lid-th-08": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "prompt": "Which federal state is Thuringia?"
+ },
+ "lid-th-09": {
+  "options": [
+   "First Minister",
+   "Prime Minister",
+   "Mayor",
+   "Minister-President"
+  ],
+  "prompt": "What is the head of government in Thuringia called?"
+ },
+ "lid-th-10": {
+  "options": [
+   "justice minister",
+   "foreign minister",
+   "finance minister",
+   "interior minister"
+  ],
+  "prompt": "Which minister does Thuringia not have?"
+ }
+}
