@@ -46,7 +46,7 @@ for entry in catalogue["decks"]:
     for key, kind in (("id", str), ("title", str), ("subtitle", str), ("language", str), ("cardCount", int),
                       ("bytes", int), ("sha256", str), ("version", int), ("source", dict), ("peek", list), ("starter", bool)):
         need(isinstance(entry.get(key), kind), f"{deck_id}: catalogue entry needs {key} ({kind.__name__})")
-    for key, kind in (("level", str), ("topic", str), ("minFormat", int), ("group", str), ("groupTitle", str), ("variant", str)):
+    for key, kind in (("level", str), ("topic", str), ("minFormat", int), ("group", str), ("groupTitle", str), ("variant", str), ("groupSubtitle", str)):
         need(entry.get(key) is None or isinstance(entry[key], kind), f"{deck_id}: catalogue entry's {key} must be {kind.__name__}")
     need(all(isinstance(p.get("front"), str) and isinstance(p.get("back"), str) for p in entry.get("peek", [])),
          f"{deck_id}: every peek needs front and back")

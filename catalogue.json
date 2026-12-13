@@ -510,7 +510,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Baden-Württemberg"
+   "variant": "Baden-Württemberg",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   },
   {
    "id": "lid-by",
@@ -550,7 +551,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Bayern"
+   "variant": "Bayern",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   },
   {
    "id": "lid-be",
@@ -590,7 +592,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Berlin"
+   "variant": "Berlin",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   },
   {
    "id": "lid-bb",
@@ -630,7 +633,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Brandenburg"
+   "variant": "Brandenburg",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   },
   {
    "id": "lid-hb",
@@ -670,7 +674,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Bremen"
+   "variant": "Bremen",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   },
   {
    "id": "lid-hh",
@@ -710,7 +715,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Hamburg"
+   "variant": "Hamburg",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   },
   {
    "id": "lid-he",
@@ -750,7 +756,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Hessen"
+   "variant": "Hessen",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   },
   {
    "id": "lid-mv",
@@ -790,7 +797,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Mecklenburg-Vorpommern"
+   "variant": "Mecklenburg-Vorpommern",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   },
   {
    "id": "lid-ni",
@@ -830,7 +838,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Niedersachsen"
+   "variant": "Niedersachsen",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   },
   {
    "id": "lid-nw",
@@ -870,7 +879,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Nordrhein-Westfalen"
+   "variant": "Nordrhein-Westfalen",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   },
   {
    "id": "lid-rp",
@@ -910,7 +920,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Rheinland-Pfalz"
+   "variant": "Rheinland-Pfalz",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   },
   {
    "id": "lid-sl",
@@ -950,7 +961,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Saarland"
+   "variant": "Saarland",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   },
   {
    "id": "lid-sn",
@@ -990,7 +1002,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Sachsen"
+   "variant": "Sachsen",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   },
   {
    "id": "lid-st",
@@ -1030,7 +1043,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Sachsen-Anhalt"
+   "variant": "Sachsen-Anhalt",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   },
   {
    "id": "lid-sh",
@@ -1070,7 +1084,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Schleswig-Holstein"
+   "variant": "Schleswig-Holstein",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   },
   {
    "id": "lid-th",
@@ -1110,7 +1125,8 @@
    "minFormat": 2,
    "group": "leben-in-deutschland",
    "groupTitle": "Leben in Deutschland",
-   "variant": "Thüringen"
+   "variant": "Thüringen",
+   "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland"
   }
  ]
 }

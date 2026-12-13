@@ -292,6 +292,7 @@ for section, state in STATES.items():
         "minFormat": FORMAT,
         # Find a deck shows the group as one deck and asks for the Bundesland.
         "group": GROUP, "groupTitle": GROUP_TITLE, "variant": section,
+        "groupSubtitle": "The citizenship test: all 300 questions, and 10 on your Bundesland",
     })
     os.makedirs(os.path.join(out, "decks", deck_id), exist_ok=True)
     path = os.path.join(out, "decks", deck_id, f"{entry['version']}.json")
