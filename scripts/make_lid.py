@@ -20,6 +20,9 @@ Sources, all official:
   Bundestag and the Bundesregierung and are left out: 55 and 216 take freely licensed photos
   of the same places from Wikimedia Commons (PHOTOS below, credited in the README); 70, 181
   and 235 describe their photo in the question and go without one.
+- The English under each question and answer (`translation`, `optionsTranslation`): Dekk's
+  own translation, kept in scripts/shelf-data/lid-english.json by card id, the answers in
+  the order of lid-answers.json (null for a picture).
 
 Cards are multiple choice (`kind: "quiz"`, deck format 2): the question in `prompt`, the
 four answers in `options` (separated by |), the right one in `back`. An answer that's a
@@ -62,6 +65,15 @@ PHOTOS = {
 }
 # Press photos left out: the question says what the photo shows.
 NO_PHOTO = {70, 181, 235}
+
+# Where the ordinance's PDF runs things into a question: the end of the question before,
+# or the numbers under pictures.
+def tidy(q):
+    q = re.sub(r"^November 187\.\s*", "", q)
+    q = re.sub(r"\s*(?:[①②③④]\s*)+$", "", q)
+    q = re.sub(r"\?\s+1 2 3 4$", "?", q)
+    return q
+
 
 # Slips in the practice site's wording.
 FIXES = {"Versícherungspflicht": "Versicherungspflicht", "Niedersachen,": "Niedersachsen,"}
@@ -208,6 +220,8 @@ def marker(name):
 # MARK: Cards
 
 questions = law_questions(law_pdf)
+with open(os.path.join(HERE, "shelf-data", "lid-english.json"), encoding="utf-8") as fh:
+    english = json.load(fh)
 with open(os.path.join(HERE, "shelf-data", "lid-answers.json"), encoding="utf-8") as fh:
     answers = json.load(fh)
 pictures = bamf_pictures(bamf_pdf)
@@ -219,9 +233,11 @@ assert len(questions) == 460 and len(answers) == 460, (len(questions), len(answe
 def card(section, n):
     state = STATES.get(section)
     cid = f"lid-{n:03d}" if state is None else f"lid-{state}-{n:02d}"
-    q = questions[(section, n)]
+    q = tidy(questions[(section, n)])
     a = answers[f"{section}|{n}"]
     options = [answer(x) for x in a["answers"]]
+    en = english[cid]
+    assert len(en["options"]) == 4 and not any("|" in (e or "") for e in en["options"]), cid
     assert len(options) == 4 and all(options) and not any("|" in o for o in options), cid
     picture = None
     shown = pictures.get((section, n), [])
@@ -244,6 +260,9 @@ def card(section, n):
         "prompt": q,
         "options": "|".join(options),
         "eyebrow": f"Frage {n}" if state is None else f"{section} · Frage {n}",
+        # English under the question and each answer, on the back.
+        "translation": en["prompt"],
+        "optionsTranslation": "|".join(e or "" for e in en["options"]),
         "tags": "leben-in-deutschland" + ("" if state is None else f" {state}"),
     }
     return data
